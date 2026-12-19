@@ -4,61 +4,61 @@
     {
       "name": "Landmarks",
       "clues": [
-        { "value": 200,  "clue": "This gift from France stands in New York Harbor", "answer": "The Statue of Liberty" },
-        { "value": 400,  "clue": "Four presidents' faces are carved into this South Dakota mountain", "answer": "Mount Rushmore" },
-        { "value": 600,  "clue": "The Colorado River carved this Arizona wonder", "answer": "The Grand Canyon" },
-        { "value": 800,  "clue": "This orange-red suspension bridge spans the entrance to San Francisco Bay", "answer": "The Golden Gate Bridge" },
-        { "value": 1000, "clue": "Established in 1872, this was the world's first national park", "answer": "Yellowstone" }
+        { "value": 200,  "clue": "This Paris tower was built for the 1889 World's Fair", "answer": "The Eiffel Tower" },
+        { "value": 400,  "clue": "Gladiators fought in this ancient arena in Rome", "answer": "The Colosseum" },
+        { "value": 600,  "clue": "This temple complex in Cambodia appears on the country's flag", "answer": "Angkor Wat" },
+        { "value": 800,  "clue": "This ancient city in Jordan was carved into rose-colored cliffs", "answer": "Petra" },
+        { "value": 1000, "clue": "Nearly 1,000 giant stone heads called moai stand on this island", "answer": "Easter Island" }
       ]
     },
     {
       "name": "Presidents",
       "clues": [
-        { "value": 200,  "clue": "His face is on the $5 bill and the penny", "answer": "Abraham Lincoln" },
-        { "value": 400,  "clue": "The teddy bear is named after this president", "answer": "Theodore Roosevelt" },
-        { "value": 600,  "clue": "He's the only president elected to more than two terms", "answer": "Franklin D. Roosevelt" },
-        { "value": 800,  "clue": "He was the first president to live in the White House", "answer": "John Adams" },
-        { "value": 1000, "clue": "At 43, he was the youngest person ever elected president", "answer": "John F. Kennedy" }
+        { "value": 200,  "clue": "Before becoming president, he led the Rough Riders", "answer": "Theodore Roosevelt" },
+        { "value": 400,  "clue": "He was the only president elected to more than two terms", "answer": "Franklin D. Roosevelt" },
+        { "value": 600,  "clue": "This president had been a peanut farmer in Georgia", "answer": "Jimmy Carter" },
+        { "value": 800,  "clue": "He's the only president to resign from office", "answer": "Richard Nixon" },
+        { "value": 1000, "clue": "In the 1800s, he became the first president to serve two non-consecutive terms", "answer": "Grover Cleveland" }
       ]
     },
     {
       "name": "Name That Planet",
       "clues": [
-        { "value": 200,  "clue": "Name this planet", "answer": "Saturn", "image": "planet-saturn.jpg" },
-        { "value": 400,  "clue": "This planet's giant red storm is bigger than Earth. Name the planet", "answer": "Jupiter", "image": "planet-jupiter.jpg" },
-        { "value": 600,  "clue": "Name this cratered world, the smallest planet in the solar system", "answer": "Mercury", "image": "planet-mercury.jpg" },
-        { "value": 800,  "clue": "Name this dwarf planet with a heart-shaped plain", "answer": "Pluto", "image": "planet-pluto.jpg" },
-        { "value": 1000, "clue": "Thick clouds hide the surface of this planet, the hottest in the solar system. Name it", "answer": "Venus", "image": "planet-venus.jpg" }
+        { "value": 200,  "image": "planet-saturn.jpg", "clue": "Name this planet", "answer": "Saturn" },
+        { "value": 400,  "image": "planet-jupiter.jpg", "clue": "This planet's giant red storm is bigger than Earth. Name the planet", "answer": "Jupiter" },
+        { "value": 600,  "image": "planet-mercury.jpg", "clue": "Name this cratered world, the smallest planet in the solar system", "answer": "Mercury" },
+        { "value": 800,  "image": "planet-pluto.jpg", "clue": "Name this dwarf planet with a heart-shaped plain", "answer": "Pluto" },
+        { "value": 1000, "image": "planet-venus.jpg", "clue": "Thick clouds hide the surface of this planet, the hottest in the solar system. Name it", "answer": "Venus" }
       ]
     },
     {
       "name": "Pixar Movies",
       "clues": [
-        { "value": 200,  "clue": "Woody and Buzz Lightyear star in this film series", "answer": "Toy Story" },
-        { "value": 400,  "clue": "A clownfish dad crosses the ocean to find his son in this movie", "answer": "Finding Nemo" },
-        { "value": 600,  "clue": "A lonely trash-compacting robot cleans up an abandoned Earth in this movie", "answer": "WALL-E" },
-        { "value": 800,  "clue": "Remy the rat dreams of becoming a chef in Paris in this movie", "answer": "Ratatouille" },
-        { "value": 1000, "clue": "In Monsters, Inc., the city of Monstropolis is powered by this", "answer": "Children's screams (later, laughter)" }
+        { "value": 200,  "clue": "A rat dreams of becoming a chef in Paris in this film", "answer": "Ratatouille" },
+        { "value": 400,  "clue": "A trash-compacting robot falls in love in this film", "answer": "WALL-E" },
+        { "value": 600,  "clue": "Carl ties thousands of balloons to his house in this film", "answer": "Up" },
+        { "value": 800,  "clue": "Joy, Sadness and Anger live inside a girl's head in this film", "answer": "Inside Out" },
+        { "value": 1000, "clue": "An ant named Flik is the hero of this 1998 film", "answer": "A Bug's Life" }
       ]
     },
     {
       "name": "Animal Anagrams",
       "clues": [
-        { "value": 200,  "clue": "Unscramble GOD", "answer": "Dog" },
-        { "value": 400,  "clue": "Unscramble FLOW", "answer": "Wolf" },
-        { "value": 600,  "clue": "Unscramble SHORE", "answer": "Horse" },
-        { "value": 800,  "clue": "Unscramble SNEAK", "answer": "Snake" },
-        { "value": 1000, "clue": "Unscramble HEAP LENT", "answer": "Elephant" }
+        { "value": 200,  "clue": "Rearrange LOW to get this wise bird", "answer": "Owl" },
+        { "value": 400,  "clue": "Rearrange BRAZE to get this striped animal", "answer": "Zebra" },
+        { "value": 600,  "clue": "Rearrange NAILS to get this slow crawler", "answer": "Snail" },
+        { "value": 800,  "clue": "Rearrange DANGER to get this male goose", "answer": "Gander" },
+        { "value": 1000, "clue": "Rearrange THRONE to get this stinging insect", "answer": "Hornet" }
       ]
     },
     {
       "name": "Hit Songs",
       "clues": [
-        { "value": 200,  "clue": "She sang \"...Baby One More Time\" in 1998", "answer": "Britney Spears" },
-        { "value": 400,  "clue": "Justin Timberlake got his start in this boy band", "answer": "*NSYNC" },
-        { "value": 600,  "clue": "\"If you wanna be my lover\" comes from \"Wannabe\" by this British girl group", "answer": "The Spice Girls" },
-        { "value": 800,  "clue": "This Colombian singer told us \"Hips Don't Lie\"", "answer": "Shakira" },
-        { "value": 1000, "clue": "\"Smells Like Teen Spirit\" was the breakout hit for this Seattle band", "answer": "Nirvana" }
+        { "value": 200,  "clue": "Michael Jackson sang that this girl \"is not my lover\"", "answer": "Billie Jean" },
+        { "value": 400,  "clue": "Pharrell Williams' 2013 song from \"Despicable Me 2\"", "answer": "\"Happy\"" },
+        { "value": 600,  "clue": "Queen's stadium anthem: \"We will, we will\" do this", "answer": "Rock you" },
+        { "value": 800,  "clue": "This group from Sweden had a 1976 hit with \"Dancing Queen\"", "answer": "ABBA" },
+        { "value": 1000, "clue": "This band had a 1982 hit with \"Africa\"", "answer": "Toto" }
       ]
     }
   ],
@@ -67,69 +67,69 @@
       {
         "name": "Islands",
         "clues": [
-          { "value": 400,  "clue": "Tokyo is the capital of this island nation", "answer": "Japan" },
-          { "value": 800,  "clue": "This is the largest island in the world", "answer": "Greenland" },
-          { "value": 1200, "clue": "Napoleon was born on this French island", "answer": "Corsica" },
-          { "value": 1600, "clue": "Easter Island and its giant stone heads belong to this country", "answer": "Chile" },
-          { "value": 2000, "clue": "Lemurs live in the wild only on this African island", "answer": "Madagascar" }
+          { "value": 400,  "clue": "It's the world's largest island", "answer": "Greenland" },
+          { "value": 800,  "clue": "Honolulu is on this Hawaiian island", "answer": "Oahu" },
+          { "value": 1200, "clue": "Lemurs live in the wild only on this island off Africa", "answer": "Madagascar" },
+          { "value": 1600, "clue": "This is the largest island in the Mediterranean Sea", "answer": "Sicily" },
+          { "value": 2000, "clue": "Napoleon was born on this French island", "answer": "Corsica" }
         ]
       },
       {
         "name": "Famous Women",
         "clues": [
-          { "value": 400,  "clue": "In 1955 she refused to give up her seat on a Montgomery bus", "answer": "Rosa Parks" },
-          { "value": 800,  "clue": "She was the first woman to fly solo across the Atlantic", "answer": "Amelia Earhart" },
-          { "value": 1200, "clue": "This nurse was called \"The Lady with the Lamp\"", "answer": "Florence Nightingale" },
-          { "value": 1600, "clue": "She was the first woman to win a Nobel Prize", "answer": "Marie Curie" },
-          { "value": 2000, "clue": "She founded the American Red Cross", "answer": "Clara Barton" }
+          { "value": 400,  "clue": "She refused to give up her bus seat in Montgomery, Alabama in 1955", "answer": "Rosa Parks" },
+          { "value": 800,  "clue": "She was the first woman to win a Nobel Prize", "answer": "Marie Curie" },
+          { "value": 1200, "clue": "This pilot disappeared over the Pacific in 1937", "answer": "Amelia Earhart" },
+          { "value": 1600, "clue": "This nurse was called \"The Lady with the Lamp\"", "answer": "Florence Nightingale" },
+          { "value": 2000, "clue": "Nicknamed \"The Iron Lady,\" she was Britain's first female prime minister", "answer": "Margaret Thatcher" }
         ]
       },
       {
         "name": "Dinosaurs",
         "clues": [
-          { "value": 400,  "clue": "Its name means \"tyrant lizard king\"", "answer": "Tyrannosaurus rex" },
-          { "value": 800,  "clue": "This plant-eater had three horns on its face", "answer": "Triceratops" },
-          { "value": 1200, "clue": "This dinosaur had plates on its back and spikes on its tail", "answer": "Stegosaurus" },
-          { "value": 1600, "clue": "Dinosaurs died out about this many million years ago", "answer": "66" },
-          { "value": 2000, "clue": "Scientists who study dinosaur fossils work in this field", "answer": "Paleontology" }
+          { "value": 400,  "clue": "This dinosaur had three horns and a bony frill", "answer": "Triceratops" },
+          { "value": 800,  "clue": "This dinosaur had plates down its back and a spiked tail", "answer": "Stegosaurus" },
+          { "value": 1200, "clue": "Scientists who study fossils are called this", "answer": "Paleontologists" },
+          { "value": 1600, "clue": "Many scientists think one of these hitting Mexico's Yucatán wiped out the dinosaurs", "answer": "An asteroid" },
+          { "value": 2000, "clue": "The Triassic, the Jurassic and this were the three periods of the dinosaurs", "answer": "The Cretaceous" }
         ]
       },
       {
         "name": "Crossword Clues \"S\"",
         "clues": [
-          { "value": 400,  "clue": "Frozen flakes from the sky (4 letters)", "answer": "Snow" },
-          { "value": 800,  "clue": "Opposite of north (5)", "answer": "South" },
-          { "value": 1200, "clue": "Eight-legged web spinner (6)", "answer": "Spider" },
-          { "value": 1600, "clue": "Huge desert in northern Africa (6)", "answer": "Sahara" },
-          { "value": 2000, "clue": "Egyptian statue with a lion's body and a human head (6)", "answer": "Sphinx" }
+          { "value": 400,  "clue": "Wiggly reptile (5)", "answer": "Snake" },
+          { "value": 800,  "clue": "Cold-weather neck wrap (5)", "answer": "Scarf" },
+          { "value": 1200, "clue": "Hermit crab's home (5)", "answer": "Shell" },
+          { "value": 1600, "clue": "Underwater boat (9)", "answer": "Submarine" },
+          { "value": 2000, "clue": "Ruler of the Ottoman Empire (6)", "answer": "Sultan" }
         ]
       },
       {
         "name": "Cartoons",
         "clues": [
-          { "value": 400,  "clue": "This rabbit asks \"What's up, Doc?\"", "answer": "Bugs Bunny" },
-          { "value": 800,  "clue": "Scooby-Doo is this breed of dog", "answer": "A Great Dane" },
-          { "value": 1200, "clue": "This bear from Jellystone Park loves \"pic-a-nic baskets\"", "answer": "Yogi Bear" },
-          { "value": 1600, "clue": "The Flintstones live in this prehistoric town", "answer": "Bedrock" },
-          { "value": 2000, "clue": "Alvin and Simon's chubby chipmunk brother", "answer": "Theodore" }
+          { "value": 400,  "clue": "Bugs Bunny asks, \"What's up,\" this?", "answer": "Doc" },
+          { "value": 800,  "clue": "SpongeBob lives in this underwater town", "answer": "Bikini Bottom" },
+          { "value": 1200, "clue": "He's Scooby-Doo's best buddy", "answer": "Shaggy" },
+          { "value": 1600, "clue": "This bear stole \"pic-a-nic\" baskets in Jellystone Park", "answer": "Yogi Bear" },
+          { "value": 2000, "clue": "This Looney Tunes duo is always chasing each other in the desert", "answer": "Wile E. Coyote and the Road Runner" }
         ]
       },
       {
         "name": "Cars",
         "clues": [
-          { "value": 400,  "clue": "Henry Ford's famous early car was the Model this", "answer": "T" },
-          { "value": 800,  "clue": "Elon Musk led this electric car company", "answer": "Tesla" },
-          { "value": 1200, "clue": "The original Beetle was made by this German company", "answer": "Volkswagen" },
-          { "value": 1600, "clue": "This Italian sports car maker's logo is a prancing horse", "answer": "Ferrari" },
-          { "value": 2000, "clue": "The Indy 500 is held in this city", "answer": "Indianapolis" }
+          { "value": 400,  "clue": "This company makes the Mustang", "answer": "Ford" },
+          { "value": 800,  "clue": "BMW stands for Bayerische Motoren Werke, or this in English", "answer": "Bavarian Motor Works" },
+          { "value": 1200, "clue": "This Italian car company's logo is a prancing horse", "answer": "Ferrari" },
+          { "value": 1600, "clue": "Henry Ford introduced this famous car in 1908", "answer": "The Model T" },
+          { "value": 2000, "clue": "This Swedish car brand, famous for safety, invented the three-point seatbelt", "answer": "Volvo" }
         ]
       }
     ]
   },
   "final": {
     "category": "The Beatles",
-    "clue": "The cover of this 1969 Beatles album shows the band walking across a London crosswalk",
-    "answer": "Abbey Road",
+    "clue": "Ringo Starr replaced this drummer in the Beatles in 1962",
+    "answer": "Pete Best",
     "seconds": 30
   }
 }

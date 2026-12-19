@@ -4,61 +4,61 @@
     {
       "name": "Nicknames",
       "clues": [
-        { "value": 200,  "clue": "The Sunshine State", "answer": "Florida" },
-        { "value": 400,  "clue": "The Lone Star State", "answer": "Texas" },
-        { "value": 600,  "clue": "The Windy City", "answer": "Chicago" },
-        { "value": 800,  "clue": "The Garden State", "answer": "New Jersey" },
-        { "value": 1000, "clue": "The Bluegrass State", "answer": "Kentucky" }
+        { "value": 200,  "clue": "The Big Apple", "answer": "New York City" },
+        { "value": 400,  "clue": "The Windy City", "answer": "Chicago" },
+        { "value": 600,  "clue": "The Emerald Isle", "answer": "Ireland" },
+        { "value": 800,  "clue": "The Mile High City", "answer": "Denver" },
+        { "value": 1000, "clue": "The Eternal City", "answer": "Rome" }
       ]
     },
     {
       "name": "Sounds Alike",
       "clues": [
-        { "value": 200,  "clue": "Name both: a grizzly, and a word meaning \"uncovered\"", "answer": "Bear / bare" },
-        { "value": 400,  "clue": "Name both: the number after seven, and what you did to dinner", "answer": "Eight / ate" },
-        { "value": 600,  "clue": "Name both: a female deer, and what bread is before it's baked", "answer": "Doe / dough" },
-        { "value": 800,  "clue": "Name both: a king's rule, and what falls from clouds", "answer": "Reign / rain" },
-        { "value": 1000, "clue": "Name both: a horse's neck hair, and a word meaning \"most important\"", "answer": "Mane / main" }
+        { "value": 200,  "clue": "Uncovered & a grizzly", "answer": "Bare / Bear" },
+        { "value": 400,  "clue": "A flower & what you did with a canoe", "answer": "Rose / Rowed" },
+        { "value": 600,  "clue": "Gobbled up & the number after seven", "answer": "Ate / Eight" },
+        { "value": 800,  "clue": "A chess piece & the time after dusk", "answer": "Knight / Night" },
+        { "value": 1000, "clue": "A female sheep, an evergreen tree & the person I'm talking to", "answer": "Ewe / Yew / You" }
       ]
     },
     {
       "name": "Space Exploration",
       "clues": [
         { "value": 200,  "clue": "He was the first person to walk on the Moon", "answer": "Neil Armstrong" },
-        { "value": 400,  "clue": "The U.S. space agency, by its 4-letter abbreviation", "answer": "NASA" },
-        { "value": 600,  "clue": "In 1961, this Soviet cosmonaut became the first human in space", "answer": "Yuri Gagarin" },
-        { "value": 800,  "clue": "This famous space telescope was launched in 1990", "answer": "The Hubble Space Telescope" },
-        { "value": 1000, "clue": "Launched in 1957, this was the first artificial satellite", "answer": "Sputnik" }
+        { "value": 400,  "clue": "This space telescope was launched in 1990", "answer": "The Hubble Space Telescope" },
+        { "value": 600,  "clue": "In 1983, she became the first American woman in space", "answer": "Sally Ride" },
+        { "value": 800,  "clue": "Launched by the Soviets in 1957, it was the first satellite in orbit", "answer": "Sputnik" },
+        { "value": 1000, "clue": "This NASA rover landed on Mars in 2021 carrying a small helicopter", "answer": "Perseverance" }
       ]
     },
     {
       "name": "Birds",
       "clues": [
-        { "value": 200,  "clue": "This flightless bird in a \"tuxedo\" lives in Antarctica", "answer": "The penguin" },
-        { "value": 400,  "clue": "This is the national bird of the United States", "answer": "The bald eagle" },
-        { "value": 600,  "clue": "This is the largest bird in the world", "answer": "The ostrich" },
-        { "value": 800,  "clue": "This tiny bird is the only one that can fly backwards", "answer": "The hummingbird" },
-        { "value": 1000, "clue": "Diving at over 200 mph, this is the fastest animal on Earth", "answer": "The peregrine falcon" }
+        { "value": 200,  "clue": "It's the national bird of the United States", "answer": "The bald eagle" },
+        { "value": 400,  "clue": "This is the only bird that can fly backward", "answer": "The hummingbird" },
+        { "value": 600,  "clue": "Diving at over 200 mph, this falcon is the fastest animal on Earth", "answer": "The peregrine falcon" },
+        { "value": 800,  "clue": "This big flightless bird appears on Australia's coat of arms", "answer": "The emu" },
+        { "value": 1000, "clue": "New Zealanders are nicknamed after this flightless bird", "answer": "The kiwi" }
       ]
     },
     {
       "name": "Movies & TV",
       "clues": [
-        { "value": 200,  "clue": "In this Disney movie, Queen Elsa sings \"Let It Go\"", "answer": "Frozen" },
-        { "value": 400,  "clue": "The six main characters of this sitcom hang out at Central Perk", "answer": "Friends" },
-        { "value": 600,  "clue": "Jack and Rose fall in love aboard a doomed ship in this 1997 film", "answer": "Titanic" },
-        { "value": 800,  "clue": "In The Wizard of Oz, this is the name of Dorothy's dog", "answer": "Toto" },
-        { "value": 1000, "clue": "This director made Jaws, E.T. and Jurassic Park", "answer": "Steven Spielberg" }
+        { "value": 200,  "clue": "\"May the Force be with you\" comes from this saga", "answer": "Star Wars" },
+        { "value": 400,  "clue": "Ted Lasso coaches this sport in England", "answer": "Soccer (football)" },
+        { "value": 600,  "clue": "He said \"I'll be back\" in \"The Terminator\"", "answer": "Arnold Schwarzenegger" },
+        { "value": 800,  "clue": "In this Netflix show, a monster world is called the Upside Down", "answer": "Stranger Things" },
+        { "value": 1000, "clue": "Harrison Ford hunts androids called \"replicants\" in this 1982 film", "answer": "Blade Runner" }
       ]
     },
     {
       "name": "Basketball",
       "clues": [
-        { "value": 200,  "clue": "A basket made from behind the arc is worth this many points", "answer": "Three" },
-        { "value": 400,  "clue": "Each team has this many players on the court", "answer": "Five" },
-        { "value": 600,  "clue": "LeBron James started his NBA career with this team", "answer": "The Cleveland Cavaliers" },
-        { "value": 800,  "clue": "This Canadian-born P.E. teacher invented basketball in 1891", "answer": "James Naismith" },
-        { "value": 1000, "clue": "Wilt Chamberlain scored this many points in a single NBA game in 1962", "answer": "100" }
+        { "value": 200,  "clue": "Michael Jordan won 6 titles with this team", "answer": "The Chicago Bulls" },
+        { "value": 400,  "clue": "This NBA superstar's full name is LeBron Raymone this", "answer": "James" },
+        { "value": 600,  "clue": "This Lakers legend died in a helicopter crash in 2020", "answer": "Kobe Bryant" },
+        { "value": 800,  "clue": "This Boston team has won the most NBA championships", "answer": "The Celtics" },
+        { "value": 1000, "clue": "In 1891, this man invented basketball using peach baskets", "answer": "James Naismith" }
       ]
     }
   ],
@@ -67,69 +67,69 @@
       {
         "name": "Name That Flag",
         "clues": [
-          { "value": 400,  "clue": "Name the country that flies this flag", "answer": "Canada", "image": "flag-canada.png" },
-          { "value": 800,  "clue": "Name the country that flies this flag", "answer": "Japan", "image": "flag-japan.png" },
-          { "value": 1200, "clue": "Name the country that flies this flag", "answer": "Mexico", "image": "flag-mexico.png" },
-          { "value": 1600, "clue": "Name the country that flies this flag", "answer": "Brazil", "image": "flag-brazil.png" },
-          { "value": 2000, "clue": "Name the country that flies this flag (it's the oldest national flag still in use)", "answer": "Denmark", "image": "flag-denmark.png" }
+          { "value": 400,  "image": "flag-canada.png", "clue": "Name the country that flies this flag", "answer": "Canada" },
+          { "value": 800,  "image": "flag-japan.png", "clue": "Name the country that flies this flag", "answer": "Japan" },
+          { "value": 1200, "image": "flag-mexico.png", "clue": "Name the country that flies this flag", "answer": "Mexico" },
+          { "value": 1600, "image": "flag-brazil.png", "clue": "Name the country that flies this flag", "answer": "Brazil" },
+          { "value": 2000, "image": "flag-denmark.png", "clue": "Name the country that flies this flag (it's the oldest national flag still in use)", "answer": "Denmark" }
         ]
       },
       {
         "name": "The 1900s",
         "clues": [
-          { "value": 400,  "clue": "He gave the \"I Have a Dream\" speech in 1963", "answer": "Martin Luther King Jr." },
-          { "value": 800,  "clue": "The U.S. entered World War II after this 1941 attack", "answer": "Pearl Harbor" },
-          { "value": 1200, "clue": "The Wright brothers first flew near this North Carolina town", "answer": "Kitty Hawk" },
-          { "value": 1600, "clue": "The Great Depression began with this event in 1929", "answer": "The stock market crash" },
-          { "value": 2000, "clue": "This president's New Deal fought the Great Depression", "answer": "Franklin D. Roosevelt" }
+          { "value": 400,  "clue": "This 1929 event kicked off the Great Depression", "answer": "The stock market crash" },
+          { "value": 800,  "clue": "This war was fought from 1950 to 1953", "answer": "The Korean War" },
+          { "value": 1200, "clue": "This president said \"Ask not what your country can do for you\"", "answer": "John F. Kennedy" },
+          { "value": 1600, "clue": "This 1962 standoff almost led to nuclear war", "answer": "The Cuban Missile Crisis" },
+          { "value": 2000, "clue": "This 1919 treaty officially ended World War I", "answer": "The Treaty of Versailles" }
         ]
       },
       {
         "name": "Common Bonds",
         "clues": [
-          { "value": 400,  "clue": "Mickey, Minnie, Mighty", "answer": "Mouse (they're all ___ Mouse)" },
-          { "value": 800,  "clue": "Fire, police, train", "answer": "Station" },
-          { "value": 1200, "clue": "Pine, Christmas, family", "answer": "Tree" },
-          { "value": 1600, "clue": "Brooklyn, London, Golden Gate", "answer": "Bridge" },
-          { "value": 2000, "clue": "Rocky, Appalachian, Smoky", "answer": "Mountains" }
+          { "value": 400,  "clue": "Pinto, kidney, lima", "answer": "Types of beans" },
+          { "value": 800,  "clue": "Sock, hand, finger", "answer": "Kinds of puppets" },
+          { "value": 1200, "clue": "Sleeping, tote, gift", "answer": "Kinds of bags" },
+          { "value": 1600, "clue": "Pupil, iris, cornea", "answer": "Parts of the eye" },
+          { "value": 2000, "clue": "Corgi, Saluki, Basenji", "answer": "Dog breeds" }
         ]
       },
       {
         "name": "Health & Medicine",
         "clues": [
-          { "value": 400,  "clue": "Doctors feel this to count your heartbeats", "answer": "Your pulse" },
-          { "value": 800,  "clue": "This vitamin is called the \"sunshine vitamin\"", "answer": "Vitamin D" },
-          { "value": 1200, "clue": "Insulin is used to treat this disease", "answer": "Diabetes" },
-          { "value": 1600, "clue": "Edward Jenner developed the first vaccine, against this disease", "answer": "Smallpox" },
-          { "value": 2000, "clue": "This is the largest artery in the human body", "answer": "The aorta" }
+          { "value": 400,  "clue": "Doctors listen to your heart with this instrument", "answer": "A stethoscope" },
+          { "value": 800,  "clue": "In 1928, Alexander Fleming discovered this antibiotic", "answer": "Penicillin" },
+          { "value": 1200, "clue": "Your skin makes this vitamin when it's in the sun", "answer": "Vitamin D" },
+          { "value": 1600, "clue": "Edward Jenner created the first vaccine, against this disease", "answer": "Smallpox" },
+          { "value": 2000, "clue": "Hypertension is the medical name for this", "answer": "High blood pressure" }
         ]
       },
       {
         "name": "Superheroes",
         "clues": [
           { "value": 400,  "clue": "Peter Parker's secret identity", "answer": "Spider-Man" },
-          { "value": 800,  "clue": "Tony Stark suits up as this hero", "answer": "Iron Man" },
-          { "value": 1200, "clue": "Batman protects this city", "answer": "Gotham City" },
+          { "value": 800,  "clue": "This hero is the king of Wakanda", "answer": "Black Panther" },
+          { "value": 1200, "clue": "When Bruce Banner gets angry, he becomes this", "answer": "The Hulk" },
           { "value": 1600, "clue": "Superman was born on this planet", "answer": "Krypton" },
-          { "value": 2000, "clue": "The Hulk is the alter ego of Dr. Bruce this", "answer": "Banner" }
+          { "value": 2000, "clue": "Wonder Woman comes from this hidden island of Amazons", "answer": "Themyscira" }
         ]
       },
       {
         "name": "Board Games",
         "clues": [
-          { "value": 400,  "clue": "In this game you can buy Boardwalk and Park Place", "answer": "Monopoly" },
-          { "value": 800,  "clue": "\"Colonel Mustard in the library with the candlestick\"", "answer": "Clue" },
-          { "value": 1200, "clue": "In chess, this piece moves in an L shape", "answer": "The knight" },
-          { "value": 1600, "clue": "In this word game, a Q tile is worth 10 points", "answer": "Scrabble" },
-          { "value": 2000, "clue": "In Monopoly, Reading, Pennsylvania, B&O and Short Line are all these", "answer": "Railroads" }
+          { "value": 400,  "clue": "Park Place and Boardwalk are on this game's board", "answer": "Monopoly" },
+          { "value": 800,  "clue": "Colonel Mustard did it in the library with the candlestick in this game", "answer": "Clue" },
+          { "value": 1200, "clue": "In this game, you trade sheep, wheat and brick to build settlements", "answer": "Catan" },
+          { "value": 1600, "clue": "It's the only chess piece that can jump over other pieces", "answer": "The knight" },
+          { "value": 2000, "clue": "In English Scrabble, the Q and Z tiles are each worth this many points", "answer": "10" }
         ]
       }
     ]
   },
   "final": {
     "category": "Insect Science",
-    "clue": "Butterfly and moth wings are covered in thousands of these tiny overlapping structures",
-    "answer": "Scales",
+    "clue": "Honeybees tell each other where to find flowers by doing this dance",
+    "answer": "The waggle dance",
     "seconds": 30
   }
 }

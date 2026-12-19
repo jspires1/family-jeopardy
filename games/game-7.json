@@ -4,61 +4,61 @@
     {
       "name": "Food & Drink",
       "clues": [
-        { "value": 200,  "clue": "Guacamole is made mainly from this fruit", "answer": "Avocado" },
-        { "value": 400,  "clue": "Sushi comes from this country", "answer": "Japan" },
-        { "value": 600,  "clue": "Hummus is made mainly from these legumes", "answer": "Chickpeas (garbanzo beans)" },
-        { "value": 800,  "clue": "This bright yellow spice gives curry much of its color", "answer": "Turmeric" },
-        { "value": 1000, "clue": "The world's most expensive spice by weight comes from the threads of a crocus flower", "answer": "Saffron" }
+        { "value": 200,  "clue": "This Italian dish stacks pasta sheets with cheese and sauce", "answer": "Lasagna" },
+        { "value": 400,  "clue": "This country is the home of sushi", "answer": "Japan" },
+        { "value": 600,  "clue": "It's the main ingredient in hummus", "answer": "Chickpeas" },
+        { "value": 800,  "clue": "The world's most expensive spice, it comes from crocus flowers", "answer": "Saffron" },
+        { "value": 1000, "clue": "This French beef stew is slow-cooked in red wine", "answer": "Boeuf bourguignon" }
       ]
     },
     {
       "name": "Toys & Tech",
       "clues": [
-        { "value": 200,  "clue": "\"Gotta catch 'em all!\" was the slogan of this Japanese franchise", "answer": "Pokémon" },
-        { "value": 400,  "clue": "Apple put \"1,000 songs in your pocket\" with this 2001 device", "answer": "The iPod" },
-        { "value": 600,  "clue": "This furry, owl-like talking toy was the must-have gift of 1998", "answer": "Furby" },
-        { "value": 800,  "clue": "Mark Zuckerberg launched this site from his Harvard dorm in 2004", "answer": "Facebook" },
-        { "value": 1000, "clue": "This egg-shaped keychain virtual pet from Japan needed feeding or it would die", "answer": "Tamagotchi" }
+        { "value": 200,  "clue": "This company makes the iPhone", "answer": "Apple" },
+        { "value": 400,  "clue": "Nintendo's famous plumber", "answer": "Mario" },
+        { "value": 600,  "clue": "This stuffed bear is named after President Theodore Roosevelt", "answer": "The teddy bear" },
+        { "value": 800,  "clue": "Google's name comes from \"googol,\" which is 1 followed by this many zeros", "answer": "100" },
+        { "value": 1000, "clue": "This falling-blocks video game was created in the Soviet Union in 1984", "answer": "Tetris" }
       ]
     },
     {
       "name": "Creepy Crawlies",
       "clues": [
-        { "value": 200,  "clue": "A caterpillar turns into one of these", "answer": "A butterfly (or moth)" },
-        { "value": 400,  "clue": "This beetle lights up summer nights", "answer": "The firefly (lightning bug)" },
-        { "value": 600,  "clue": "Every insect has this many legs", "answer": "Six" },
-        { "value": 800,  "clue": "Spiders aren't insects; they belong to this group of eight-legged creatures", "answer": "Arachnids" },
-        { "value": 1000, "clue": "Monarch butterfly caterpillars eat only this plant", "answer": "Milkweed" }
+        { "value": 200,  "clue": "Spiders have this many legs", "answer": "8" },
+        { "value": 400,  "clue": "A caterpillar turns into one of these", "answer": "A butterfly (or moth)" },
+        { "value": 600,  "clue": "These insects live in colonies with a queen and build hills", "answer": "Ants" },
+        { "value": 800,  "clue": "This creature has pincers and a venomous stinger on its tail", "answer": "A scorpion" },
+        { "value": 1000, "clue": "Fireflies are actually this type of insect", "answer": "Beetles" }
       ]
     },
     {
       "name": "Name That Movie Song",
       "clues": [
         { "value": 200,  "clue": "\"Let It Go\"", "answer": "Frozen" },
-        { "value": 400,  "clue": "\"Hakuna Matata\"", "answer": "The Lion King" },
-        { "value": 600,  "clue": "\"You've Got a Friend in Me\"", "answer": "Toy Story" },
-        { "value": 800,  "clue": "\"How Far I'll Go\"", "answer": "Moana" },
-        { "value": 1000, "clue": "\"We Don't Talk About Bruno\"", "answer": "Encanto" }
+        { "value": 400,  "clue": "\"My Heart Will Go On\"", "answer": "Titanic" },
+        { "value": 600,  "clue": "\"Hakuna Matata\"", "answer": "The Lion King" },
+        { "value": 800,  "clue": "\"Eye of the Tiger\"", "answer": "Rocky III" },
+        { "value": 1000, "clue": "\"Shallow\" (2018)", "answer": "A Star Is Born" }
       ]
     },
     {
       "name": "Baseball",
       "clues": [
-        { "value": 200,  "clue": "Hitting the ball over the outfield fence is called this", "answer": "A home run" },
-        { "value": 400,  "clue": "It takes this many strikes to strike out", "answer": "Three" },
-        { "value": 600,  "clue": "Each baseball team has this many players on the field", "answer": "Nine" },
-        { "value": 800,  "clue": "\"The Bambino\" and \"The Sultan of Swat\" were nicknames of this slugger", "answer": "Babe Ruth" },
-        { "value": 1000, "clue": "Jackie Robinson broke baseball's color barrier in 1947 playing for this team", "answer": "The Brooklyn Dodgers" }
+        { "value": 200,  "clue": "Three strikes and you're this", "answer": "Out" },
+        { "value": 400,  "clue": "This Yankees slugger was nicknamed \"The Bambino\"", "answer": "Babe Ruth" },
+        { "value": 600,  "clue": "A baseball team has this many players on the field", "answer": "9" },
+        { "value": 800,  "clue": "Jackie Robinson broke baseball's color barrier with this team in 1947", "answer": "The Brooklyn Dodgers" },
+        { "value": 1000, "clue": "This Chicago ballpark is famous for its ivy-covered outfield walls", "answer": "Wrigley Field" }
       ]
     },
     {
       "name": "Add a Letter",
       "clues": [
-        { "value": 200,  "clue": "Add a letter to HAT to get a friendly conversation", "answer": "Chat" },
-        { "value": 400,  "clue": "Add a letter to EAR to get a large furry animal", "answer": "Bear" },
-        { "value": 600,  "clue": "Add a letter to RAIN to get something that runs on tracks", "answer": "Train" },
-        { "value": 800,  "clue": "Add a letter to PLAN to get something green that grows", "answer": "Plant" },
-        { "value": 1000, "clue": "Add a letter to LOVE to get something you wear on your hand", "answer": "Glove" }
+        { "value": 200,  "clue": "Add a letter to EAR to get a grizzly", "answer": "Bear" },
+        { "value": 400,  "clue": "Add a letter to RAIN to get something that runs on tracks", "answer": "Train" },
+        { "value": 600,  "clue": "Add a letter to COW to get a black bird", "answer": "Crow" },
+        { "value": 800,  "clue": "Add a letter to HOSE to get a stallion", "answer": "Horse" },
+        { "value": 1000, "clue": "Add a letter to PLANT to get a world like Mars", "answer": "Planet" }
       ]
     }
   ],
@@ -67,69 +67,69 @@
       {
         "name": "Name That Landmark",
         "clues": [
-          { "value": 400,  "clue": "Name this landmark", "answer": "The Eiffel Tower", "image": "landmark-eiffel.jpg" },
-          { "value": 800,  "clue": "This clock tower is known worldwide by the nickname of its great bell. Name it", "answer": "Big Ben", "image": "landmark-big-ben.jpg" },
-          { "value": 1200, "clue": "Name this landmark AND the country it's in", "answer": "The Leaning Tower of Pisa, Italy", "image": "landmark-pisa.jpg" },
-          { "value": 1600, "clue": "Name this landmark AND the country it's in", "answer": "The Taj Mahal, India", "image": "landmark-taj-mahal.jpg" },
-          { "value": 2000, "clue": "Name this statue AND the city it overlooks", "answer": "Christ the Redeemer, Rio de Janeiro", "image": "landmark-christ-redeemer.jpg" }
+          { "value": 400,  "image": "landmark-eiffel.jpg", "clue": "Name this landmark", "answer": "The Eiffel Tower" },
+          { "value": 800,  "image": "landmark-big-ben.jpg", "clue": "This clock tower is known worldwide by the nickname of its great bell. Name it", "answer": "Big Ben" },
+          { "value": 1200, "image": "landmark-pisa.jpg", "clue": "Name this landmark AND the country it's in", "answer": "The Leaning Tower of Pisa, Italy" },
+          { "value": 1600, "image": "landmark-taj-mahal.jpg", "clue": "Name this landmark AND the country it's in", "answer": "The Taj Mahal, India" },
+          { "value": 2000, "image": "landmark-christ-redeemer.jpg", "clue": "Name this statue AND the city it overlooks", "answer": "Christ the Redeemer, Rio de Janeiro" }
         ]
       },
       {
         "name": "Money",
         "clues": [
-          { "value": 400,  "clue": "His face is on the U.S. $1 bill", "answer": "George Washington" },
-          { "value": 800,  "clue": "This is the currency of Japan", "answer": "The yen" },
-          { "value": 1200, "clue": "The United Kingdom's currency is the pound this", "answer": "Sterling" },
-          { "value": 1600, "clue": "This is the currency of Mexico", "answer": "The peso" },
-          { "value": 2000, "clue": "Most countries in the European Union use this currency", "answer": "The euro" }
+          { "value": 400,  "clue": "His face is on the $1 bill", "answer": "George Washington" },
+          { "value": 800,  "clue": "It's the currency of Japan", "answer": "The yen" },
+          { "value": 1200, "clue": "Benjamin Franklin is on this bill", "answer": "The $100 bill" },
+          { "value": 1600, "clue": "It's the currency of India", "answer": "The rupee" },
+          { "value": 2000, "clue": "It's the pen name of the mysterious creator of Bitcoin", "answer": "Satoshi Nakamoto" }
         ]
       },
       {
         "name": "Sounds Alike",
         "clues": [
-          { "value": 400,  "clue": "Name both: a daisy, and a baking ingredient", "answer": "Flower / flour" },
-          { "value": 800,  "clue": "Name both: what you see with, and the first-person pronoun", "answer": "Eye / I" },
-          { "value": 1200, "clue": "Name both: a rabbit-like animal, and what grows on your head", "answer": "Hare / hair" },
-          { "value": 1600, "clue": "Name both: a small fruit, and a word meaning to put underground", "answer": "Berry / bury" },
-          { "value": 2000, "clue": "Name both: what a king sits on, and the past tense of throw", "answer": "Throne / thrown" }
+          { "value": 400,  "clue": "A stinging insect & to exist", "answer": "Bee / Be" },
+          { "value": 800,  "clue": "Also & the number after one", "answer": "Too / Two" },
+          { "value": 1200, "clue": "What a baker uses & a rose", "answer": "Flour / Flower" },
+          { "value": 1600, "clue": "Feeble & seven days", "answer": "Weak / Week" },
+          { "value": 2000, "clue": "A couple, a fruit & to peel", "answer": "Pair / Pear / Pare" }
         ]
       },
       {
         "name": "Inventions",
         "clues": [
-          { "value": 400,  "clue": "Alexander Graham Bell invented this in 1876", "answer": "The telephone" },
-          { "value": 800,  "clue": "Thomas Edison made a practical, long-lasting version of this", "answer": "The light bulb" },
-          { "value": 1200, "clue": "Johannes Gutenberg invented this machine around 1440", "answer": "The printing press" },
-          { "value": 1600, "clue": "Samuel Morse's dots and dashes were sent on this device", "answer": "The telegraph" },
-          { "value": 2000, "clue": "Tim Berners-Lee invented this in 1989", "answer": "The World Wide Web" }
+          { "value": 400,  "clue": "Thomas Edison is credited with the first practical one of these", "answer": "The light bulb" },
+          { "value": 800,  "clue": "Tim Berners-Lee invented this \"World Wide\" system in 1989", "answer": "The World Wide Web" },
+          { "value": 1200, "clue": "Galileo used this to discover Jupiter's moons", "answer": "A telescope" },
+          { "value": 1600, "clue": "Velcro was inspired by these sticking to a dog's fur", "answer": "Burrs" },
+          { "value": 2000, "clue": "Percy Spencer invented this appliance after a candy bar melted in his pocket", "answer": "The microwave oven" }
         ]
       },
       {
         "name": "Game Shows",
         "clues": [
           { "value": 400,  "clue": "\"Come on down!\" is the famous call on this show", "answer": "The Price Is Right" },
-          { "value": 800,  "clue": "Contestants spin and \"buy a vowel\" on this show", "answer": "Wheel of Fortune" },
-          { "value": 1200, "clue": "\"Survey says!\"", "answer": "Family Feud" },
-          { "value": 1600, "clue": "Alex Trebek hosted this show for 36 years", "answer": "Jeopardy!" },
-          { "value": 2000, "clue": "\"Is that your final answer?\"", "answer": "Who Wants to Be a Millionaire" }
+          { "value": 800,  "clue": "Pat Sajak hosted this show for over 40 years", "answer": "Wheel of Fortune" },
+          { "value": 1200, "clue": "\"Survey says!\" on this show", "answer": "Family Feud" },
+          { "value": 1600, "clue": "Regis Philbin hosted this million-dollar quiz show in the U.S.", "answer": "Who Wants to Be a Millionaire" },
+          { "value": 2000, "clue": "In 2004, Ken Jennings won this many Jeopardy! games in a row", "answer": "74" }
         ]
       },
       {
         "name": "Winter Sports",
         "clues": [
-          { "value": 400,  "clue": "A Zamboni smooths the ice for figure skating and this sport", "answer": "Hockey" },
-          { "value": 800,  "clue": "Players slide stones and sweep the ice in this sport", "answer": "Curling" },
-          { "value": 1200, "clue": "Shaun White won Olympic gold in the halfpipe in this sport", "answer": "Snowboarding" },
-          { "value": 1600, "clue": "This event combines cross-country skiing and rifle shooting", "answer": "The biathlon" },
-          { "value": 2000, "clue": "Athletes race headfirst down an icy track on a tiny sled in this event", "answer": "Skeleton" }
+          { "value": 400,  "clue": "Players slide stones and sweep the ice in this sport", "answer": "Curling" },
+          { "value": 800,  "clue": "In this Olympic sled event, athletes go headfirst", "answer": "Skeleton" },
+          { "value": 1200, "clue": "This event combines cross-country skiing and rifle shooting", "answer": "Biathlon" },
+          { "value": 1600, "clue": "The first Winter Olympics were held in 1924 in this country", "answer": "France" },
+          { "value": 2000, "clue": "It's the only figure skating jump that takes off facing forward", "answer": "The axel" }
         ]
       }
     ]
   },
   "final": {
     "category": "Sports Trophies",
-    "clue": "The Super Bowl winner receives the trophy named after this legendary Green Bay Packers coach",
-    "answer": "Vince Lombardi",
+    "clue": "The Larry O'Brien Trophy goes to the champions of this league",
+    "answer": "The NBA",
     "seconds": 30
   }
 }

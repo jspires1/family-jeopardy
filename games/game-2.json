@@ -5,60 +5,60 @@
       "name": "State Capitals",
       "clues": [
         { "value": 200,  "clue": "The capital of Texas", "answer": "Austin" },
-        { "value": 400,  "clue": "The capital of California", "answer": "Sacramento" },
+        { "value": 400,  "clue": "The capital of Florida", "answer": "Tallahassee" },
         { "value": 600,  "clue": "The capital of New York", "answer": "Albany" },
-        { "value": 800,  "clue": "The capital of Florida", "answer": "Tallahassee" },
-        { "value": 1000, "clue": "The capital of Nevada", "answer": "Carson City" }
+        { "value": 800,  "clue": "The capital of Pennsylvania", "answer": "Harrisburg" },
+        { "value": 1000, "clue": "The capital of Vermont, the smallest state capital by population", "answer": "Montpelier" }
       ]
     },
     {
       "name": "Inventors",
       "clues": [
-        { "value": 200,  "clue": "He's credited with inventing the practical light bulb", "answer": "Thomas Edison" },
-        { "value": 400,  "clue": "This scientist came up with E = mc²", "answer": "Albert Einstein" },
-        { "value": 600,  "clue": "He made the first telephone call in 1876", "answer": "Alexander Graham Bell" },
-        { "value": 800,  "clue": "These brothers made the first powered airplane flight in 1903", "answer": "The Wright brothers" },
-        { "value": 1000, "clue": "He discovered penicillin in 1928", "answer": "Alexander Fleming" }
+        { "value": 200,  "clue": "He received the first patent for the telephone in 1876", "answer": "Alexander Graham Bell" },
+        { "value": 400,  "clue": "These brothers made the first powered airplane flight at Kitty Hawk", "answer": "The Wright brothers" },
+        { "value": 600,  "clue": "This Serbian-American inventor championed alternating current (AC)", "answer": "Nikola Tesla" },
+        { "value": 800,  "clue": "He invented the cotton gin in 1793", "answer": "Eli Whitney" },
+        { "value": 1000, "clue": "Around 1440, this German invented a printing press with movable type", "answer": "Johannes Gutenberg" }
       ]
     },
     {
       "name": "Rhyme Time",
       "clues": [
-        { "value": 200,  "clue": "A chubby kitty", "answer": "Fat cat" },
-        { "value": 400,  "clue": "A large hog", "answer": "Big pig" },
-        { "value": 600,  "clue": "An insect's cuddle", "answer": "Bug hug" },
-        { "value": 800,  "clue": "Pleasant rodents", "answer": "Nice mice" },
-        { "value": 1000, "clue": "Strange facial hair", "answer": "Weird beard" }
+        { "value": 200,  "clue": "A hilarious rabbit", "answer": "Funny bunny" },
+        { "value": 400,  "clue": "An impolite guy", "answer": "Rude dude" },
+        { "value": 600,  "clue": "A playground for toothy fish", "answer": "Shark park" },
+        { "value": 800,  "clue": "A rubber serpent", "answer": "Fake snake" },
+        { "value": 1000, "clue": "A sketch of a strand of spaghetti", "answer": "Noodle doodle" }
       ]
     },
     {
       "name": "Ocean Life",
       "clues": [
-        { "value": 200,  "clue": "This sea creature has eight arms", "answer": "The octopus" },
-        { "value": 400,  "clue": "Nemo is this kind of fish", "answer": "A clownfish" },
-        { "value": 600,  "clue": "This gentle giant is the largest fish in the sea", "answer": "The whale shark" },
-        { "value": 800,  "clue": "An octopus has this many hearts", "answer": "Three" },
-        { "value": 1000, "clue": "The Great Barrier Reef lies off the coast of this country", "answer": "Australia" }
+        { "value": 200,  "clue": "This eight-armed sea creature squirts ink", "answer": "The octopus" },
+        { "value": 400,  "clue": "It's the largest animal that has ever lived", "answer": "The blue whale" },
+        { "value": 600,  "clue": "This fish swims upstream to lay its eggs in the river where it was born", "answer": "Salmon" },
+        { "value": 800,  "clue": "Clownfish live safely among the stinging tentacles of these", "answer": "Sea anemones" },
+        { "value": 1000, "clue": "In seahorses, it's the males that do this", "answer": "Carry the eggs and give birth" }
       ]
     },
     {
       "name": "TV Time",
       "clues": [
-        { "value": 200,  "clue": "This yellow Nickelodeon character lives in a pineapple under the sea", "answer": "SpongeBob SquarePants" },
-        { "value": 400,  "clue": "Jerry, Elaine, George and Kramer star in this \"show about nothing\"", "answer": "Seinfeld" },
-        { "value": 600,  "clue": "In The Office, Michael Scott manages the Scranton branch of this paper company", "answer": "Dunder Mifflin" },
-        { "value": 800,  "clue": "This British judge was famous for brutally honest critiques on American Idol", "answer": "Simon Cowell" },
-        { "value": 1000, "clue": "He hosted the original U.S. version of Who Wants to Be a Millionaire in 1999", "answer": "Regis Philbin" }
+        { "value": 200,  "clue": "This yellow family lives in Springfield", "answer": "The Simpsons" },
+        { "value": 400,  "clue": "Ross, Rachel and friends hang out at Central Perk on this show", "answer": "Friends" },
+        { "value": 600,  "clue": "Dunder Mifflin is the paper company on this show", "answer": "The Office" },
+        { "value": 800,  "clue": "\"Winter is coming\" on this HBO fantasy series", "answer": "Game of Thrones" },
+        { "value": 1000, "clue": "The kids of \"Stranger Things\" live in this fictional Indiana town", "answer": "Hawkins" }
       ]
     },
     {
       "name": "Football",
       "clues": [
-        { "value": 200,  "clue": "A touchdown is worth this many points", "answer": "Six" },
-        { "value": 400,  "clue": "The NFL's championship game", "answer": "The Super Bowl" },
-        { "value": 600,  "clue": "A football field is this many yards from goal line to goal line", "answer": "100" },
-        { "value": 800,  "clue": "Tackling the ball carrier in his own end zone scores this two-point play", "answer": "A safety" },
-        { "value": 1000, "clue": "Tom Brady won six Super Bowls with the Patriots and one with this team", "answer": "Tampa Bay Buccaneers" }
+        { "value": 200,  "clue": "A touchdown is worth this many points", "answer": "6" },
+        { "value": 400,  "clue": "The Vince Lombardi Trophy goes to the winner of this game", "answer": "The Super Bowl" },
+        { "value": 600,  "clue": "This quarterback won a record 7 Super Bowls", "answer": "Tom Brady" },
+        { "value": 800,  "clue": "The Green Bay Packers play at this stadium", "answer": "Lambeau Field" },
+        { "value": 1000, "clue": "In 1972, this team had the NFL's only perfect season, including the Super Bowl", "answer": "The Miami Dolphins" }
       ]
     }
   ],
@@ -67,69 +67,69 @@
       {
         "name": "Mythology",
         "clues": [
-          { "value": 400,  "clue": "He was king of the Greek gods", "answer": "Zeus" },
-          { "value": 800,  "clue": "This Norse god of thunder carries a hammer", "answer": "Thor" },
-          { "value": 1200, "clue": "This Greek hero's only weak spot was his heel", "answer": "Achilles" },
-          { "value": 1600, "clue": "This Greek goddess of wisdom is the namesake of Athens", "answer": "Athena" },
-          { "value": 2000, "clue": "This winged horse sprang from the neck of Medusa", "answer": "Pegasus" }
+          { "value": 400,  "clue": "He was the king of the Greek gods", "answer": "Zeus" },
+          { "value": 800,  "clue": "This Greek hero's only weak spot was his heel", "answer": "Achilles" },
+          { "value": 1200, "clue": "It's the name of Thor's hammer", "answer": "Mjölnir" },
+          { "value": 1600, "clue": "The Romans called the Greek war god Ares by this name", "answer": "Mars" },
+          { "value": 2000, "clue": "She opened a jar (often called a box) that let evil into the world", "answer": "Pandora" }
         ]
       },
       {
         "name": "Name the Artist",
         "clues": [
-          { "value": 400,  "clue": "Name the artist who painted this", "answer": "Leonardo da Vinci", "image": "art-mona-lisa.jpg" },
-          { "value": 800,  "clue": "Name the artist who painted this", "answer": "Vincent van Gogh", "image": "art-starry-night.jpg" },
-          { "value": 1200, "clue": "This scene is painted on the ceiling of the Sistine Chapel. Name the artist", "answer": "Michelangelo", "image": "art-creation-of-adam.jpg" },
-          { "value": 1600, "clue": "Name the Norwegian artist who painted this", "answer": "Edvard Munch", "image": "art-the-scream.jpg" },
-          { "value": 2000, "clue": "Name the Dutch artist who painted this \"Girl with a Pearl Earring\"", "answer": "Johannes Vermeer", "image": "art-pearl-earring.jpg" }
+          { "value": 400,  "image": "art-mona-lisa.jpg", "clue": "Name the artist who painted this", "answer": "Leonardo da Vinci" },
+          { "value": 800,  "image": "art-starry-night.jpg", "clue": "Name the artist who painted this", "answer": "Vincent van Gogh" },
+          { "value": 1200, "image": "art-creation-of-adam.jpg", "clue": "This scene is painted on the ceiling of the Sistine Chapel. Name the artist", "answer": "Michelangelo" },
+          { "value": 1600, "image": "art-the-scream.jpg", "clue": "Name the Norwegian artist who painted this", "answer": "Edvard Munch" },
+          { "value": 2000, "image": "art-pearl-earring.jpg", "clue": "Name the Dutch artist who painted this \"Girl with a Pearl Earring\"", "answer": "Johannes Vermeer" }
         ]
       },
       {
         "name": "Fruits & Veggies",
         "clues": [
-          { "value": 400,  "clue": "Popeye gets his strength from this leafy vegetable", "answer": "Spinach" },
-          { "value": 800,  "clue": "Raisins are dried versions of this fruit", "answer": "Grapes" },
-          { "value": 1200, "clue": "Botanically, this ketchup ingredient is a fruit, not a vegetable", "answer": "The tomato" },
-          { "value": 1600, "clue": "This red fruit wears its seeds on the outside", "answer": "The strawberry" },
-          { "value": 2000, "clue": "This spiky Southeast Asian fruit is famous for its terrible smell", "answer": "Durian" }
+          { "value": 400,  "clue": "A raisin is a dried one of these", "answer": "A grape" },
+          { "value": 800,  "clue": "Guacamole is made from this fruit", "answer": "Avocado" },
+          { "value": 1200, "clue": "In Britain, this purple vegetable is called an aubergine", "answer": "Eggplant" },
+          { "value": 1600, "clue": "In 1893, the U.S. Supreme Court ruled this fruit was legally a vegetable", "answer": "The tomato" },
+          { "value": 2000, "clue": "This spiky Southeast Asian fruit smells so bad it's banned on some trains", "answer": "Durian" }
         ]
       },
       {
         "name": "Before & After",
         "clues": [
-          { "value": 400,  "clue": "Ballpark food + where Snoopy sleeps", "answer": "Hot doghouse" },
-          { "value": 800,  "clue": "A classic American dessert + a circle graph", "answer": "Apple pie chart" },
-          { "value": 1200, "clue": "Disney's famous rodent + a device for catching rodents", "answer": "Mickey Mousetrap" },
-          { "value": 1600, "clue": "A famous singer + George Lucas's space saga", "answer": "Pop Star Wars" },
-          { "value": 2000, "clue": "He flew a kite in a thunderstorm + the 32nd president", "answer": "Benjamin Franklin Roosevelt" }
+          { "value": 400,  "clue": "A classic baked treat + a blue Sesame Street Muppet", "answer": "Chocolate chip Cookie Monster" },
+          { "value": 800,  "clue": "A Kentucky fast-food chain + a Disney hen who thinks the sky is falling", "answer": "Kentucky Fried Chicken Little" },
+          { "value": 1200, "clue": "The 1773 protest in a harbor + a wild partier", "answer": "Boston Tea Party animal" },
+          { "value": 1600, "clue": "A Founding Father with a kite + the WWII president", "answer": "Benjamin Franklin Delano Roosevelt" },
+          { "value": 2000, "clue": "The Beatles' 1969 album with a famous crosswalk + Wile E. Coyote's speedy rival", "answer": "Abbey Road Runner" }
         ]
       },
       {
         "name": "Broadway",
         "clues": [
-          { "value": 400,  "clue": "\"The hills are alive\" in this musical", "answer": "The Sound of Music" },
-          { "value": 800,  "clue": "This hip-hop musical tells the story of the Founding Father on the $10 bill", "answer": "Hamilton" },
-          { "value": 1200, "clue": "Elphaba sings \"Defying Gravity\" in this musical", "answer": "Wicked" },
-          { "value": 1600, "clue": "\"Memory\" is the big song in this musical about felines", "answer": "Cats" },
-          { "value": 2000, "clue": "Jean Valjean is the hero of this musical set in France", "answer": "Les Misérables" }
+          { "value": 400,  "clue": "This hip-hop musical tells the story of a Founding Father on the $10 bill", "answer": "Hamilton" },
+          { "value": 800,  "clue": "\"Memory\" is the big song in this musical about felines", "answer": "Cats" },
+          { "value": 1200, "clue": "This musical tells the backstory of Elphaba, the Wicked Witch of the West", "answer": "Wicked" },
+          { "value": 1600, "clue": "Jean Valjean is the hero of this musical set in France", "answer": "Les Misérables" },
+          { "value": 2000, "clue": "\"Seasons of Love\" is the anthem of this musical set in New York's East Village", "answer": "Rent" }
         ]
       },
       {
         "name": "Hockey",
         "clues": [
-          { "value": 400,  "clue": "Hockey players hit this flat rubber disk", "answer": "A puck" },
-          { "value": 800,  "clue": "This player was nicknamed \"The Great One\"", "answer": "Wayne Gretzky" },
-          { "value": 1200, "clue": "Fans throw these on the ice after a player scores three goals", "answer": "Hats" },
-          { "value": 1600, "clue": "This country is considered the birthplace of modern hockey", "answer": "Canada" },
-          { "value": 2000, "clue": "The U.S. upset of the Soviet Union at the 1980 Olympics is known as this", "answer": "The Miracle on Ice" }
+          { "value": 400,  "clue": "NHL champions win this trophy", "answer": "The Stanley Cup" },
+          { "value": 800,  "clue": "He was nicknamed \"The Great One\"", "answer": "Wayne Gretzky" },
+          { "value": 1200, "clue": "It's three goals by one player in a single game", "answer": "A hat trick" },
+          { "value": 1600, "clue": "This Original Six team plays in Montreal", "answer": "The Canadiens" },
+          { "value": 2000, "clue": "The U.S. Olympic team's upset of the Soviet Union in 1980 got this nickname", "answer": "The Miracle on Ice" }
         ]
       }
     ]
   },
   "final": {
     "category": "World Capitals",
-    "clue": "The Danube River divides this European capital into two historic halves, Buda and Pest",
-    "answer": "Budapest",
+    "clue": "It's the only national capital that borders two other countries",
+    "answer": "Bratislava (Slovakia)",
     "seconds": 30
   }
 }

@@ -4,61 +4,61 @@
     {
       "name": "Put Them Together",
       "clues": [
-        { "value": 200,  "clue": "The star in our sky + a blossom", "answer": "Sunflower" },
-        { "value": 400,  "clue": "Toast spread + a pesky insect", "answer": "Butterfly" },
-        { "value": 600,  "clue": "When the sun is down + a female horse", "answer": "Nightmare" },
-        { "value": 800,  "clue": "A bee's sweet product + what orbits the Earth", "answer": "Honeymoon" },
-        { "value": 1000, "clue": "What you hear with + a wedding band", "answer": "Earring" }
+        { "value": 200,  "clue": "A sweet bee product + Earth's satellite", "answer": "Honeymoon" },
+        { "value": 400,  "clue": "Something you spread on toast + a buzzing pest", "answer": "Butterfly" },
+        { "value": 600,  "clue": "A coffee mug + a plank of wood", "answer": "Cupboard" },
+        { "value": 800,  "clue": "An automobile + a dog or cat", "answer": "Carpet" },
+        { "value": 1000, "clue": "The time after dusk + a female horse", "answer": "Nightmare" }
       ]
     },
     {
       "name": "Planet Earth",
       "clues": [
-        { "value": 200,  "clue": "Molten rock that flows out of a volcano", "answer": "Lava" },
-        { "value": 400,  "clue": "This is the largest ocean on Earth", "answer": "The Pacific" },
-        { "value": 600,  "clue": "This is the name for the hot center of the Earth", "answer": "The core" },
-        { "value": 800,  "clue": "This scale was famously used to measure earthquake strength", "answer": "The Richter scale" },
-        { "value": 1000, "clue": "This supercontinent broke apart about 200 million years ago", "answer": "Pangaea" }
+        { "value": 200,  "clue": "It's the largest continent", "answer": "Asia" },
+        { "value": 400,  "clue": "The Earth's layers are the crust, the mantle and this, at the center", "answer": "The core" },
+        { "value": 600,  "clue": "This imaginary line divides the Northern and Southern Hemispheres", "answer": "The equator" },
+        { "value": 800,  "clue": "It's the largest hot desert in the world", "answer": "The Sahara" },
+        { "value": 1000, "clue": "This supercontinent began breaking apart about 200 million years ago", "answer": "Pangaea" }
       ]
     },
     {
       "name": "Mammals",
       "clues": [
-        { "value": 200,  "clue": "This is the largest land animal on Earth", "answer": "The African elephant" },
-        { "value": 400,  "clue": "This is the only mammal that can truly fly", "answer": "The bat" },
-        { "value": 600,  "clue": "A group of lions is called this", "answer": "A pride" },
-        { "value": 800,  "clue": "A baby kangaroo is called this", "answer": "A joey" },
-        { "value": 1000, "clue": "The platypus and the echidna are the only mammals that do this", "answer": "Lay eggs" }
+        { "value": 200,  "clue": "It's the only mammal that can truly fly", "answer": "The bat" },
+        { "value": 400,  "clue": "A baby kangaroo is called this", "answer": "A joey" },
+        { "value": 600,  "clue": "It's the tallest mammal", "answer": "The giraffe" },
+        { "value": 800,  "clue": "This gentle \"sea cow\" swims in Florida's waters", "answer": "The manatee" },
+        { "value": 1000, "clue": "The platypus and the echidna are this rare kind of egg-laying mammal", "answer": "Monotremes" }
       ]
     },
     {
       "name": "Princesses",
       "clues": [
-        { "value": 200,  "clue": "She leaves a glass slipper behind at the ball", "answer": "Cinderella" },
-        { "value": 400,  "clue": "This mermaid princess has a crab friend named Sebastian", "answer": "Ariel" },
-        { "value": 600,  "clue": "She falls into a deep sleep after pricking her finger on a spinning wheel", "answer": "Aurora (Sleeping Beauty)" },
-        { "value": 800,  "clue": "This princess has a pet tiger named Rajah", "answer": "Jasmine" },
-        { "value": 1000, "clue": "She starred in Disney's very first full-length animated film, from 1937", "answer": "Snow White" }
+        { "value": 200,  "clue": "This princess has 70 feet of magic hair", "answer": "Rapunzel" },
+        { "value": 400,  "clue": "She left a glass slipper behind at the ball", "answer": "Cinderella" },
+        { "value": 600,  "clue": "Mulan disguises herself to fight in this country's army", "answer": "China" },
+        { "value": 800,  "clue": "Known as \"the People's Princess,\" she died in 1997", "answer": "Princess Diana" },
+        { "value": 1000, "clue": "This Hollywood star of \"Rear Window\" became Princess of Monaco", "answer": "Grace Kelly" }
       ]
     },
     {
       "name": "The Olympics",
       "clues": [
-        { "value": 200,  "clue": "The Olympic flag has this many rings", "answer": "Five" },
-        { "value": 400,  "clue": "This swimmer is the most decorated Olympian of all time", "answer": "Michael Phelps" },
-        { "value": 600,  "clue": "The ancient Olympic Games began in this country", "answer": "Greece" },
-        { "value": 800,  "clue": "Sprinter Usain Bolt represented this Caribbean country", "answer": "Jamaica" },
-        { "value": 1000, "clue": "This U.S. city will host the 2028 Summer Olympics", "answer": "Los Angeles" }
+        { "value": 200,  "clue": "The Olympic flag has this many rings", "answer": "5" },
+        { "value": 400,  "clue": "This swimmer has won a record 23 Olympic gold medals", "answer": "Michael Phelps" },
+        { "value": 600,  "clue": "This city hosted the 2024 Summer Olympics", "answer": "Paris" },
+        { "value": 800,  "clue": "The first modern Olympics were held here in 1896", "answer": "Athens" },
+        { "value": 1000, "clue": "Jesse Owens won 4 gold medals at the 1936 Olympics in this city", "answer": "Berlin" }
       ]
     },
     {
       "name": "Famous Faces",
       "clues": [
-        { "value": 200,  "clue": "This basketball legend led the Chicago Bulls to six championships in the 1990s", "answer": "Michael Jordan" },
-        { "value": 400,  "clue": "\"You get a car! You get a car!\" this talk show host shouted in 2004", "answer": "Oprah Winfrey" },
-        { "value": 600,  "clue": "This golfer won the 1997 Masters at just 21 years old", "answer": "Tiger Woods" },
-        { "value": 800,  "clue": "He played Harry Potter in all eight films", "answer": "Daniel Radcliffe" },
-        { "value": 1000, "clue": "This Canadian singer's \"My Heart Will Go On\" was the theme from Titanic", "answer": "Céline Dion" }
+        { "value": 200,  "clue": "This British queen reigned for 70 years", "answer": "Queen Elizabeth II" },
+        { "value": 400,  "clue": "He co-founded Microsoft with Paul Allen", "answer": "Bill Gates" },
+        { "value": 600,  "clue": "This TV chef is famous for yelling on \"Hell's Kitchen\"", "answer": "Gordon Ramsay" },
+        { "value": 800,  "clue": "He runs Tesla and SpaceX", "answer": "Elon Musk" },
+        { "value": 1000, "clue": "This physicist wrote \"A Brief History of Time\"", "answer": "Stephen Hawking" }
       ]
     }
   ],
@@ -67,69 +67,69 @@
       {
         "name": "Famous Explorers",
         "clues": [
-          { "value": 400,  "clue": "In 1492 he \"sailed the ocean blue\"", "answer": "Christopher Columbus" },
-          { "value": 800,  "clue": "This Venetian traveled to China and met Kublai Khan", "answer": "Marco Polo" },
-          { "value": 1200, "clue": "Meriwether Lewis's partner exploring the American West", "answer": "William Clark" },
-          { "value": 1600, "clue": "His expedition was the first to sail around the world", "answer": "Ferdinand Magellan" },
-          { "value": 2000, "clue": "He led the first team to reach the South Pole, in 1911", "answer": "Roald Amundsen" }
+          { "value": 400,  "clue": "In 1492, he sailed the ocean blue", "answer": "Christopher Columbus" },
+          { "value": 800,  "clue": "He led the first expedition to sail around the world, though he died on the way", "answer": "Ferdinand Magellan" },
+          { "value": 1200, "clue": "In 1911, this Norwegian was the first to reach the South Pole", "answer": "Roald Amundsen" },
+          { "value": 1600, "clue": "This merchant from Venice traveled to the court of Kublai Khan", "answer": "Marco Polo" },
+          { "value": 2000, "clue": "He reached the top of Mount Everest with Edmund Hillary in 1953", "answer": "Tenzing Norgay" }
         ]
       },
       {
         "name": "Languages",
         "clues": [
-          { "value": 400,  "clue": "\"Hola\" means hello in this language", "answer": "Spanish" },
-          { "value": 800,  "clue": "\"Merci\" means thank you in this language", "answer": "French" },
-          { "value": 1200, "clue": "\"Danke\" means thank you in this language", "answer": "German" },
-          { "value": 1600, "clue": "This language has the most native speakers in the world", "answer": "Mandarin Chinese" },
-          { "value": 2000, "clue": "\"Mahalo\" means thank you in this language", "answer": "Hawaiian" }
+          { "value": 400,  "clue": "It's the main language of Brazil", "answer": "Portuguese" },
+          { "value": 800,  "clue": "\"Danke\" means \"thank you\" in this language", "answer": "German" },
+          { "value": 1200, "clue": "Switzerland has this many official languages", "answer": "4" },
+          { "value": 1600, "clue": "More people speak this as their first language than any other", "answer": "Mandarin Chinese" },
+          { "value": 2000, "clue": "Spoken in parts of Spain and France, it isn't related to any other known language", "answer": "Basque" }
         ]
       },
       {
         "name": "Trees & Plants",
         "clues": [
           { "value": 400,  "clue": "Acorns grow on this tree", "answer": "The oak" },
-          { "value": 800,  "clue": "Plants make food from sunlight in this process", "answer": "Photosynthesis" },
-          { "value": 1200, "clue": "These California giants are the tallest trees in the world", "answer": "Redwoods" },
-          { "value": 1600, "clue": "This carnivorous plant snaps shut on insects", "answer": "The Venus flytrap" },
-          { "value": 2000, "clue": "Bamboo is actually a type of this plant", "answer": "Grass" }
+          { "value": 800,  "clue": "The world's tallest trees are this kind, in California", "answer": "Redwoods" },
+          { "value": 1200, "clue": "Plants use sunlight to make food through this process", "answer": "Photosynthesis" },
+          { "value": 1600, "clue": "\"Leaves of three, let it be\" warns you about this plant", "answer": "Poison ivy" },
+          { "value": 2000, "clue": "The Venus flytrap grows in the wild only in these two U.S. states", "answer": "North and South Carolina" }
         ]
       },
       {
         "name": "Sitcoms",
         "clues": [
-          { "value": 400,  "clue": "This animated family lives in Springfield", "answer": "The Simpsons" },
-          { "value": 800,  "clue": "Physicist Sheldon Cooper is a star of this sitcom", "answer": "The Big Bang Theory" },
-          { "value": 1200, "clue": "Phil, Claire and Jay belong to this mockumentary family", "answer": "Modern Family" },
-          { "value": 1600, "clue": "The bar in Cheers is in this city", "answer": "Boston" },
-          { "value": 2000, "clue": "Leslie Knope works for the town of Pawnee, Indiana, in this sitcom", "answer": "Parks and Recreation" }
+          { "value": 400,  "clue": "Sheldon Cooper is a physicist on this show", "answer": "The Big Bang Theory" },
+          { "value": 800,  "clue": "Jerry, George, Elaine and Kramer star in this \"show about nothing\"", "answer": "Seinfeld" },
+          { "value": 1200, "clue": "This show is set in the Parks Department of Pawnee, Indiana", "answer": "Parks and Recreation" },
+          { "value": 1600, "clue": "The Dunphys and the Pritchetts are the families on this show", "answer": "Modern Family" },
+          { "value": 2000, "clue": "In this \"Cheers\" spinoff, Kelsey Grammer plays a radio psychiatrist", "answer": "Frasier" }
         ]
       },
       {
         "name": "Before & After",
         "clues": [
-          { "value": 400,  "clue": "The princess with seven dwarfs + the president's home", "answer": "Snow White House" },
-          { "value": 800,  "clue": "Frozen breaded seafood + a simple drawing of a person", "answer": "Fish stick figure" },
-          { "value": 1200, "clue": "A cozy winter drink + a classic cookie", "answer": "Hot chocolate chip cookie" },
-          { "value": 1600, "clue": "The NFL championship + a breakfast dish", "answer": "Super Bowl of cereal" },
-          { "value": 2000, "clue": "A 1939 Civil War film epic + a Dutch landmark that grinds grain", "answer": "Gone with the Windmill" }
+          { "value": 400,  "clue": "A fluffy carnival treat + a Halloween candy", "answer": "Cotton candy corn" },
+          { "value": 800,  "clue": "A classic American dessert + a circle graph", "answer": "Apple pie chart" },
+          { "value": 1200, "clue": "A 1987 Patrick Swayze film + an ABBA hit", "answer": "Dirty Dancing Queen" },
+          { "value": 1600, "clue": "A Disney movie about a lion cub + a giant ape", "answer": "The Lion King Kong" },
+          { "value": 2000, "clue": "A Renaissance genius + a Dan Brown thriller", "answer": "Leonardo da Vinci Code" }
         ]
       },
       {
         "name": "Racing",
         "clues": [
-          { "value": 400,  "clue": "The Kentucky Derby is a race for these animals", "answer": "Horses" },
-          { "value": 800,  "clue": "This NASCAR race is called \"The Great American Race\"", "answer": "The Daytona 500" },
-          { "value": 1200, "clue": "This flag waves when the winner crosses the finish line", "answer": "The checkered flag" },
-          { "value": 1600, "clue": "Winning the Kentucky Derby, Preakness and Belmont is called this", "answer": "The Triple Crown" },
-          { "value": 2000, "clue": "This Formula 1 race winds through the streets of a tiny European country", "answer": "The Monaco Grand Prix" }
+          { "value": 400,  "clue": "The Indianapolis 500 is this many miles long", "answer": "500" },
+          { "value": 800,  "clue": "Dale Earnhardt was a legend of this stock-car racing series", "answer": "NASCAR" },
+          { "value": 1200, "clue": "This famous French endurance race lasts 24 hours", "answer": "The 24 Hours of Le Mans" },
+          { "value": 1600, "clue": "The Kentucky Derby winner gets a blanket of these flowers", "answer": "Roses" },
+          { "value": 2000, "clue": "The overall leader of the Tour de France wears a jersey in this color", "answer": "Yellow" }
         ]
       }
     ]
   },
   "final": {
     "category": "American Documents",
-    "clue": "Adopted in 1776, this document begins \"When in the Course of human events...\"",
-    "answer": "The Declaration of Independence",
+    "clue": "John Adams and this man were the only signers of the Declaration of Independence to become president",
+    "answer": "Thomas Jefferson",
     "seconds": 30
   }
 }

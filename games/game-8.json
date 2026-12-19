@@ -4,61 +4,61 @@
     {
       "name": "Famous Foods",
       "clues": [
-        { "value": 200,  "clue": "The cheesesteak is this city's signature sandwich", "answer": "Philadelphia" },
-        { "value": 400,  "clue": "Deep-dish pizza is a specialty of this city", "answer": "Chicago" },
-        { "value": 600,  "clue": "Beignets and gumbo are famous in this Louisiana city", "answer": "New Orleans" },
-        { "value": 800,  "clue": "This state grows more potatoes than any other", "answer": "Idaho" },
-        { "value": 1000, "clue": "Unlike creamy New England clam chowder, this city's version has a tomato base", "answer": "Manhattan" }
+        { "value": 200,  "clue": "This sandwich of beef and melted cheese is Philadelphia's specialty", "answer": "The cheesesteak" },
+        { "value": 400,  "clue": "This city is famous for deep-dish pizza", "answer": "Chicago" },
+        { "value": 600,  "clue": "Buffalo wings were first made in Buffalo in this state", "answer": "New York" },
+        { "value": 800,  "clue": "This Mexican dish's name means \"little donkey\"", "answer": "Burrito" },
+        { "value": 1000, "clue": "This famous roast duck dish is named for the old name of China's capital", "answer": "Peking duck" }
       ]
     },
     {
       "name": "Country Music",
       "clues": [
         { "value": 200,  "clue": "She sang \"Jolene\" and \"9 to 5\"", "answer": "Dolly Parton" },
-        { "value": 400,  "clue": "This Tennessee city is called \"Music City\"", "answer": "Nashville" },
-        { "value": 600,  "clue": "This singer was known as \"The Man in Black\"", "answer": "Johnny Cash" },
-        { "value": 800,  "clue": "He had \"Friends in Low Places\"", "answer": "Garth Brooks" },
-        { "value": 1000, "clue": "This American Idol winner sang \"Before He Cheats\"", "answer": "Carrie Underwood" }
+        { "value": 400,  "clue": "He was \"The Man in Black\"", "answer": "Johnny Cash" },
+        { "value": 600,  "clue": "Nashville's famous country music show is the \"Grand Ole\" this", "answer": "Opry" },
+        { "value": 800,  "clue": "He sang \"Friends in Low Places\"", "answer": "Garth Brooks" },
+        { "value": 1000, "clue": "She had a 1961 hit with \"Crazy,\" written by Willie Nelson", "answer": "Patsy Cline" }
       ]
     },
     {
       "name": "Palindromes",
       "clues": [
-        { "value": 200,  "clue": "Another word for mother", "answer": "Mom" },
-        { "value": 400,  "clue": "12 o'clock in the daytime", "answer": "Noon" },
-        { "value": 600,  "clue": "A small boat you paddle", "answer": "Kayak" },
-        { "value": 800,  "clue": "This system finds aircraft using radio waves", "answer": "Radar" },
-        { "value": 1000, "clue": "A speedy vehicle at the Indy 500", "answer": "Racecar" }
+        { "value": 200,  "clue": "Twelve o'clock in the daytime", "answer": "Noon" },
+        { "value": 400,  "clue": "A small boat you paddle", "answer": "Kayak" },
+        { "value": 600,  "clue": "This detection system uses radio waves", "answer": "Radar" },
+        { "value": 800,  "clue": "A fast car built for the track", "answer": "Racecar" },
+        { "value": 1000, "clue": "This shoulder \"cuff\" is a common sports injury", "answer": "Rotator" }
       ]
     },
     {
       "name": "Science & Nature",
       "clues": [
-        { "value": 200,  "clue": "H2O is the chemical formula for this", "answer": "Water" },
-        { "value": 400,  "clue": "This planet is nicknamed the Red Planet", "answer": "Mars" },
-        { "value": 600,  "clue": "This is the hardest natural substance on Earth", "answer": "Diamond" },
-        { "value": 800,  "clue": "This part of the cell is famously called its \"powerhouse\"", "answer": "Mitochondria" },
-        { "value": 1000, "clue": "This gas makes up about 78% of Earth's atmosphere", "answer": "Nitrogen" }
+        { "value": 200,  "clue": "H2O", "answer": "Water" },
+        { "value": 400,  "clue": "Plants take in this gas and give off oxygen", "answer": "Carbon dioxide" },
+        { "value": 600,  "clue": "This force keeps you on the ground", "answer": "Gravity" },
+        { "value": 800,  "clue": "It's the center of an atom", "answer": "The nucleus" },
+        { "value": 1000, "clue": "Light travels about this many miles per second", "answer": "186,000" }
       ]
     },
     {
       "name": "Video Games",
       "clues": [
-        { "value": 200,  "clue": "Nintendo's famous mustached plumber", "answer": "Mario" },
-        { "value": 400,  "clue": "Sega's speedy blue hedgehog", "answer": "Sonic" },
-        { "value": 600,  "clue": "This 2006 Nintendo console had players swinging motion controllers at their TVs", "answer": "The Wii" },
-        { "value": 800,  "clue": "This block-building game, first released in 2009, features Creepers", "answer": "Minecraft" },
-        { "value": 1000, "clue": "Master Chief is the hero of this Xbox series", "answer": "Halo" }
+        { "value": 200,  "clue": "Sonic is this kind of animal", "answer": "A hedgehog" },
+        { "value": 400,  "clue": "In Minecraft, these green creatures sneak up and explode", "answer": "Creepers" },
+        { "value": 600,  "clue": "Link is the hero of this series", "answer": "The Legend of Zelda" },
+        { "value": 800,  "clue": "Pikachu is this type of Pokémon", "answer": "Electric" },
+        { "value": 1000, "clue": "This 1972 Atari game was based on table tennis", "answer": "Pong" }
       ]
     },
     {
       "name": "Soccer",
       "clues": [
-        { "value": 200,  "clue": "This is the only player allowed to use their hands", "answer": "The goalkeeper" },
-        { "value": 400,  "clue": "The referee shows this color card to send a player off", "answer": "Red" },
-        { "value": 600,  "clue": "When one player scores three goals in a game, it's called this", "answer": "A hat trick" },
-        { "value": 800,  "clue": "Lionel Messi led this country to win the 2022 World Cup", "answer": "Argentina" },
-        { "value": 1000, "clue": "This country has won the most men's World Cups, with five", "answer": "Brazil" }
+        { "value": 200,  "clue": "It's the only player who can use their hands", "answer": "The goalkeeper" },
+        { "value": 400,  "clue": "Lionel Messi plays for this country", "answer": "Argentina" },
+        { "value": 600,  "clue": "This kick is taken from 12 yards out", "answer": "A penalty kick" },
+        { "value": 800,  "clue": "This country has won the most World Cups, with 5", "answer": "Brazil" },
+        { "value": 1000, "clue": "This English club plays at Old Trafford", "answer": "Manchester United" }
       ]
     }
   ],
@@ -67,69 +67,69 @@
       {
         "name": "Rivers & Lakes",
         "clues": [
-          { "value": 400,  "clue": "This is the longest river in Africa", "answer": "The Nile" },
-          { "value": 800,  "clue": "Superior, Michigan, Huron, Erie and this make up the Great Lakes", "answer": "Ontario" },
-          { "value": 1200, "clue": "This river flows through London", "answer": "The Thames" },
-          { "value": 1600, "clue": "This river flows through Paris", "answer": "The Seine" },
-          { "value": 2000, "clue": "Lake Baikal, the deepest lake in the world, is in this region of Russia", "answer": "Siberia" }
+          { "value": 400,  "clue": "It's the longest river in the United States", "answer": "The Missouri" },
+          { "value": 800,  "clue": "Lake Titicaca sits on the border of Peru and this country", "answer": "Bolivia" },
+          { "value": 1200, "clue": "This river flows through Baghdad", "answer": "The Tigris" },
+          { "value": 1600, "clue": "The world's deepest lake is this one in Siberia", "answer": "Lake Baikal" },
+          { "value": 2000, "clue": "Victoria Falls is on this African river", "answer": "The Zambezi" }
         ]
       },
       {
         "name": "Colonial America",
         "clues": [
           { "value": 400,  "clue": "The Pilgrims sailed to America on this ship in 1620", "answer": "The Mayflower" },
-          { "value": 800,  "clue": "In 1607, this became the first permanent English settlement in America", "answer": "Jamestown" },
-          { "value": 1200, "clue": "Paul Revere's signal: \"one if by land, two if by\" this", "answer": "Sea" },
-          { "value": 1600, "clue": "There were this many original colonies", "answer": "13" },
-          { "value": 2000, "clue": "Pocahontas married this English settler", "answer": "John Rolfe" }
+          { "value": 800,  "clue": "William Penn founded this colony", "answer": "Pennsylvania" },
+          { "value": 1200, "clue": "Pocahontas married this English tobacco farmer", "answer": "John Rolfe" },
+          { "value": 1600, "clue": "In 1692, a panic in this Massachusetts town led to famous witch trials", "answer": "Salem" },
+          { "value": 2000, "clue": "The \"Lost Colony\" vanished from this island in present-day North Carolina", "answer": "Roanoke" }
         ]
       },
       {
         "name": "Crossword Clues \"B\"",
         "clues": [
-          { "value": 400,  "clue": "Honey maker (3 letters)", "answer": "Bee" },
-          { "value": 800,  "clue": "Large animal that hibernates (4)", "answer": "Bear" },
-          { "value": 1200, "clue": "One of 206 in your body (4)", "answer": "Bone" },
-          { "value": 1600, "clue": "European country whose capital is Brussels (7)", "answer": "Belgium" },
-          { "value": 2000, "clue": "Capital of Thailand (7)", "answer": "Bangkok" }
+          { "value": 400,  "clue": "Honey maker (3)", "answer": "Bee" },
+          { "value": 800,  "clue": "Lima or pinto (4)", "answer": "Bean" },
+          { "value": 1200, "clue": "Groom's partner (5)", "answer": "Bride" },
+          { "value": 1600, "clue": "Floating marker in a harbor (4)", "answer": "Buoy" },
+          { "value": 2000, "clue": "Long, crusty French loaf (8)", "answer": "Baguette" }
         ]
       },
       {
         "name": "Animal Groups",
         "clues": [
           { "value": 400,  "clue": "A group of wolves", "answer": "A pack" },
-          { "value": 800,  "clue": "A group of fish", "answer": "A school" },
-          { "value": 1200, "clue": "A group of geese on the ground", "answer": "A gaggle" },
-          { "value": 1600, "clue": "A group of crows", "answer": "A murder" },
-          { "value": 2000, "clue": "A group of owls", "answer": "A parliament" }
+          { "value": 800,  "clue": "A group of lions", "answer": "A pride" },
+          { "value": 1200, "clue": "A group of crows", "answer": "A murder" },
+          { "value": 1600, "clue": "A group of owls", "answer": "A parliament" },
+          { "value": 2000, "clue": "A group of flamingos", "answer": "A flamboyance" }
         ]
       },
       {
         "name": "Fairy Tales",
         "clues": [
-          { "value": 400,  "clue": "She sampled the Three Bears' porridge", "answer": "Goldilocks" },
-          { "value": 800,  "clue": "She let down her long hair from a tower", "answer": "Rapunzel" },
-          { "value": 1200, "clue": "These siblings left a trail of breadcrumbs in the woods", "answer": "Hansel and Gretel" },
-          { "value": 1600, "clue": "These German brothers collected many famous fairy tales", "answer": "The Brothers Grimm" },
-          { "value": 2000, "clue": "A queen must guess this imp's name to keep her baby", "answer": "Rumpelstiltskin" }
+          { "value": 400,  "clue": "She ate the three bears' porridge", "answer": "Goldilocks" },
+          { "value": 800,  "clue": "This brother and sister find a house made of candy", "answer": "Hansel and Gretel" },
+          { "value": 1200, "clue": "This little man spun straw into gold", "answer": "Rumpelstiltskin" },
+          { "value": 1600, "clue": "The Brothers Grimm came from this country", "answer": "Germany" },
+          { "value": 2000, "clue": "This Danish author wrote \"The Little Mermaid\"", "answer": "Hans Christian Andersen" }
         ]
       },
       {
         "name": "Sports Legends",
         "clues": [
           { "value": 400,  "clue": "This boxer said he could \"float like a butterfly, sting like a bee\"", "answer": "Muhammad Ali" },
-          { "value": 800,  "clue": "This tennis star won 23 Grand Slam singles titles; her sister is Venus", "answer": "Serena Williams" },
-          { "value": 1200, "clue": "This quarterback won seven Super Bowls", "answer": "Tom Brady" },
-          { "value": 1600, "clue": "Simone Biles is a legend in this sport", "answer": "Gymnastics" },
-          { "value": 2000, "clue": "Jesse Owens won four gold medals at the 1936 Olympics in this city", "answer": "Berlin" }
+          { "value": 800,  "clue": "This Bulls star wore #23 and won 6 NBA titles", "answer": "Michael Jordan" },
+          { "value": 1200, "clue": "This tennis star won 23 Grand Slam singles titles", "answer": "Serena Williams" },
+          { "value": 1600, "clue": "In 1976, this gymnast scored the first perfect 10 at the Olympics", "answer": "Nadia Comăneci" },
+          { "value": 2000, "clue": "In 1939, this Yankee called himself \"the luckiest man on the face of the earth\"", "answer": "Lou Gehrig" }
         ]
       }
     ]
   },
   "final": {
     "category": "Theme Parks",
-    "clue": "Walt Disney World is near this Florida city",
-    "answer": "Orlando",
+    "clue": "Walt Disney World's Magic Kingdom in Florida opened in this year",
+    "answer": "1971",
     "seconds": 30
   }
 }

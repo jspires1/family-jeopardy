@@ -4,61 +4,61 @@
     {
       "name": "U.S. Geography",
       "clues": [
-        { "value": 200,  "clue": "This is the largest U.S. state by area", "answer": "Alaska" },
-        { "value": 400,  "clue": "This is the smallest U.S. state by area", "answer": "Rhode Island" },
-        { "value": 600,  "clue": "This is the only state made up entirely of islands", "answer": "Hawaii" },
-        { "value": 800,  "clue": "Arizona, Colorado, New Mexico and this state meet at the Four Corners", "answer": "Utah" },
-        { "value": 1000, "clue": "This Alaska peak is the tallest mountain in North America", "answer": "Denali (Mount McKinley)" }
+        { "value": 200,  "clue": "It's the largest U.S. state by area", "answer": "Alaska" },
+        { "value": 400,  "clue": "The Great Salt Lake is in this state", "answer": "Utah" },
+        { "value": 600,  "clue": "This river forms much of the border between Texas and Mexico", "answer": "The Rio Grande" },
+        { "value": 800,  "clue": "Death Valley, the lowest point in North America, is in this state", "answer": "California" },
+        { "value": 1000, "clue": "It's the only U.S. state whose name has just one syllable", "answer": "Maine" }
       ]
     },
     {
       "name": "Books & Authors",
       "clues": [
-        { "value": 200,  "clue": "This boy wizard attends Hogwarts School of Witchcraft and Wizardry", "answer": "Harry Potter" },
-        { "value": 400,  "clue": "This playwright wrote \"Romeo and Juliet\"", "answer": "William Shakespeare" },
-        { "value": 600,  "clue": "\"Call me Ishmael\" is the famous first line of this novel about a whale", "answer": "Moby-Dick" },
-        { "value": 800,  "clue": "In this George Orwell novel, Big Brother is watching you", "answer": "1984" },
-        { "value": 1000, "clue": "This author created detective Sherlock Holmes", "answer": "Arthur Conan Doyle" }
+        { "value": 200,  "clue": "She wrote the \"Harry Potter\" books", "answer": "J.K. Rowling" },
+        { "value": 400,  "clue": "He wrote \"Green Eggs and Ham\"", "answer": "Dr. Seuss" },
+        { "value": 600,  "clue": "He wrote \"The Hobbit\" and \"The Lord of the Rings\"", "answer": "J.R.R. Tolkien" },
+        { "value": 800,  "clue": "He wrote \"Of Mice and Men\" and \"The Grapes of Wrath\"", "answer": "John Steinbeck" },
+        { "value": 1000, "clue": "She was only 20 when \"Frankenstein\" was published", "answer": "Mary Shelley" }
       ]
     },
     {
       "name": "Element Symbols",
       "clues": [
         { "value": 200,  "clue": "O", "answer": "Oxygen" },
-        { "value": 400,  "clue": "Au", "answer": "Gold" },
+        { "value": 400,  "clue": "Fe", "answer": "Iron" },
         { "value": 600,  "clue": "Na", "answer": "Sodium" },
-        { "value": 800,  "clue": "The lightest element, symbol H", "answer": "Hydrogen" },
+        { "value": 800,  "clue": "Ag", "answer": "Silver" },
         { "value": 1000, "clue": "Pb", "answer": "Lead" }
       ]
     },
     {
       "name": "What Does It Stand For?",
       "clues": [
-        { "value": 200,  "clue": "ASAP", "answer": "As soon as possible" },
-        { "value": 400,  "clue": "DIY", "answer": "Do it yourself" },
-        { "value": 600,  "clue": "FBI", "answer": "Federal Bureau of Investigation" },
-        { "value": 800,  "clue": "R.S.V.P. (in English, please)", "answer": "Please reply (répondez s'il vous plaît)" },
-        { "value": 1000, "clue": "SCUBA", "answer": "Self-contained underwater breathing apparatus" }
+        { "value": 200,  "clue": "NASA", "answer": "National Aeronautics and Space Administration" },
+        { "value": 400,  "clue": "FBI", "answer": "Federal Bureau of Investigation" },
+        { "value": 600,  "clue": "SCUBA", "answer": "Self-Contained Underwater Breathing Apparatus" },
+        { "value": 800,  "clue": "RSVP (it's French)", "answer": "Répondez s'il vous plaît (please respond)" },
+        { "value": 1000, "clue": "LASER", "answer": "Light Amplification by Stimulated Emission of Radiation" }
       ]
     },
     {
       "name": "Villains",
       "clues": [
-        { "value": 200,  "clue": "This sea witch takes Ariel's voice", "answer": "Ursula" },
-        { "value": 400,  "clue": "Simba's jealous uncle in The Lion King", "answer": "Scar" },
-        { "value": 600,  "clue": "She wants a coat made of 101 Dalmatians", "answer": "Cruella de Vil" },
-        { "value": 800,  "clue": "This villain in Aladdin has a parrot named Iago", "answer": "Jafar" },
-        { "value": 1000, "clue": "This horned fairy curses baby Aurora", "answer": "Maleficent" }
+        { "value": 200,  "clue": "This Disney villain wants 101 puppies for a fur coat", "answer": "Cruella de Vil" },
+        { "value": 400,  "clue": "This clown-faced criminal is Batman's archenemy", "answer": "The Joker" },
+        { "value": 600,  "clue": "This sea witch steals Ariel's voice", "answer": "Ursula" },
+        { "value": 800,  "clue": "Harry Potter's enemy, he's \"He Who Must Not Be Named\"", "answer": "Lord Voldemort" },
+        { "value": 1000, "clue": "Professor Moriarty is the archenemy of this detective", "answer": "Sherlock Holmes" }
       ]
     },
     {
       "name": "The '80s",
       "clues": [
-        { "value": 200,  "clue": "This \"King of Pop\" released Thriller in 1982", "answer": "Michael Jackson" },
-        { "value": 400,  "clue": "She sang \"Material Girl\" and \"Like a Prayer\"", "answer": "Madonna" },
-        { "value": 600,  "clue": "\"Livin' on a Prayer\" was a hit for this New Jersey band", "answer": "Bon Jovi" },
-        { "value": 800,  "clue": "This band told us \"Don't Stop Believin'\" in 1981", "answer": "Journey" },
-        { "value": 1000, "clue": "This artist starred in the movie and album Purple Rain", "answer": "Prince" }
+        { "value": 200,  "clue": "This \"Material Girl\" was the queen of '80s pop", "answer": "Madonna" },
+        { "value": 400,  "clue": "This colorful cube puzzle was a huge '80s craze", "answer": "Rubik's Cube" },
+        { "value": 600,  "clue": "MTV launched in 1981 with the video \"Video Killed the\" this \"Star\"", "answer": "Radio" },
+        { "value": 800,  "clue": "This space shuttle broke apart shortly after launch in January 1986", "answer": "Challenger" },
+        { "value": 1000, "clue": "In 1987, Ronald Reagan said \"Tear down this wall\" to this Soviet leader", "answer": "Mikhail Gorbachev" }
       ]
     }
   ],
@@ -67,69 +67,69 @@
       {
         "name": "The Ancient World",
         "clues": [
-          { "value": 400,  "clue": "These giant tombs stand at Giza in Egypt", "answer": "The pyramids" },
-          { "value": 800,  "clue": "Gladiators fought in this Roman arena", "answer": "The Colosseum" },
-          { "value": 1200, "clue": "This Greek city-state was famous for its tough warriors", "answer": "Sparta" },
-          { "value": 1600, "clue": "This Macedonian king conquered the Persian Empire", "answer": "Alexander the Great" },
-          { "value": 2000, "clue": "This volcano buried Pompeii in 79 A.D.", "answer": "Mount Vesuvius" }
+          { "value": 400,  "clue": "The Great Pyramids of Giza are in this country", "answer": "Egypt" },
+          { "value": 800,  "clue": "This Greek city-state was famous for its fierce warriors", "answer": "Sparta" },
+          { "value": 1200, "clue": "This volcano buried the Roman city of Pompeii in 79 A.D.", "answer": "Mount Vesuvius" },
+          { "value": 1600, "clue": "He was stabbed on the Ides of March in 44 B.C.", "answer": "Julius Caesar" },
+          { "value": 2000, "clue": "The legendary Hanging Gardens were in this ancient city", "answer": "Babylon" }
         ]
       },
       {
         "name": "Instruments",
         "clues": [
-          { "value": 400,  "clue": "A standard one has 88 keys", "answer": "A piano" },
-          { "value": 800,  "clue": "Bagpipes are most associated with this country", "answer": "Scotland" },
-          { "value": 1200, "clue": "This brass instrument uses a slide instead of valves", "answer": "The trombone" },
-          { "value": 1600, "clue": "This is the largest bowed string instrument in an orchestra", "answer": "The double bass" },
-          { "value": 2000, "clue": "This double-reed woodwind plays the note the orchestra tunes to", "answer": "The oboe" }
+          { "value": 400,  "clue": "This instrument has 88 keys", "answer": "The piano" },
+          { "value": 800,  "clue": "This brass instrument uses a slide to change notes", "answer": "The trombone" },
+          { "value": 1200, "clue": "This Scottish instrument has a bag and drones", "answer": "The bagpipes" },
+          { "value": 1600, "clue": "It's the biggest, lowest-pitched string instrument in most orchestras", "answer": "The double bass" },
+          { "value": 2000, "clue": "Before a concert, the orchestra tunes to the \"A\" played by this woodwind", "answer": "The oboe" }
         ]
       },
       {
         "name": "Oceans & Seas",
         "clues": [
-          { "value": 400,  "clue": "This is the largest ocean on Earth", "answer": "The Pacific" },
+          { "value": 400,  "clue": "It's the largest ocean", "answer": "The Pacific" },
           { "value": 800,  "clue": "The Titanic sank in this ocean", "answer": "The Atlantic" },
-          { "value": 1200, "clue": "This sea between Israel and Jordan is so salty you float", "answer": "The Dead Sea" },
-          { "value": 1600, "clue": "This ocean surrounds the North Pole", "answer": "The Arctic Ocean" },
-          { "value": 2000, "clue": "This deepest known point on Earth is in the Mariana Trench", "answer": "The Challenger Deep" }
+          { "value": 1200, "clue": "This lake-like sea is so salty that people float easily", "answer": "The Dead Sea" },
+          { "value": 1600, "clue": "The deepest point in the ocean is in this Pacific trench", "answer": "The Mariana Trench" },
+          { "value": 2000, "clue": "This narrow sea separates Saudi Arabia from Africa", "answer": "The Red Sea" }
         ]
       },
       {
         "name": "Rhyme Time",
         "clues": [
-          { "value": 400,  "clue": "A soaked dog", "answer": "Wet pet" },
-          { "value": 800,  "clue": "A rodent's home", "answer": "Mouse house" },
-          { "value": 1200, "clue": "A story about a huge sea mammal", "answer": "Whale tale" },
-          { "value": 1600, "clue": "A spooky party thrower", "answer": "Ghost host" },
-          { "value": 2000, "clue": "A fake friend", "answer": "Phony crony" }
+          { "value": 400,  "clue": "A billy's jacket", "answer": "Goat coat" },
+          { "value": 800,  "clue": "Where a little rodent lives", "answer": "Mouse house" },
+          { "value": 1200, "clue": "A big antlered animal's drink", "answer": "Moose juice" },
+          { "value": 1600, "clue": "A story about a humpback", "answer": "Whale tale" },
+          { "value": 2000, "clue": "Theatrics from an Andean pack animal", "answer": "Llama drama" }
         ]
       },
       {
         "name": "Comedy Movies",
         "clues": [
-          { "value": 400,  "clue": "\"Who you gonna call?\"", "answer": "Ghostbusters" },
-          { "value": 800,  "clue": "Robin Williams dresses up as an elderly British nanny in this film", "answer": "Mrs. Doubtfire" },
-          { "value": 1200, "clue": "Jim Carrey plays Ace Ventura, this kind of detective", "answer": "Pet detective" },
-          { "value": 1600, "clue": "Adam Sandler plays a hockey player turned golfer in this film", "answer": "Happy Gilmore" },
-          { "value": 2000, "clue": "He played a fake substitute teacher in School of Rock", "answer": "Jack Black" }
+          { "value": 400,  "clue": "In this 1993 film, Bill Murray lives the same day over and over", "answer": "Groundhog Day" },
+          { "value": 800,  "clue": "Adam Sandler plays a hockey player who takes up golf in this 1996 film", "answer": "Happy Gilmore" },
+          { "value": 1200, "clue": "He played a nanny in \"Mrs. Doubtfire\"", "answer": "Robin Williams" },
+          { "value": 1600, "clue": "It's the name of the giant marshmallow man in \"Ghostbusters\"", "answer": "Stay Puft" },
+          { "value": 2000, "clue": "\"Surely you can't be serious.\" \"I am serious... and don't call me Shirley\" is from this 1980 comedy", "answer": "Airplane!" }
         ]
       },
       {
         "name": "Track & Field",
         "clues": [
-          { "value": 400,  "clue": "Relay runners pass this to each other", "answer": "A baton" },
-          { "value": 800,  "clue": "The decathlon has this many events", "answer": "10" },
-          { "value": 1200, "clue": "Athletes use a long, bendy pole in this event", "answer": "The pole vault" },
-          { "value": 1600, "clue": "Usain Bolt represented this country", "answer": "Jamaica" },
-          { "value": 2000, "clue": "Legend says the first marathon runner ran from Marathon to this city", "answer": "Athens" }
+          { "value": 400,  "clue": "A marathon is about this many miles long", "answer": "26.2" },
+          { "value": 800,  "clue": "Sprinter Usain Bolt is from this country", "answer": "Jamaica" },
+          { "value": 1200, "clue": "In this event, athletes throw a heavy metal ball", "answer": "Shot put" },
+          { "value": 1600, "clue": "It's the ten-event competition for the world's best all-around athletes", "answer": "The decathlon" },
+          { "value": 2000, "clue": "In 1954, this Englishman ran the first mile under 4 minutes", "answer": "Roger Bannister" }
         ]
       }
     ]
   },
   "final": {
     "category": "TV Theme Songs",
-    "clue": "\"I'll Be There for You\" by The Rembrandts is the theme song of this sitcom",
-    "answer": "Friends",
+    "clue": "\"Thank you for being a friend\" was the theme song of this 1980s sitcom",
+    "answer": "The Golden Girls",
     "seconds": 30
   }
 }

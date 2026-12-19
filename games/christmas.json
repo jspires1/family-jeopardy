@@ -4,61 +4,61 @@
     {
       "name": "Christmas Movies",
       "clues": [
-        { "value": 200,  "clue": "In this 1990 movie, Macaulay Culkin defends his house from the Wet Bandits", "answer": "Home Alone" },
-        { "value": 400,  "clue": "Buddy the Elf leaves the North Pole for this city to find his dad", "answer": "New York City" },
-        { "value": 600,  "clue": "In A Christmas Story, Ralphie desperately wants an official Red Ryder one of these", "answer": "BB gun (air rifle)" },
-        { "value": 800,  "clue": "This green grump tries to steal Christmas from the Whos down in Whoville", "answer": "The Grinch" },
-        { "value": 1000, "clue": "James Stewart plays George Bailey in this 1946 Frank Capra classic", "answer": "It's a Wonderful Life" }
+        { "value": 200,  "clue": "In \"Elf,\" Buddy travels from the North Pole to this city to find his father", "answer": "New York City" },
+        { "value": 400,  "clue": "Kevin's family flies to this city without him in \"Home Alone\"", "answer": "Paris" },
+        { "value": 600,  "clue": "In \"It's a Wonderful Life,\" every time a bell rings, one of these gets its wings", "answer": "An angel" },
+        { "value": 800,  "clue": "Ralphie is warned that with a Red Ryder BB gun, \"You'll\" do this", "answer": "Shoot your eye out" },
+        { "value": 1000, "clue": "This 1947 film ends with a court case to decide whether Kris Kringle is really Santa", "answer": "Miracle on 34th Street" }
       ]
     },
     {
       "name": "Carols & Songs",
       "clues": [
-        { "value": 200,  "clue": "Finish the lyric: \"Jingle bells, jingle bells, jingle all the ___\"", "answer": "Way" },
-        { "value": 400,  "clue": "This reindeer had a very shiny nose", "answer": "Rudolph" },
-        { "value": 600,  "clue": "On the fifth day of Christmas, my true love gave to me this", "answer": "Five golden rings" },
-        { "value": 800,  "clue": "\"Silent Night\" was first performed in 1818 in this European country", "answer": "Austria" },
-        { "value": 1000, "clue": "This songwriter, first name Irving, wrote \"White Christmas\"", "answer": "Irving Berlin" }
+        { "value": 200,  "clue": "On the 2nd day of Christmas, my true love gave to me two of these birds", "answer": "Turtle doves" },
+        { "value": 400,  "clue": "This song's original title was \"One Horse Open Sleigh\"", "answer": "Jingle Bells" },
+        { "value": 600,  "clue": "Bing Crosby's 1942 recording of this Irving Berlin song is one of the best-selling singles ever", "answer": "White Christmas" },
+        { "value": 800,  "clue": "\"Silent Night\" was first performed in 1818 in a church in this country", "answer": "Austria" },
+        { "value": 1000, "clue": "\"O Come, All Ye Faithful\" is also known by this Latin title", "answer": "Adeste Fideles" }
       ]
     },
     {
       "name": "Around the World",
       "clues": [
-        { "value": 200,  "clue": "In France, Santa Claus is known as Père ___", "answer": "Noël" },
-        { "value": 400,  "clue": "This prickly-leaved plant with red berries is a classic Christmas decoration", "answer": "Holly" },
-        { "value": 600,  "clue": "In Japan, a popular Christmas dinner tradition is ordering from this fast-food chain", "answer": "KFC" },
-        { "value": 800,  "clue": "During Las Posadas in Mexico, kids break one of these candy-filled papier-mâché figures", "answer": "A piñata" },
-        { "value": 1000, "clue": "St. Lucia's Day on December 13th, with candle crowns, is a big celebration in this Nordic country", "answer": "Sweden" }
+        { "value": 200,  "clue": "At Christmas parties in Mexico, kids break open these candy-filled figures with a stick", "answer": "Piñatas" },
+        { "value": 400,  "clue": "Kids in this country leave out shoes for Sinterklaas", "answer": "The Netherlands" },
+        { "value": 600,  "clue": "A Christmas Eve bucket of KFC is a popular tradition in this Asian country", "answer": "Japan" },
+        { "value": 800,  "clue": "In Italian folklore, this kindly witch brings gifts on the night of January 5th", "answer": "La Befana" },
+        { "value": 1000, "clue": "Every year since 1947, Norway has given a giant Christmas tree to this London square", "answer": "Trafalgar Square" }
       ]
     },
     {
       "name": "Santa & the North Pole",
       "clues": [
-        { "value": 200,  "clue": "Santa famously enters houses by coming down this", "answer": "The chimney" },
-        { "value": 400,  "clue": "Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner and this one pull the sleigh", "answer": "Blitzen" },
-        { "value": 600,  "clue": "'Twas the night before Christmas, when all through the house, not a creature was stirring, not even this", "answer": "A mouse" },
-        { "value": 800,  "clue": "This soft drink company's 1930s ads helped popularize Santa's red-suited look", "answer": "Coca-Cola" },
-        { "value": 1000, "clue": "St. Nicholas, who inspired Santa, was a bishop in Myra, in what is now this country", "answer": "Turkey" }
+        { "value": 200,  "clue": "According to the song, Santa is making one of these and checking it twice", "answer": "A list" },
+        { "value": 400,  "clue": "This poem is better known by its first line, \"'Twas the night before Christmas\"", "answer": "A Visit from St. Nicholas" },
+        { "value": 600,  "clue": "In the poem, these last two reindeer are named after old words for thunder and lightning", "answer": "Donner (Donder) and Blitzen" },
+        { "value": 800,  "clue": "Santa Claus traces back to this 4th-century bishop of Myra", "answer": "Saint Nicholas" },
+        { "value": 1000, "clue": "Every Christmas Eve, this U.S.-Canadian military command \"tracks\" Santa", "answer": "NORAD" }
       ]
     },
     {
       "name": "Food & Treats",
       "clues": [
-        { "value": 200,  "clue": "This spicy cookie shaped like a person often has gumdrop buttons", "answer": "Gingerbread man" },
-        { "value": 400,  "clue": "This creamy holiday drink is made with milk, eggs, sugar and nutmeg", "answer": "Eggnog" },
-        { "value": 600,  "clue": "This red-and-white striped treat is shaped like a shepherd's hook", "answer": "Candy cane" },
-        { "value": 800,  "clue": "This traditional British dessert is doused in brandy and set on fire", "answer": "Christmas (plum) pudding" },
-        { "value": 1000, "clue": "This tall, dome-shaped Italian sweet bread with candied fruit is a Christmas staple", "answer": "Panettone" }
+        { "value": 200,  "clue": "Red-and-white striped candy shaped like a shepherd's crook", "answer": "A candy cane" },
+        { "value": 400,  "clue": "This creamy holiday drink is made with milk, sugar and eggs", "answer": "Eggnog" },
+        { "value": 600,  "clue": "This German fruit bread dusted with powdered sugar is a Christmas favorite", "answer": "Stollen" },
+        { "value": 800,  "clue": "This French Christmas dessert is a cake shaped like a log", "answer": "Bûche de Noël (Yule log)" },
+        { "value": 1000, "clue": "At the end of \"A Christmas Carol,\" Scrooge sends the Cratchits this prize-winning bird", "answer": "A turkey" }
       ]
     },
     {
       "name": "Christmas Rhyme Time",
       "clues": [
-        { "value": 200,  "clue": "Where a Christmas pixie sits on the bookcase", "answer": "Elf shelf" },
-        { "value": 400,  "clue": "A cheerful prickly Christmas plant", "answer": "Jolly holly" },
-        { "value": 600,  "clue": "Rudolph's terror", "answer": "Deer fear" },
-        { "value": 800,  "clue": "A tiny Christmas evergreen", "answer": "Wee tree" },
-        { "value": 1000, "clue": "When Santa takes a break", "answer": "Claus pause" }
+        { "value": 200,  "clue": "A winter performance starring falling flakes", "answer": "Snow show" },
+        { "value": 400,  "clue": "A place to nap on your toboggan", "answer": "Sled bed" },
+        { "value": 600,  "clue": "An elevator just for presents", "answer": "Gift lift" },
+        { "value": 800,  "clue": "A jolly boat that carries passengers across the water", "answer": "Merry ferry" },
+        { "value": 1000, "clue": "Foolishness involving a prickly Christmas plant", "answer": "Holly folly" }
       ]
     }
   ],
@@ -67,69 +67,69 @@
       {
         "name": "More Christmas Movies",
         "clues": [
-          { "value": 400,  "clue": "Tim Allen accidentally becomes Santa in this 1994 film", "answer": "The Santa Clause" },
-          { "value": 800,  "clue": "Jack Skellington discovers Christmas Town in this film", "answer": "The Nightmare Before Christmas" },
-          { "value": 1200, "clue": "Clark Griswold covers his house in 25,000 lights in this film", "answer": "National Lampoon's Christmas Vacation" },
-          { "value": 1600, "clue": "Tom Hanks voices a train conductor heading to the North Pole in this film", "answer": "The Polar Express" },
-          { "value": 2000, "clue": "Michael Caine plays Scrooge alongside Kermit the Frog in this film", "answer": "The Muppet Christmas Carol" }
+          { "value": 400,  "clue": "Jim Carrey played this green character who stole Christmas in 2000", "answer": "The Grinch" },
+          { "value": 800,  "clue": "In \"The Polar Express,\" the boy's first gift of Christmas is one of these from Santa's sleigh", "answer": "A bell" },
+          { "value": 1200, "clue": "Bill Murray plays a modern-day Scrooge in this 1988 comedy", "answer": "Scrooged" },
+          { "value": 1600, "clue": "In \"Love Actually,\" Hugh Grant plays this job", "answer": "British Prime Minister" },
+          { "value": 2000, "clue": "In \"Die Hard,\" John McClane fights terrorists at a Christmas party in this fictional L.A. tower", "answer": "Nakatomi Plaza" }
         ]
       },
       {
         "name": "Holiday Sounds Alike",
         "clues": [
-          { "value": 400,  "clue": "Name both: Santa's ride, and a word meaning \"to defeat a dragon\"", "answer": "Sleigh / slay" },
-          { "value": 800,  "clue": "Name both: Rudolph, and how a letter to Santa begins", "answer": "Deer / dear" },
-          { "value": 1200, "clue": "Name both: Santa's last name, and a cat's sharp nails", "answer": "Claus / claws" },
-          { "value": 1600, "clue": "Name both: what you do to presents, and a style of music with rhymes", "answer": "Wrap / rap" },
-          { "value": 2000, "clue": "Name both: a tree branch, and what a performer does at the end of a show", "answer": "Bough / bow" }
+          { "value": 400,  "clue": "Mr. Kringle & a cat's sharp nails", "answer": "Claus / Claws" },
+          { "value": 800,  "clue": "A Christmas evergreen & a mink coat's material", "answer": "Fir / Fur" },
+          { "value": 1200, "clue": "A leather strap for steering & a king's time on the throne", "answer": "Rein / Reign" },
+          { "value": 1600, "clue": "Santa's ride & to defeat a dragon", "answer": "Sleigh / Slay" },
+          { "value": 2000, "clue": "Sacred & full of holes", "answer": "Holy / Holey (or Wholly)" }
         ]
       },
       {
         "name": "Christmas History",
         "clues": [
-          { "value": 400,  "clue": "The Christmas tree tradition is usually traced to this country", "answer": "Germany" },
-          { "value": 800,  "clue": "In 1843, this author published A Christmas Carol", "answer": "Charles Dickens" },
-          { "value": 1200, "clue": "Clement Clarke Moore's poem \"A Visit from St. Nicholas\" is better known by this title", "answer": "'Twas the Night Before Christmas" },
-          { "value": 1600, "clue": "The first commercial Christmas card was printed in 1843 in this country", "answer": "England" },
-          { "value": 2000, "clue": "In 1923, he became the first president to light a National Christmas Tree", "answer": "Calvin Coolidge" }
+          { "value": 400,  "clue": "Christmas became a U.S. federal holiday in 1870 under this president", "answer": "Ulysses S. Grant" },
+          { "value": 800,  "clue": "Prince Albert, husband of this queen, made Christmas trees popular in Britain", "answer": "Queen Victoria" },
+          { "value": 1200, "clue": "In 1914, soldiers on the Western Front of WWI held an unofficial one of these", "answer": "A Christmas truce" },
+          { "value": 1600, "clue": "In 1659, this colony made celebrating Christmas illegal", "answer": "Massachusetts Bay Colony" },
+          { "value": 2000, "clue": "In 1843, Sir Henry Cole had the first commercial one of these printed", "answer": "A Christmas card" }
         ]
       },
       {
         "name": "Rudolph",
         "clues": [
-          { "value": 400,  "clue": "Rudolph's nose is this color", "answer": "Red" },
-          { "value": 800,  "clue": "In the 1964 TV special, Hermey the elf dreams of becoming this", "answer": "A dentist" },
-          { "value": 1200, "clue": "Unwanted toys live on this island in the special", "answer": "The Island of Misfit Toys" },
-          { "value": 1600, "clue": "In the 1964 special, Rudolph's father is this reindeer", "answer": "Donner" },
-          { "value": 2000, "clue": "Sam the Snowman, the special's narrator, was voiced by this folk singer", "answer": "Burl Ives" }
+          { "value": 400,  "clue": "In the 1964 TV special, this elf would rather be a dentist", "answer": "Hermey" },
+          { "value": 800,  "clue": "This prospector in the special is forever searching for silver and gold", "answer": "Yukon Cornelius" },
+          { "value": 1200, "clue": "The Abominable Snow Monster goes by this nickname", "answer": "The Bumble" },
+          { "value": 1600, "clue": "Rudolph and his friends land on this island where unwanted toys live", "answer": "The Island of Misfit Toys" },
+          { "value": 2000, "clue": "Rudolph was created in 1939 for a giveaway booklet from this department store chain", "answer": "Montgomery Ward" }
         ]
       },
       {
         "name": "Winter Animals",
         "clues": [
-          { "value": 400,  "clue": "This white bear lives in the Arctic", "answer": "The polar bear" },
-          { "value": 800,  "clue": "This dog breed is famous for pulling sleds", "answer": "The Siberian husky" },
-          { "value": 1200, "clue": "Both male and female reindeer grow these", "answer": "Antlers" },
-          { "value": 1600, "clue": "This red bird on many Christmas cards is the state bird of seven states", "answer": "The cardinal" },
-          { "value": 2000, "clue": "Emperor penguin dads keep their eggs warm by balancing them on these", "answer": "Their feet" }
+          { "value": 400,  "clue": "This bear's fur looks white, but its skin is black", "answer": "The polar bear" },
+          { "value": 800,  "clue": "In North America, these animals are called caribou", "answer": "Reindeer" },
+          { "value": 1200, "clue": "This Arctic seabird with a colorful bill is nicknamed the \"sea parrot\"", "answer": "The puffin" },
+          { "value": 1600, "clue": "This tusked Arctic whale is called the \"unicorn of the sea\"", "answer": "The narwhal" },
+          { "value": 2000, "clue": "Alaska's state bird, this grouse turns white in winter", "answer": "The willow ptarmigan" }
         ]
       },
       {
         "name": "Christmas Abroad",
         "clues": [
-          { "value": 400,  "clue": "In this country, Santa is called Babbo Natale", "answer": "Italy" },
-          { "value": 800,  "clue": "In Australia, Christmas falls in this season", "answer": "Summer" },
-          { "value": 1200, "clue": "In the Netherlands, Sinterklaas arrives from Spain on one of these", "answer": "A steamboat" },
-          { "value": 1600, "clue": "The poinsettia is native to this country", "answer": "Mexico" },
-          { "value": 2000, "clue": "In Iceland, 13 mischievous figures called these visit before Christmas", "answer": "The Yule Lads" }
+          { "value": 400,  "clue": "Since Christmas is in summer there, many Australians celebrate at this kind of place", "answer": "The beach" },
+          { "value": 800,  "clue": "\"Joyeux Noël\" means \"Merry Christmas\" in this language", "answer": "French" },
+          { "value": 1200, "clue": "In Alpine folklore, this horned, half-goat creature punishes naughty children", "answer": "Krampus" },
+          { "value": 1600, "clue": "In Poland and Ukraine, Christmas Eve dinner traditionally has this many meatless dishes", "answer": "12" },
+          { "value": 2000, "clue": "Sweden celebrates this saint's day on December 13th with girls wearing crowns of candles", "answer": "Saint Lucia (Lucy)" }
         ]
       }
     ]
   },
   "final": {
     "category": "Christmas Songs",
-    "clue": "Written in 1857, this song was originally titled \"One Horse Open Sleigh\"",
-    "answer": "Jingle Bells",
+    "clue": "In 2019, 25 years after it came out, this song finally hit #1 on the Billboard Hot 100",
+    "answer": "\"All I Want for Christmas Is You\" (Mariah Carey)",
     "seconds": 30
   }
 }
