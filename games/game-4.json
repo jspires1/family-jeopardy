@@ -65,13 +65,13 @@
   "double": {
     "categories": [
       {
-        "name": "Flags",
+        "name": "Name That Flag",
         "clues": [
-          { "value": 400,  "clue": "This country's flag has a red maple leaf", "answer": "Canada" },
-          { "value": 800,  "clue": "The red circle on Japan's flag stands for this", "answer": "The sun" },
-          { "value": 1200, "clue": "The U.S. flag has this many stripes", "answer": "13" },
-          { "value": 1600, "clue": "This country's flag shows an eagle on a cactus eating a snake", "answer": "Mexico" },
-          { "value": 2000, "clue": "This Scandinavian country's flag is red with a white cross", "answer": "Denmark" }
+          { "value": 400,  "clue": "Name the country that flies this flag", "answer": "Canada", "image": "flag-canada.png" },
+          { "value": 800,  "clue": "Name the country that flies this flag", "answer": "Japan", "image": "flag-japan.png" },
+          { "value": 1200, "clue": "Name the country that flies this flag", "answer": "Mexico", "image": "flag-mexico.png" },
+          { "value": 1600, "clue": "Name the country that flies this flag", "answer": "Brazil", "image": "flag-brazil.png" },
+          { "value": 2000, "clue": "Name the country that flies this flag (it's the oldest national flag still in use)", "answer": "Denmark", "image": "flag-denmark.png" }
         ]
       },
       {

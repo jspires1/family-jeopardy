@@ -361,7 +361,8 @@ function join(client, m) {
 
 // ---------- http ----------
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png',
-  '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.gif': 'image/gif', '.webp': 'image/webp', '.mp4': 'video/mp4' };
+  '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.gif': 'image/gif', '.webp': 'image/webp', '.mp4': 'video/mp4',
+  '.mp3': 'audio/mpeg', '.wav': 'audio/wav', '.ogg': 'audio/ogg', '.m4a': 'audio/mp4' };
 const isLocal = req => HOST_ANYWHERE || ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(req.socket.remoteAddress);
 
 function sendFile(req, res, full) {
@@ -384,6 +385,11 @@ const server = http.createServer(async (req, res) => {
     res.writeHead(200, { 'Content-Type': MIME['.svg'] }); return res.end(svg);
   }
   if (file === '/favicon.ico') { res.writeHead(204); return res.end(); }
+  if (file === '/sounds.json') { // custom sound files in public/sounds/, by effect name
+    const list = {};
+    try { for (const f of fs.readdirSync(path.join(PUBLIC, 'sounds'))) { const m = /^([a-z]+)\.(mp3|wav|ogg|m4a)$/i.exec(f); if (m) list[m[1].toLowerCase()] = '/sounds/' + f; } } catch {}
+    res.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' }); return res.end(JSON.stringify(list));
+  }
   if (file.startsWith('/img/')) { // picture clues live in games/images/
     const full = path.join(IMAGES_DIR, path.basename(decodeURIComponent(file.slice(5))));
     if (!fs.existsSync(full)) { res.writeHead(404); return res.end('Image not found: put it in games/images/'); }

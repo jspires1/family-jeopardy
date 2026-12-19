@@ -1,3 +1,9 @@
 node_modules/
 .env
 *.log
+
+# your own sound files stay local (they may be copyrighted)
+public/sounds/*.mp3
+public/sounds/*.wav
+public/sounds/*.ogg
+public/sounds/*.m4a

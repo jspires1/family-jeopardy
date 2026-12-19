@@ -65,13 +65,13 @@
   "double": {
     "categories": [
       {
-        "name": "World Landmarks",
+        "name": "Name That Landmark",
         "clues": [
-          { "value": 400,  "clue": "This Paris tower was built for the 1889 World's Fair", "answer": "The Eiffel Tower" },
-          { "value": 800,  "clue": "Big Ben is the famous bell in this city's clock tower", "answer": "London" },
-          { "value": 1200, "clue": "This Italian bell tower famously tilts", "answer": "The Leaning Tower of Pisa" },
-          { "value": 1600, "clue": "The Taj Mahal is in this country", "answer": "India" },
-          { "value": 2000, "clue": "The Christ the Redeemer statue overlooks this Brazilian city", "answer": "Rio de Janeiro" }
+          { "value": 400,  "clue": "Name this landmark", "answer": "The Eiffel Tower", "image": "landmark-eiffel.jpg" },
+          { "value": 800,  "clue": "This clock tower is known worldwide by the nickname of its great bell. Name it", "answer": "Big Ben", "image": "landmark-big-ben.jpg" },
+          { "value": 1200, "clue": "Name this landmark AND the country it's in", "answer": "The Leaning Tower of Pisa, Italy", "image": "landmark-pisa.jpg" },
+          { "value": 1600, "clue": "Name this landmark AND the country it's in", "answer": "The Taj Mahal, India", "image": "landmark-taj-mahal.jpg" },
+          { "value": 2000, "clue": "Name this statue AND the city it overlooks", "answer": "Christ the Redeemer, Rio de Janeiro", "image": "landmark-christ-redeemer.jpg" }
         ]
       },
       {

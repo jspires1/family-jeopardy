@@ -24,6 +24,11 @@
   #form h2 { margin:0; color:var(--gold); text-transform:uppercase; }
   #fHint, #fSaved { font-size:15px; opacity:.85; } #fSaved { color:#7dffa8; font-weight:700; }
   .quick { display:flex; gap:8px; } .quick button { flex:1; padding:12px; border:0; border-radius:10px; font:inherit; font-weight:700; background:#3b4bd8; color:#fff; }
+  [hidden] { display:none !important; }
+  #rules { flex:1; overflow:auto; margin:4px 16px 16px; background:#0a1aa8; border-radius:20px; padding:16px 18px; font-size:16px; line-height:1.4; }
+  #rules h2 { margin:0 0 6px; color:var(--gold); text-transform:uppercase; }
+  #rules ol { padding-left:20px; margin:0; } #rules li { margin:8px 0; }
+  #rules .keep { margin:12px 0 0; color:#7dffa8; font-weight:700; text-align:center; }
   #conn { position:fixed; top:0; left:0; right:0; background:var(--red); text-align:center; padding:4px; display:none; font-size:14px; z-index:5; }
 </style></head><body>
 <div id="conn">Reconnecting…</div>
@@ -38,6 +43,20 @@
 <div id="play">
   <div id="top"><span id="who"></span><span class="sc" id="sc"></span></div>
   <button id="buzz" class="wait">…</button>
+  <div id="rules" hidden>
+    <h2>How to play</h2>
+    <ol>
+      <li>The host picks a clue and reads it out loud. It's on the TV too.</li>
+      <li><b>Wait until this button turns <span style="color:#ff6b62">RED</span></b>, then tap it as fast as you can.
+        Tap too early and you're locked out for a split second!</li>
+      <li>First to buzz answers out loud. Right answers win the clue's value; <b>wrong answers lose it</b>, and everyone else gets a shot.</li>
+      <li>Whoever gets it right <b>picks the next clue</b>.</li>
+      <li id="rTeam">On a team? Anyone on your team can buzz, and you share one score.</li>
+      <li><b>Daily Double:</b> only the player who found it answers, after wagering on their phone.</li>
+      <li><b>Final Jeopardy:</b> everyone wagers and types an answer on their phone. Bet carefully!</li>
+    </ol>
+    <p class="keep">Keep this page open. It turns into your buzzer when the game starts.</p>
+  </div>
   <div id="form">
     <h2 id="fTitle"></h2>
     <div id="fText" style="font-size:18px"></div>
@@ -141,6 +160,12 @@ function render(s) {
       msg: v => ({ t: 'fjAnswer', answer: v }) });
   }
   hideForm();
+
+  // Before the first clue: show how to play instead of the buzzer
+  const notStarted = s.phase === 'board' && s.round === 0 && s.cats.every(c => c.cells.every(x => !x.used));
+  $('rules').hidden = !notStarted; $('buzz').hidden = notStarted;
+  $('rTeam').hidden = !me.team;
+  if (notStarted) return;
 
   const b = $('buzz'), locked = myKey && s.locked.includes(myKey);
   if (s.phase === 'open' && !locked) { b.className = 'open'; b.textContent = 'BUZZ!'; }

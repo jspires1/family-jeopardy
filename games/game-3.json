@@ -22,13 +22,13 @@
       ]
     },
     {
-      "name": "The Planets",
+      "name": "Name That Planet",
       "clues": [
-        { "value": 200,  "clue": "This planet is famous for its beautiful rings", "answer": "Saturn" },
-        { "value": 400,  "clue": "This is the largest planet in our solar system", "answer": "Jupiter" },
-        { "value": 600,  "clue": "This planet is closest to the Sun", "answer": "Mercury" },
-        { "value": 800,  "clue": "In 2006, this former ninth planet was reclassified as a dwarf planet", "answer": "Pluto" },
-        { "value": 1000, "clue": "Thanks to its thick clouds, this is the hottest planet in the solar system", "answer": "Venus" }
+        { "value": 200,  "clue": "Name this planet", "answer": "Saturn", "image": "planet-saturn.jpg" },
+        { "value": 400,  "clue": "This planet's giant red storm is bigger than Earth. Name the planet", "answer": "Jupiter", "image": "planet-jupiter.jpg" },
+        { "value": 600,  "clue": "Name this cratered world, the smallest planet in the solar system", "answer": "Mercury", "image": "planet-mercury.jpg" },
+        { "value": 800,  "clue": "Name this dwarf planet with a heart-shaped plain", "answer": "Pluto", "image": "planet-pluto.jpg" },
+        { "value": 1000, "clue": "Thick clouds hide the surface of this planet, the hottest in the solar system. Name it", "answer": "Venus", "image": "planet-venus.jpg" }
       ]
     },
     {

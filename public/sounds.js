@@ -66,9 +66,28 @@ const Sounds = (() => {
     setTimeout(() => m.disconnect(), 400);
   }
 
+  // Your own sound files: anything in public/sounds/ named after an effect (think.mp3, buzz.wav, dd.mp3, ...)
+  // replaces the built-in sound for that effect. The server lists them at /sounds.json.
+  let custom = {}, customMusic = null;
+  fetch('/sounds.json').then(r => r.json()).then(j => { custom = j; }).catch(() => {});
+  function playCustom(type) {
+    const a = new Audio(custom[type]); a.volume = 0.9;
+    if (type === 'think') { stopMusic(); customMusic = a; }
+    a.play().catch(() => {});
+  }
+  function stopAll() {
+    stopMusic();
+    if (customMusic) { const a = customMusic; customMusic = null; a.pause(); }
+  }
+
   return {
     init,
     get ready() { return !!ctx && ctx.state === 'running'; },
-    play(type, arg) { if (ctx && ctx.state === 'running' && fx[type]) fx[type](arg); },
+    play(type, arg) {
+      if (!ctx || ctx.state !== 'running') return;
+      if (type === 'stop') return stopAll();
+      if (custom[type]) return playCustom(type);
+      if (fx[type]) fx[type](arg);
+    },
   };
 })();

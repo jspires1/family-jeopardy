@@ -75,13 +75,13 @@
         ]
       },
       {
-        "name": "Art & Artists",
+        "name": "Name the Artist",
         "clues": [
-          { "value": 400,  "clue": "Leonardo da Vinci painted this woman with a famous smile", "answer": "The Mona Lisa" },
-          { "value": 800,  "clue": "This Dutch painter of The Starry Night cut off part of his own ear", "answer": "Vincent van Gogh" },
-          { "value": 1200, "clue": "Michelangelo painted the ceiling of this Vatican chapel", "answer": "The Sistine Chapel" },
-          { "value": 1600, "clue": "He painted the melting clocks of The Persistence of Memory", "answer": "Salvador Dalí" },
-          { "value": 2000, "clue": "This Spanish artist co-founded Cubism and painted Guernica", "answer": "Pablo Picasso" }
+          { "value": 400,  "clue": "Name the artist who painted this", "answer": "Leonardo da Vinci", "image": "art-mona-lisa.jpg" },
+          { "value": 800,  "clue": "Name the artist who painted this", "answer": "Vincent van Gogh", "image": "art-starry-night.jpg" },
+          { "value": 1200, "clue": "This scene is painted on the ceiling of the Sistine Chapel. Name the artist", "answer": "Michelangelo", "image": "art-creation-of-adam.jpg" },
+          { "value": 1600, "clue": "Name the Norwegian artist who painted this", "answer": "Edvard Munch", "image": "art-the-scream.jpg" },
+          { "value": 2000, "clue": "Name the Dutch artist who painted this \"Girl with a Pearl Earring\"", "answer": "Johannes Vermeer", "image": "art-pearl-earring.jpg" }
         ]
       },
       {
