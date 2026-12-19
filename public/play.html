@@ -13,6 +13,7 @@
   #play { display:none; flex:1; flex-direction:column; min-height:0; }
   #top { display:flex; justify-content:space-between; padding:10px 16px; font-weight:700; }
   #top .sc { color:var(--gold); font-size:22px; }
+  #who { cursor:pointer; } #who::after { content:' ✏️'; font-size:14px; opacity:.7; }
   #buzz { flex:1; margin:8px 16px 16px; border:0; border-radius:28px; font-size:12vw; font-weight:900; color:#fff; letter-spacing:2px; touch-action:none; text-transform:uppercase; padding:16px; transition:none; }
   #buzz.wait { background:#2a3070; color:#8890d0; font-size:7vw; }
   #buzz.open { background:var(--red); box-shadow:inset 0 -14px 0 rgba(0,0,0,.25); }
@@ -56,6 +57,7 @@
       <li><b>Final Jeopardy:</b> everyone wagers and types an answer on their phone. Bet carefully!</li>
     </ol>
     <p class="keep">Keep this page open. It turns into your buzzer when the game starts.</p>
+    <p style="text-align:center;font-size:14px;opacity:.8;margin:8px 0 0">Typo in your name? Tap it at the top to change it.</p>
   </div>
   <div id="form">
     <h2 id="fTitle"></h2>
@@ -123,6 +125,13 @@ function showForm(mode, cfg) {
   $('fHint').textContent = cfg.hint || '';
   $('fSaved').textContent = cfg.saved || '';
 }
+// tap your name to change it (your score and team stay the same)
+$('who').onclick = () => {
+  const n = (prompt('Change your name:', me.name) || '').trim().slice(0, 20);
+  if (!n || n === me.name) return;
+  me.name = n; localStorage.me = JSON.stringify(me);
+  api.send({ t: 'rename', name: n }); if (S) render(S);
+};
 function hideForm() { formMode = null; $('form').style.display = 'none'; $('buzz').style.display = ''; }
 
 function render(s) {

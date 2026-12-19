@@ -338,6 +338,10 @@ function playerMsg(client, m) {
     if (phase === 'clue') { earlyUntil.set(p.id, Date.now() + EARLY_MS); return; } // too early: short lockout
     if (phase !== 'open' || locked.has(k) || (earlyUntil.get(p.id) || 0) > Date.now()) return;
     buzzKey = k; buzzName = p.name; phase = 'answering'; sfx('buzz');
+  } else if (m.t === 'rename') { // score and team stay the same
+    const name = String(m.name || '').trim().slice(0, 20); if (!name) return;
+    if (buzzKey === k && buzzName === p.name) buzzName = name;
+    p.name = name;
   } else if (m.t === 'ddWager') {
     if (phase !== 'ddwager' || k !== buzzKey) return;
     ddWager = clamp(m.wager, ddMaxFor(k)); phase = 'answering';
