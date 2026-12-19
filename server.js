@@ -37,7 +37,8 @@ const players = new Map();      // id -> {id,name,team,on}
 const teamNames = new Map();    // lowercase -> display
 const scores = new Map();       // entity key -> score
 const kicked = new Set();       // player ids removed by the host
-let fj = null;                  // Final Jeopardy: {wagers, answers, judged: Map key->..., ends}
+let showJoin = true;            // big join/QR screen on the TV (until the first clue, or when the host toggles it)
+let fj = null;                // Final Jeopardy: {wagers, answers, judged: Map key->..., ends}
 
 function readGame(file) {
   return JSON.parse(fs.readFileSync(path.join(GAMES_DIR, path.basename(file)), 'utf8').replace(/^\uFEFF/, ''));
@@ -76,7 +77,7 @@ function loadGame(file) {
       for (let k = 0; k < n && pool.length; k++) pool.splice(Math.floor(Math.random() * pool.length), 1)[0].dd = true;
     }
     game = g; gameFile = path.basename(file); gameError = null;
-    scores.clear(); closeClue(); lastCorrect = null; fj = null;
+    scores.clear(); closeClue(); lastCorrect = null; fj = null; showJoin = true;
     phase = 'board';
   } catch (e) {
     gameError = `Could not load ${file}: ${e.message}`;
@@ -119,7 +120,7 @@ function publicState() {
   const x = curClue(), ents = entities();
   const allUsed = !!game && game.categories.every(c => c.clues.every(q => q.used));
   return {
-    phase, title: game && game.title, joinUrl: JOIN_URL,
+    phase, title: game && game.title, joinUrl: JOIN_URL, showJoin,
     cats: game ? game.categories.map(c => ({ name: c.name, cells: c.clues.map(q => ({ v: q.value, used: q.used })) })) : [],
     over: (allUsed && phase === 'board' && !game.final) || phase === 'final',
     finalNext: allUsed && phase === 'board' && !!game.final,
@@ -187,6 +188,7 @@ const hostActions = {
     if (phase !== 'board' || !game) return;
     const q = game.categories[m.c]?.clues[m.i];
     if (!q || q.used) return;
+    showJoin = false;
     q.used = true; cur = { c: m.c, i: m.i }; locked = new Set(); buzzKey = buzzName = null; ddWager = null;
     phase = q.dd ? 'dd' : 'clue';
   },
@@ -235,8 +237,9 @@ const hostActions = {
   back: () => { if (cur) closeClue(); },
   adjust: m => { if (entities().some(e => e.key === m.key)) scores.set(m.key, (scores.get(m.key) || 0) + Number(m.delta || 0)); },
   resetScores: () => { scores.clear(); lastCorrect = null; },
+  toggleJoin: () => { showJoin = !showJoin; },
   kick: m => removePlayer(String(m.id)),
-  clearPlayers: () => { for (const id of [...players.keys()]) removePlayer(id); scores.clear(); teamNames.clear(); lastCorrect = null; },
+  clearPlayers: () => { for (const id of [...players.keys()]) removePlayer(id); scores.clear(); teamNames.clear(); lastCorrect = null; showJoin = true; },
 };
 
 const clamp = (v, max) => Math.max(0, Math.min(max, Math.round(Number(v) || 0)));

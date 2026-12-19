@@ -79,6 +79,7 @@
     <div style="display:flex;gap:8px"><select id="games" style="flex:1;min-width:0"></select><button class="b-n" id="bLoad">Load / restart</button></div>
     <p style="font-size:13px;opacity:.8;margin:8px 0 0">Edit the files in <b>games/</b>, then press Load to pick up changes.</p></div>
   <div class="card"><h3>Players join at</h3><div id="url" style="font-weight:800"></div>
+    <button class="b-g" id="bJoin" style="width:100%;margin-top:8px"></button>
     <p style="margin:8px 0 0;font-size:13px">TV page: <a href="/tv" target="_blank">/tv</a> (open it in its own window and share/cast that window — never this one).</p></div>
 </div>
 <script src="/common.js"></script>
@@ -171,7 +172,9 @@ function render(s) {
   const g = $('games'); if (document.activeElement !== g) g.innerHTML = s.host.games.map(f => `<option value="${esc(f.file)}" ${f.file === s.host.gameFile ? 'selected' : ''}>${esc(f.title)}</option>`).join('');
   $('err').style.display = s.host.error ? 'block' : 'none'; $('err').textContent = s.host.error || '';
   $('url').textContent = s.joinUrl;
+  $('bJoin').innerHTML = (s.showJoin ? 'Hide' : 'Show') + ' the big QR code on the TV <kbd>Q</kbd>';
 }
+$('bJoin').onclick = () => send({ t: 'toggleJoin' });
 
 // Daily Double
 const ddMaxFor = () => { const e = S && S.ents.find(x => x.key === $('ddWho').value); return Math.max(e ? e.score : 0, S ? S.host.maxWager : 1000); };
@@ -199,7 +202,7 @@ $('bReset').onclick = () => confirm('Reset all scores to $0?') && send({ t: 'res
 $('bLoad').onclick = () => confirm('Load this game? This clears the board and all scores (players stay).') && send({ t: 'load', file: $('games').value });
 addEventListener('keydown', e => {
   if (['SELECT', 'INPUT'].includes(document.activeElement.tagName)) return;
-  const k = { ' ': 'open', c: 'correct', x: 'wrong', r: 'reveal', b: 'back' }[e.key.toLowerCase()];
+  const k = { ' ': 'open', c: 'correct', x: 'wrong', r: 'reveal', b: 'back', q: 'toggleJoin' }[e.key.toLowerCase()];
   if (k) { e.preventDefault(); send({ t: k }); }
 });
 </script></body></html>

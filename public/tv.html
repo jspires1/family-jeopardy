@@ -23,17 +23,26 @@
   .res { display:flex; gap:2vw; align-items:center; background:#0b1fc9; border-radius:12px; padding:1.2vh 2vw; text-shadow:none; animation:ddpop .4s ease-out; }
   .res .rn { font-weight:900; min-width:20vw; text-align:left; } .res .ra { flex:1; text-align:left; font-style:italic; }
   .res .rw { font-weight:900; } .res.ok .rw { color:#7dffa8; } .res.no .rw { color:#ff8a80; }
-  #join { position:fixed; inset:0; background:#050a5c; display:none; flex-direction:column; align-items:center; justify-content:center; gap:2vh; }
-  #join.show { display:flex; } #join img { width:42vh; border-radius:16px; } #join .u { font-size:4vh; color:var(--gold); font-weight:800; }
+  /* join screen: everything kept well inside the edges so TVs that crop (overscan) don't cut it off */
+  #join { position:fixed; inset:0; background:#050a5c; display:none; align-items:center; justify-content:center; gap:6vw; padding:8vh 8vw; z-index:10; }
+  #join.show { display:flex; }
+  #join .qrbox { display:flex; flex-direction:column; align-items:center; gap:2vh; }
+  #join img { width:52vh; max-width:40vw; border-radius:16px; background:#fff; padding:1.5vh; }
+  #join .u { font-size:4.2vh; color:var(--gold); font-weight:800; }
+  #join .side { max-width:38vw; text-align:center; }
+  #jp { display:flex; flex-wrap:wrap; gap:1.2vh; justify-content:center; margin-top:3vh; }
+  #jp span { background:#1530e0; border-radius:3vh; padding:1vh 2.2vh; font-size:3vh; font-weight:700; animation:ddpop .4s ease-out; }
   #over { color:var(--gold); font-size:8vh; font-weight:900; text-align:center; }
-  #qr { position:fixed; right:1vw; bottom:1vh; width:11vh; border-radius:8px; opacity:.9; }
 </style></head><body>
 <h1 id="title"></h1>
 <div id="board" class="board"></div>
 <div id="scores"></div>
-<img id="qr" src="/qr.svg" alt="">
 <div id="overlay"><div id="oc"></div><div id="clue"></div><div id="answer"></div><div id="status"></div></div>
-<div id="join"><div id="jt" style="font-size:6vh;font-weight:900;color:var(--gold)"></div><img src="/qr.svg" alt=""><div>Scan to join, or open</div><div class="u" id="ju"></div></div>
+<div id="join">
+  <div class="qrbox"><img src="/qr.svg" alt=""><div style="font-size:3vh">Scan to join, or open</div><div class="u" id="ju"></div></div>
+  <div class="side"><div id="jt" style="font-size:7vh;font-weight:900;color:var(--gold);line-height:1.1"></div>
+    <div id="jc" style="font-size:3.4vh;margin-top:3vh;opacity:.85"></div><div id="jp"></div></div>
+</div>
 <script src="/common.js"></script>
 <script>
 const $ = id => document.getElementById(id);
@@ -44,9 +53,11 @@ const st = (cls, txt) => { $('status').className = cls; $('status').textContent 
 connect({ t: 'hello', role: 'tv' }, s => {
   S = s;
   $('title').textContent = s.title || '';
-  $('join').classList.toggle('show', !s.ents.length);
+  $('join').classList.toggle('show', s.showJoin || !s.ents.length);
   $('jt').textContent = s.title || 'Jeopardy!'; $('ju').textContent = s.joinUrl;
-  $('qr').style.display = s.ents.length ? '' : 'none';
+  $('jc').textContent = s.ents.length ? `${s.ents.length} ${s.ents.length === 1 ? 'player/team' : 'players & teams'} ready:` : 'Waiting for players…';
+  const jp = s.ents.map(e => `<span>${esc(e.name)}</span>`).join('');
+  if ($('jp').dataset.h !== jp) { $('jp').innerHTML = jp; $('jp').dataset.h = jp; }
 
   // board
   const rows = Math.max(0, ...s.cats.map(c => c.cells.length));
