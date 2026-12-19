@@ -24,7 +24,8 @@
   .row { display:flex; align-items:center; gap:6px; padding:4px 0; } .row .nm { flex:1; } .row .sv { font-weight:900; color:var(--gold); min-width:70px; text-align:right; }
   .row button { padding:3px 8px; background:#3b4bd8; color:#fff; } .row.buzzed { background:rgba(255,204,51,.2); border-radius:6px; }
   .row small { opacity:.6; } .off { opacity:.4; }
-  .panel { background:#5a3d00; border-radius:8px; padding:10px; margin-bottom:8px; display:none; }
+  [hidden] { display:none !important; }
+  .panel { background:#5a3d00; border-radius:8px; padding:10px; margin-bottom:8px; }
   .panel .t { font-weight:900; color:var(--gold); margin-bottom:6px; }
   .fjrow { background:rgba(0,0,0,.25); border-radius:8px; padding:8px; margin-top:6px; }
   .fjrow .a { font-size:18px; font-weight:800; margin:4px 0; }
@@ -41,7 +42,7 @@
     <div id="ans"></div>
     <div id="status"></div>
 
-    <div class="panel" id="ddp">
+    <div class="panel" id="ddp" hidden>
       <div class="t">DAILY DOUBLE: who's playing?</div>
       <select id="ddWho" style="width:100%;margin-bottom:6px"></select>
       <button class="b-g" id="ddAsk" style="width:100%">Ask their phone for a wager</button>
@@ -50,7 +51,7 @@
       <div id="ddHint" style="font-size:12px;opacity:.8;margin-top:4px"></div>
     </div>
 
-    <div class="panel" id="fjp">
+    <div class="panel" id="fjp" hidden>
       <div class="t" id="fjT">FINAL JEOPARDY</div>
       <div id="fjInfo" style="font-size:14px"></div>
       <div id="fjRows"></div>
@@ -88,7 +89,7 @@ const $ = id => document.getElementById(id);
 let S = null, ddBuilt = false;
 const api = connect({ t: 'hello', role: 'host' }, s => { S = s; render(s); });
 const send = m => api.send(m);
-const show = (id, on) => { $(id).style.display = on ? '' : 'none'; };
+const show = (id, on) => { $(id).hidden = !on; };
 
 function render(s) {
   const rows = Math.max(0, ...s.cats.map(c => c.cells.length));
@@ -128,13 +129,18 @@ function render(s) {
     show('fjClue', s.phase === 'fj-cat'); show('fjReveal', s.phase === 'fj-clue'); show('fjFinish', s.phase === 'fj-reveal');
     if (s.phase === 'fj-cat') $('fjInfo').textContent = `Wagers in: ${all.filter(x => x.wager !== null).length} of ${all.length}. Anyone who doesn't wager plays for $0.`;
     if (s.phase === 'fj-clue') $('fjInfo').textContent = `Answers in: ${all.filter(x => x.answer !== null).length} of ${all.length}. Timer is on the TV.`;
-    if (s.phase === 'fj-reveal') $('fjInfo').textContent = 'Go one at a time: each ✓ / ✗ reveals that answer on the TV and updates the score.';
-    $('fjRows').innerHTML = all.map(x => `<div class="fjrow ${x.judged === true ? 'ok' : x.judged === false ? 'no' : ''}">
-      <b>${esc(x.name)}</b> <small>(${money(x.score)})</small> · wager <b>${x.wager === null ? '—' : money(x.wager)}</b>
-      ${s.phase !== 'fj-cat' ? `<div class="a">${x.answer === null ? '<i style="opacity:.6">no answer yet</i>' : '“' + esc(x.answer) + '”'}</div>` : ''}
-      ${s.phase === 'fj-reveal' ? `<button class="b-ok" data-k="${esc(x.key)}" data-ok="1">✓ Correct</button> <button class="b-no" data-k="${esc(x.key)}" data-ok="0">✗ Wrong</button>` : ''}
+    if (s.phase === 'fj-reveal') $('fjInfo').textContent = 'One player at a time, lowest score first: ① Show their answer on the TV, ② mark it ✓ or ✗ (this reveals their wager and new score).';
+    const rows = s.phase === 'fj-reveal' ? [...all].sort((a, b) => a.start - b.start) : all;
+    $('fjRows').innerHTML = rows.map(x => `<div class="fjrow ${x.judged === true ? 'ok' : x.judged === false ? 'no' : ''}" ${x.spot ? 'style="background:rgba(255,204,51,.18)"' : ''}>
+      <b>${esc(x.name)}</b> <small>(${money(s.phase === 'fj-reveal' ? x.start : x.score)} going in)</small> · wager <b>${x.wager === null ? '—' : money(x.wager)}</b>
+      ${s.phase !== 'fj-cat' ? `<div class="a">${x.answer === null ? '<i style="opacity:.6">no answer</i>' : '“' + esc(x.answer) + '”'}</div>` : ''}
+      ${s.phase === 'fj-reveal' ? `<div style="display:flex;gap:6px;flex-wrap:wrap">
+        <button class="b-g" data-show="${esc(x.key)}">${x.spot ? '● On TV now' : x.shown ? 'Show again' : '① Show answer on TV'}</button>
+        <button class="b-ok" data-k="${esc(x.key)}" data-ok="1" ${x.shown ? '' : 'disabled'}>② ✓ Correct</button>
+        <button class="b-no" data-k="${esc(x.key)}" data-ok="0" ${x.shown ? '' : 'disabled'}>② ✗ Wrong</button></div>` : ''}
     </div>`).join('');
-    $('fjRows').querySelectorAll('button').forEach(el => el.onclick = () => send({ t: 'fjJudge', key: el.dataset.k, correct: el.dataset.ok === '1' }));
+    $('fjRows').querySelectorAll('button[data-k]').forEach(el => el.onclick = () => send({ t: 'fjJudge', key: el.dataset.k, correct: el.dataset.ok === '1' }));
+    $('fjRows').querySelectorAll('button[data-show]').forEach(el => el.onclick = () => send({ t: 'fjShow', key: el.dataset.show }));
   }
 
   // ---- status line

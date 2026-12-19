@@ -19,6 +19,11 @@
   #status.rev { background:#222a9e; }
   .ddbig { display:inline-block; font-size:16vh; font-weight:900; color:var(--gold); line-height:1; text-shadow:6px 6px 0 #000; animation:ddpop .6s ease-out; }
   @keyframes ddpop { from { transform:scale(.2) rotate(-12deg); opacity:0; } to { transform:none; opacity:1; } }
+  .spot { text-transform:none; animation:ddpop .4s ease-out; }
+  .spot .sn { color:var(--gold); font-size:6vh; font-weight:900; letter-spacing:2px; }
+  .spot .sa { font-size:9vh; font-weight:900; margin:3vh 0; }
+  .spot .sr { font-size:7vh; font-weight:900; animation:ddpop .4s ease-out; } .spot .sr.ok { color:#7dffa8; } .spot .sr.no { color:#ff8a80; }
+  .spot .sw { font-size:5vh; font-weight:800; margin-top:1.5vh; }
   .results { display:flex; flex-direction:column; gap:1.4vh; font-size:3.6vh; text-transform:none; width:80vw; }
   .res { display:flex; gap:2vw; align-items:center; background:#0b1fc9; border-radius:12px; padding:1.2vh 2vw; text-shadow:none; animation:ddpop .4s ease-out; }
   .res .rn { font-weight:900; min-width:20vw; text-align:left; } .res .ra { flex:1; text-align:left; font-style:italic; }
@@ -91,10 +96,16 @@ connect({ t: 'hello', role: 'tv' }, s => {
     } else if (s.phase === 'fj-clue') {
       setClue(esc(s.fj.clue)); tick();
     } else {
-      setClue('<div class="results">' + s.fj.results.map(r => `<div class="res ${r.correct ? 'ok' : 'no'}">
-        <span class="rn">${esc(r.name)}</span><span class="ra">${r.answer ? '“' + esc(r.answer) + '”' : '(no answer)'}</span>
-        <span class="rw">${r.correct ? '+' : '−'}${money(r.wager)}</span></div>`).join('') + '</div>');
-      st('rev', s.fj.results.length ? '' : 'Let’s see your answers…');
+      // one player in the spotlight: their answer first, then (once judged) right/wrong, wager and new score
+      const p = s.fj.spot;
+      if (!p) { setClue('<span class="ddbig" style="font-size:9vh">Let’s see<br>your answers…</span>'); st('rev', ''); }
+      else {
+        setClue(`<div class="spot"><div class="sn">${esc(p.name)}</div>
+          <div class="sa">${p.answer ? '“' + esc(p.answer) + '”' : '(no answer)'}</div>
+          ${p.judged ? `<div class="sr ${p.correct ? 'ok' : 'no'}">${p.correct ? '✓ Correct!' : '✗ Sorry'}</div>
+            <div class="sw">Wagered ${money(p.wager)} → now ${money(p.score)}</div>` : ''}</div>`);
+        st('rev', '');
+      }
     }
     return;
   }

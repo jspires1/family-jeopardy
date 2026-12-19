@@ -26,6 +26,7 @@
   #conn { position:fixed; top:0; left:0; right:0; background:var(--red); text-align:center; padding:4px; display:none; font-size:14px; z-index:5; }
 </style></head><body>
 <div id="conn">Reconnecting…</div>
+<video id="keepawake" src="/keepawake.mp4" muted playsinline loop preload="auto" style="position:fixed;bottom:0;left:0;width:4px;height:4px;opacity:.02;pointer-events:none"></video>
 <div id="join">
   <h1>🎄 Jeopardy</h1>
   <div id="removed" style="display:none;background:#d6362f;padding:10px;border-radius:10px;text-align:center">The host removed you from the game. Join again below.</div>
@@ -59,8 +60,18 @@ function start() {
   localStorage.me = JSON.stringify(me);
   $('join').style.display = 'none'; $('play').style.display = 'flex';
   api = connect(() => ({ t: 'hello', role: 'player', id, ...me }), render, ok => $('conn').style.display = ok ? 'none' : 'block');
-  try { navigator.wakeLock && navigator.wakeLock.request('screen').catch(() => {}); } catch {}
+  keepAwake();
 }
+
+// Keep the screen on. The Wake Lock API only works on https pages, and this game is plain http on
+// home Wi-Fi, so we also loop a tiny silent video: phones don't sleep while a video is playing.
+const kv = $('keepawake');
+function keepAwake() {
+  try { navigator.wakeLock && navigator.wakeLock.request('screen').catch(() => {}); } catch {}
+  kv.play().catch(() => {});
+}
+document.addEventListener('pointerdown', keepAwake, { passive: true });  // play() needs a tap the first time
+document.addEventListener('visibilitychange', () => { if (!document.hidden) keepAwake(); });
 $('go').onclick = start;
 if (me && me.name) start();
 else {

@@ -22,7 +22,11 @@ Use +/− beside a score to fix mistakes. **Remove** a player (or **Remove all p
 press *Ask their phone for a wager*, and they type it in (or you type it). Max wager = their score or the top board value.
 
 **Final Jeopardy:** once the board is done, press *Start Final Jeopardy*. Everyone wagers on their phone (up to their score),
-then *Show the clue* starts a 30‑second timer while they type answers. *Reveal answers*, then ✓ / ✗ each one.
+then *Show the clue* starts a 30‑second timer while they type answers. *Reveal answers*, then for each player
+(lowest score first): **① Show answer on TV**, then **② ✓ / ✗**, which reveals their wager and new score.
+
+Phones stay awake by looping a tiny invisible silent video (`public/keepawake.mp4`), because the browser's
+wake-lock feature only works on https pages.
 
 ## Making a new game
 Copy any file in `games/`, edit it, save, then pick it in the host panel and press **Load** (no restart needed).

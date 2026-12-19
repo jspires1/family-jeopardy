@@ -112,6 +112,13 @@ function finalState(ents) {
     ends: fj.ends, now: Date.now(),
     wagered: [...fj.wagers.keys()], answered: [...fj.answers.keys()],
     results: [...fj.judged].map(([k, ok]) => ({ key: k, name: name(k), answer: fj.answers.get(k) || '', wager: fj.wagers.get(k) || 0, correct: ok })),
+    // the player currently spotlighted on the TV: answer once shown, wager + result once judged
+    spot: fj.spot ? {
+      key: fj.spot, name: name(fj.spot), answer: fj.answers.get(fj.spot) || '',
+      judged: fj.judged.has(fj.spot), correct: fj.judged.get(fj.spot) ?? null,
+      wager: fj.judged.has(fj.spot) ? fj.wagers.get(fj.spot) || 0 : null,
+      score: fj.judged.has(fj.spot) ? scores.get(fj.spot) || 0 : null,
+    } : null,
     answer: phase === 'final' || allJudged ? game.final.answer : null,
   };
 }
@@ -143,7 +150,7 @@ function viewFor(client) {
       players: [...players.values()],
       hasFinal: !!(game && game.final),
       final: game && game.final ? { ...game.final } : null,
-      fjAll: fj ? s.ents.map(e => ({ key: e.key, name: e.name, score: e.score, wager: fj.wagers.has(e.key) ? fj.wagers.get(e.key) : null, answer: fj.answers.get(e.key) ?? null, judged: fj.judged.has(e.key) ? fj.judged.get(e.key) : null })) : [],
+      fjAll: fj ? s.ents.map(e => ({ key: e.key, name: e.name, score: e.score, start: fj.start.get(e.key) ?? 0, shown: fj.shown.has(e.key), spot: fj.spot === e.key, wager: fj.wagers.has(e.key) ? fj.wagers.get(e.key) : null, answer: fj.answers.get(e.key) ?? null, judged: fj.judged.has(e.key) ? fj.judged.get(e.key) : null })) : [],
     };
   }
   if (client.role === 'player') {
@@ -207,8 +214,12 @@ const hostActions = {
   // Final Jeopardy
   fjStart: () => {
     if (!game || !game.final || inFinal()) return;
-    closeClue(); fj = { wagers: new Map(), answers: new Map(), judged: new Map(), ends: null }; phase = 'fj-cat';
+    closeClue();
+    fj = { wagers: new Map(), answers: new Map(), judged: new Map(), shown: new Set(), spot: null, ends: null,
+           start: new Map(entities().map(e => [e.key, e.score])) }; // scores going in, for reveal order
+    phase = 'fj-cat';
   },
+  fjShow: m => { if (phase === 'fj-reveal') { fj.spot = String(m.key); fj.shown.add(fj.spot); } },
   fjClue: () => { if (phase === 'fj-cat') { phase = 'fj-clue'; fj.ends = Date.now() + game.final.seconds * 1000; } },
   fjReveal: () => { if (phase === 'fj-clue') phase = 'fj-reveal'; },
   fjJudge: m => {
@@ -216,7 +227,7 @@ const hostActions = {
     const k = String(m.key), w = fj.wagers.get(k) || 0;
     if (fj.judged.has(k)) scores.set(k, (scores.get(k) || 0) - (fj.judged.get(k) ? w : -w)); // undo a previous ruling
     scores.set(k, (scores.get(k) || 0) + (m.correct ? w : -w));
-    fj.judged.set(k, !!m.correct);
+    fj.judged.set(k, !!m.correct); fj.shown.add(k); fj.spot = k;
   },
   fjFinish: () => { if (phase === 'fj-reveal') phase = 'final'; },
   fjCancel: () => { if (inFinal()) { fj = null; phase = 'board'; } },
@@ -272,7 +283,7 @@ function join(client, m) {
 }
 
 // ---------- http ----------
-const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png' };
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.mp4': 'video/mp4' };
 const isLocal = req => HOST_ANYWHERE || ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(req.socket.remoteAddress);
 
 const server = http.createServer(async (req, res) => {
@@ -282,11 +293,19 @@ const server = http.createServer(async (req, res) => {
     const svg = await QRCode.toString(JOIN_URL, { type: 'svg', margin: 1, color: { dark: '#000', light: '#fff' } });
     res.writeHead(200, { 'Content-Type': MIME['.svg'] }); return res.end(svg);
   }
+  if (file === '/favicon.ico') { res.writeHead(204); return res.end(); }
   if (file === '/host' && !isLocal(req)) { res.writeHead(403); return res.end('Host page is only available on the host computer.'); }
   file = { '/': '/play.html', '/tv': '/tv.html', '/host': '/host.html' }[file] || file;
   const full = path.join(PUBLIC, path.normalize(file));
   if (!full.startsWith(PUBLIC) || !fs.existsSync(full) || fs.statSync(full).isDirectory()) { res.writeHead(404); return res.end('Not found'); }
-  res.writeHead(200, { 'Content-Type': MIME[path.extname(full)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
+  const type = MIME[path.extname(full)] || 'application/octet-stream', size = fs.statSync(full).size;
+  const range = /bytes=(\d*)-(\d*)/.exec(req.headers.range || '');
+  if (range) { // videos (the keep-awake clip) are fetched in byte ranges, which iPhones require
+    const start = range[1] ? +range[1] : 0, end = range[2] ? Math.min(+range[2], size - 1) : size - 1;
+    res.writeHead(206, { 'Content-Type': type, 'Accept-Ranges': 'bytes', 'Content-Range': `bytes ${start}-${end}/${size}`, 'Content-Length': end - start + 1 });
+    return fs.createReadStream(full, { start, end }).pipe(res);
+  }
+  res.writeHead(200, { 'Content-Type': type, 'Content-Length': size, 'Accept-Ranges': 'bytes', 'Cache-Control': 'no-store' });
   fs.createReadStream(full).pipe(res);
 });
 
