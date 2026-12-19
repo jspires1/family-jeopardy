@@ -9,7 +9,7 @@
   .cat { font-size:2.4vh; } .cell { font-size:7vh; }
   #scores { display:flex; gap:1vw; justify-content:center; flex-wrap:wrap; }
   .score .n { font-size:2.4vh; } .score .v { font-size:4vh; }
-  #overlay { position:fixed; inset:0; background:#0a1aa8; display:none; flex-direction:column; align-items:center; justify-content:center; padding:6vh 8vw; text-align:center; }
+  #overlay { position:fixed; inset:0; background:#0a1aa8; display:none; flex-direction:column; align-items:center; justify-content:center; padding:6vh 8vw 14vh; text-align:center; }
   #overlay.show { display:flex; }
   #oc { color:var(--gold); font-size:3.4vh; font-weight:800; text-transform:uppercase; letter-spacing:3px; }
   #clue { font-size:7vh; font-weight:700; line-height:1.2; margin:3vh 0; text-shadow:3px 3px 0 #000; text-transform:uppercase; }
@@ -17,6 +17,12 @@
   #status { position:absolute; bottom:0; left:0; right:0; padding:2.2vh; font-size:4vh; font-weight:900; letter-spacing:3px; text-transform:uppercase; }
   #status.wait { background:#222a9e; color:#aab; } #status.open { background:var(--green); } #status.buzz { background:var(--gold); color:#000; }
   #status.rev { background:#222a9e; }
+  .ddbig { display:inline-block; font-size:16vh; font-weight:900; color:var(--gold); line-height:1; text-shadow:6px 6px 0 #000; animation:ddpop .6s ease-out; }
+  @keyframes ddpop { from { transform:scale(.2) rotate(-12deg); opacity:0; } to { transform:none; opacity:1; } }
+  .results { display:flex; flex-direction:column; gap:1.4vh; font-size:3.6vh; text-transform:none; width:80vw; }
+  .res { display:flex; gap:2vw; align-items:center; background:#0b1fc9; border-radius:12px; padding:1.2vh 2vw; text-shadow:none; animation:ddpop .4s ease-out; }
+  .res .rn { font-weight:900; min-width:20vw; text-align:left; } .res .ra { flex:1; text-align:left; font-style:italic; }
+  .res .rw { font-weight:900; } .res.ok .rw { color:#7dffa8; } .res.no .rw { color:#ff8a80; }
   #join { position:fixed; inset:0; background:#050a5c; display:none; flex-direction:column; align-items:center; justify-content:center; gap:2vh; }
   #join.show { display:flex; } #join img { width:42vh; border-radius:16px; } #join .u { font-size:4vh; color:var(--gold); font-weight:800; }
   #over { color:var(--gold); font-size:8vh; font-weight:900; text-align:center; }
@@ -31,7 +37,12 @@
 <script src="/common.js"></script>
 <script>
 const $ = id => document.getElementById(id);
+let S = null, deadline = null;
+const setClue = h => { if ($('clue').dataset.h !== h) { $('clue').innerHTML = h; $('clue').dataset.h = h; } }; // don't replay animations on every update
+const st = (cls, txt) => { $('status').className = cls; $('status').textContent = txt; };
+
 connect({ t: 'hello', role: 'tv' }, s => {
+  S = s;
   $('title').textContent = s.title || '';
   $('join').classList.toggle('show', !s.ents.length);
   $('jt').textContent = s.title || 'Jeopardy!'; $('ju').textContent = s.joinUrl;
@@ -41,10 +52,11 @@ connect({ t: 'hello', role: 'tv' }, s => {
   const rows = Math.max(0, ...s.cats.map(c => c.cells.length));
   const b = $('board'); b.style.setProperty('--rows', rows);
   b.style.gridTemplateColumns = `repeat(${s.cats.length},1fr)`;
-  if (s.over) {
+  if (s.over || s.finalNext) {
     const top = [...s.ents].sort((a, b) => b.score - a.score)[0];
     b.style.display = 'block';
-    b.innerHTML = `<div id="over" style="margin-top:20vh">GAME OVER<br>${top ? esc(top.name) + ' wins with ' + money(top.score) + '!' : ''}</div>`;
+    b.innerHTML = s.finalNext ? `<div id="over" style="margin-top:20vh">FINAL JEOPARDY<br>IS NEXT!</div>`
+      : `<div id="over" style="margin-top:20vh">GAME OVER<br>${top ? '🏆 ' + esc(top.name) + ' wins with ' + money(top.score) + '!' : ''}</div>`;
   } else {
     b.style.display = 'grid';
     b.innerHTML = s.cats.map(c => `<div class="cat">${esc(c.name)}</div>`).join('') +
@@ -55,18 +67,49 @@ connect({ t: 'hello', role: 'tv' }, s => {
   $('scores').innerHTML = s.ents.map(e => `<div class="score ${e.score < 0 ? 'neg' : ''} ${s.buzz === e.key ? 'buzzed' : ''} ${s.locked.includes(e.key) ? 'locked' : ''}">
     <div class="n">${esc(e.name)}</div><div class="v">${money(e.score)}</div></div>`).join('');
 
-  // clue overlay
-  const ov = $('overlay'), inClue = s.cur && s.phase !== 'board';
-  ov.classList.toggle('show', !!inClue);
-  if (inClue) {
-    $('oc').textContent = `${s.cur.cat} · $${s.cur.value}`;
-    $('clue').textContent = s.cur.clue;
-    $('answer').textContent = s.answer ? s.answer : '';
-    const st = $('status');
-    if (s.phase === 'clue') { st.className = 'wait'; st.textContent = 'Listen to the clue…'; }
-    else if (s.phase === 'open') { st.className = 'open'; st.textContent = 'Buzzers open!'; }
-    else if (s.phase === 'answering') { st.className = 'buzz'; st.textContent = `${s.ents.find(e => e.key === s.buzz)?.name || ''} — ${s.buzzName}`; }
-    else { st.className = 'rev'; st.textContent = ''; }
+  const ov = $('overlay');
+  // ---- Final Jeopardy ----
+  if (s.fj && s.phase !== 'final') {
+    ov.classList.add('show');
+    $('oc').textContent = 'Final Jeopardy';
+    $('answer').textContent = s.fj.answer ? 'Correct response: ' + s.fj.answer : '';
+    deadline = s.fj.ends ? Date.now() + (s.fj.ends - s.fj.now) : null;
+    if (s.phase === 'fj-cat') {
+      setClue(`<span class="ddbig" style="font-size:10vh">${esc(s.fj.cat)}</span>`);
+      st('wait', `Make your wager on your phone · ${s.fj.wagered.length} of ${s.ents.length} in`);
+    } else if (s.phase === 'fj-clue') {
+      setClue(esc(s.fj.clue)); tick();
+    } else {
+      setClue('<div class="results">' + s.fj.results.map(r => `<div class="res ${r.correct ? 'ok' : 'no'}">
+        <span class="rn">${esc(r.name)}</span><span class="ra">${r.answer ? '“' + esc(r.answer) + '”' : '(no answer)'}</span>
+        <span class="rw">${r.correct ? '+' : '−'}${money(r.wager)}</span></div>`).join('') + '</div>');
+      st('rev', s.fj.results.length ? '' : 'Let’s see your answers…');
+    }
+    return;
   }
+  // ---- regular clue ----
+  const inClue = s.cur && s.phase !== 'board';
+  ov.classList.toggle('show', !!inClue);
+  if (!inClue) return;
+  $('oc').textContent = s.dd ? `${s.cur.cat} · Daily Double` : `${s.cur.cat} · $${s.cur.value}`;
+  setClue(s.phase === 'dd' || s.phase === 'ddwager' ? '<span class="ddbig">Daily<br>Double!</span>' : esc(s.cur.clue));
+  $('answer').textContent = s.answer ? s.answer : '';
+  const e = s.ents.find(x => x.key === s.buzz);
+  const who = e && e.team ? `${e.name} — ${s.buzzName}` : s.buzzName;
+  if (s.phase === 'dd') st('wait', 'Who gets the Daily Double?');
+  else if (s.phase === 'ddwager') st('buzz', `${s.buzzName} is making a wager…`);
+  else if (s.phase === 'clue') st('wait', 'Listen to the clue…');
+  else if (s.phase === 'open') st('open', 'Buzzers open!');
+  else if (s.phase === 'answering' && s.wager !== null) st('buzz', `${s.buzzName} wagered ${money(s.wager)}`);
+  else if (s.phase === 'answering') st('buzz', who);
+  else st('rev', '');
 });
+
+// Final Jeopardy countdown
+function tick() {
+  if (!S || S.phase !== 'fj-clue' || !deadline) return;
+  const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+  st(left ? 'open' : 'buzz', left ? `${left} · answers in: ${S.fj.answered.length} of ${S.ents.length}` : `Time's up! · ${S.fj.answered.length} of ${S.ents.length} answered`);
+}
+setInterval(tick, 250);
 </script></body></html>

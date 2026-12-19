@@ -1,0 +1,66 @@
+{
+  "title": "Animal Kingdom Jeopardy",
+  "categories": [
+    {
+      "name": "Mammals",
+      "clues": [
+        { "value": 200,  "clue": "This is the largest land animal on Earth", "answer": "The African elephant" },
+        { "value": 400,  "clue": "This is the only mammal that can truly fly", "answer": "The bat" },
+        { "value": 600,  "clue": "A group of lions is called this", "answer": "A pride" },
+        { "value": 800,  "clue": "A baby kangaroo is called this", "answer": "A joey" },
+        { "value": 1000, "clue": "The platypus and the echidna are the only mammals that do this", "answer": "Lay eggs" }
+      ]
+    },
+    {
+      "name": "Birds",
+      "clues": [
+        { "value": 200,  "clue": "This flightless bird in a \"tuxedo\" lives in Antarctica", "answer": "The penguin" },
+        { "value": 400,  "clue": "This is the national bird of the United States", "answer": "The bald eagle" },
+        { "value": 600,  "clue": "This is the largest bird in the world", "answer": "The ostrich" },
+        { "value": 800,  "clue": "This tiny bird is the only one that can fly backwards", "answer": "The hummingbird" },
+        { "value": 1000, "clue": "Diving at over 200 mph, this is the fastest animal on Earth", "answer": "The peregrine falcon" }
+      ]
+    },
+    {
+      "name": "Ocean Life",
+      "clues": [
+        { "value": 200,  "clue": "This sea creature has eight arms", "answer": "The octopus" },
+        { "value": 400,  "clue": "Nemo is this kind of fish", "answer": "A clownfish" },
+        { "value": 600,  "clue": "This gentle giant is the largest fish in the sea", "answer": "The whale shark" },
+        { "value": 800,  "clue": "An octopus has this many hearts", "answer": "Three" },
+        { "value": 1000, "clue": "The Great Barrier Reef lies off the coast of this country", "answer": "Australia" }
+      ]
+    },
+    {
+      "name": "Creepy Crawlies",
+      "clues": [
+        { "value": 200,  "clue": "A caterpillar turns into one of these", "answer": "A butterfly (or moth)" },
+        { "value": 400,  "clue": "This beetle lights up summer nights", "answer": "The firefly (lightning bug)" },
+        { "value": 600,  "clue": "Every insect has this many legs", "answer": "Six" },
+        { "value": 800,  "clue": "Spiders aren't insects; they belong to this group of eight-legged creatures", "answer": "Arachnids" },
+        { "value": 1000, "clue": "Monarch butterfly caterpillars eat only this plant", "answer": "Milkweed" }
+      ]
+    },
+    {
+      "name": "Animal Babies",
+      "clues": [
+        { "value": 200,  "clue": "A baby dog", "answer": "A puppy" },
+        { "value": 400,  "clue": "A baby cow", "answer": "A calf" },
+        { "value": 600,  "clue": "A baby goat", "answer": "A kid" },
+        { "value": 800,  "clue": "A baby owl", "answer": "An owlet" },
+        { "value": 1000, "clue": "A baby swan", "answer": "A cygnet" }
+      ]
+    },
+    {
+      "name": "Reptiles & Amphibians",
+      "clues": [
+        { "value": 200,  "clue": "A baby frog starts life as one of these", "answer": "A tadpole" },
+        { "value": 400,  "clue": "This lizard is famous for changing its color", "answer": "The chameleon" },
+        { "value": 600,  "clue": "This Indonesian giant is the largest lizard in the world", "answer": "The Komodo dragon" },
+        { "value": 800,  "clue": "Of alligators and crocodiles, this one has a wider, U-shaped snout", "answer": "The alligator" },
+        { "value": 1000, "clue": "This is the world's longest venomous snake", "answer": "The king cobra" }
+      ]
+    }
+  ],
+  "final": {"category":"Insect Science","clue":"Butterfly and moth wings are covered in thousands of these tiny overlapping structures","answer":"Scales","seconds":30}
+}

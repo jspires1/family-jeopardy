@@ -1,0 +1,66 @@
+{
+  "title": "Christmas Jeopardy 2: Holiday Hodgepodge",
+  "categories": [
+    {
+      "name": "Christmas Songs",
+      "clues": [
+        { "value": 200,  "clue": "Frosty the Snowman had a corncob pipe, a button nose and two eyes made out of this", "answer": "Coal" },
+        { "value": 400,  "clue": "This \"King of Rock and Roll\" had a hit with \"Blue Christmas\"", "answer": "Elvis Presley" },
+        { "value": 600,  "clue": "Finish the song title: \"Grandma Got Run Over by a ___\"", "answer": "Reindeer" },
+        { "value": 800,  "clue": "José Feliciano wrote and sang this bilingual holiday hit", "answer": "Feliz Navidad" },
+        { "value": 1000, "clue": "Rudolph first appeared in a 1939 booklet given away by this department store", "answer": "Montgomery Ward" }
+      ]
+    },
+    {
+      "name": "Holiday Movies",
+      "clues": [
+        { "value": 200,  "clue": "In The Polar Express, the train takes a boy to this place", "answer": "The North Pole" },
+        { "value": 400,  "clue": "Will Ferrell plays this oversized elf in Elf", "answer": "Buddy" },
+        { "value": 600,  "clue": "Chevy Chase plays this dad in National Lampoon's Christmas Vacation", "answer": "Clark Griswold" },
+        { "value": 800,  "clue": "In Home Alone 2, Kevin ends up alone in this city", "answer": "New York City" },
+        { "value": 1000, "clue": "In Miracle on 34th Street, Kris Kringle works as Santa at this department store", "answer": "Macy's" }
+      ]
+    },
+    {
+      "name": "Winter Wonderland",
+      "clues": [
+        { "value": 200,  "clue": "It's said that no two of these six-sided ice crystals are exactly alike", "answer": "Snowflakes" },
+        { "value": 400,  "clue": "Bears and some other animals do this to sleep through the winter", "answer": "Hibernate" },
+        { "value": 600,  "clue": "Water freezes at 32 degrees Fahrenheit, or this many degrees Celsius", "answer": "0 (zero)" },
+        { "value": 800,  "clue": "This day, around December 21st, has the fewest hours of daylight in the Northern Hemisphere", "answer": "The winter solstice" },
+        { "value": 1000, "clue": "The real town of North Pole is in this U.S. state", "answer": "Alaska" }
+      ]
+    },
+    {
+      "name": "Christmas Grab Bag",
+      "clues": [
+        { "value": 200,  "clue": "Naughty kids might find this black lump in their stocking", "answer": "Coal" },
+        { "value": 400,  "clue": "According to the song, Santa makes this and checks it twice", "answer": "His list" },
+        { "value": 600,  "clue": "This plant with bright red leaves, native to Mexico, is a popular Christmas flower", "answer": "Poinsettia" },
+        { "value": 800,  "clue": "Queen Victoria's husband, Prince Albert, helped make this decoration popular in Britain", "answer": "The Christmas tree" },
+        { "value": 1000, "clue": "The word \"Noël\" comes from the Latin \"natalis\", meaning this", "answer": "Birth (birthday)" }
+      ]
+    },
+    {
+      "name": "Characters",
+      "clues": [
+        { "value": 200,  "clue": "\"Bah, humbug!\" is the catchphrase of this Dickens miser", "answer": "Ebenezer Scrooge" },
+        { "value": 400,  "clue": "\"God bless us, every one!\" says this little Cratchit boy", "answer": "Tiny Tim" },
+        { "value": 600,  "clue": "This loyal dog wears antlers to help the Grinch steal Christmas", "answer": "Max" },
+        { "value": 800,  "clue": "In A Charlie Brown Christmas, Linus explains the meaning of Christmas while Charlie Brown picks this", "answer": "A small, scraggly (real) Christmas tree" },
+        { "value": 1000, "clue": "Scrooge's dead business partner, he visits in chains on Christmas Eve", "answer": "Jacob Marley" }
+      ]
+    },
+    {
+      "name": "Holidays & New Year's",
+      "clues": [
+        { "value": 200,  "clue": "At midnight on New Year's Eve, this famously drops in Times Square", "answer": "The ball" },
+        { "value": 400,  "clue": "It's a promise you make to yourself on January 1st, like going to the gym", "answer": "A New Year's resolution" },
+        { "value": 600,  "clue": "Hanukkah candles are placed in this candelabrum", "answer": "A menorah (hanukkiah)" },
+        { "value": 800,  "clue": "Kwanzaa is celebrated for this many days", "answer": "Seven" },
+        { "value": 1000, "clue": "This Scottish poet wrote the words to \"Auld Lang Syne\"", "answer": "Robert Burns" }
+      ]
+    }
+  ],
+  "final": {"category":"Christmas Stories","clue":"In this 1843 Charles Dickens story, a miser is visited by ghosts on Christmas Eve","answer":"A Christmas Carol","seconds":30}
+}

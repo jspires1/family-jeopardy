@@ -1,0 +1,66 @@
+{
+  "title": "Sports Jeopardy",
+  "categories": [
+    {
+      "name": "Football",
+      "clues": [
+        { "value": 200,  "clue": "A touchdown is worth this many points", "answer": "Six" },
+        { "value": 400,  "clue": "The NFL's championship game", "answer": "The Super Bowl" },
+        { "value": 600,  "clue": "A football field is this many yards from goal line to goal line", "answer": "100" },
+        { "value": 800,  "clue": "Tackling the ball carrier in his own end zone scores this two-point play", "answer": "A safety" },
+        { "value": 1000, "clue": "Tom Brady won six Super Bowls with the Patriots and one with this team", "answer": "Tampa Bay Buccaneers" }
+      ]
+    },
+    {
+      "name": "Baseball",
+      "clues": [
+        { "value": 200,  "clue": "Hitting the ball over the outfield fence is called this", "answer": "A home run" },
+        { "value": 400,  "clue": "It takes this many strikes to strike out", "answer": "Three" },
+        { "value": 600,  "clue": "Each baseball team has this many players on the field", "answer": "Nine" },
+        { "value": 800,  "clue": "\"The Bambino\" and \"The Sultan of Swat\" were nicknames of this slugger", "answer": "Babe Ruth" },
+        { "value": 1000, "clue": "Jackie Robinson broke baseball's color barrier in 1947 playing for this team", "answer": "The Brooklyn Dodgers" }
+      ]
+    },
+    {
+      "name": "Basketball",
+      "clues": [
+        { "value": 200,  "clue": "A basket made from behind the arc is worth this many points", "answer": "Three" },
+        { "value": 400,  "clue": "Each team has this many players on the court", "answer": "Five" },
+        { "value": 600,  "clue": "LeBron James started his NBA career with this team", "answer": "The Cleveland Cavaliers" },
+        { "value": 800,  "clue": "This Canadian-born P.E. teacher invented basketball in 1891", "answer": "James Naismith" },
+        { "value": 1000, "clue": "Wilt Chamberlain scored this many points in a single NBA game in 1962", "answer": "100" }
+      ]
+    },
+    {
+      "name": "The Olympics",
+      "clues": [
+        { "value": 200,  "clue": "The Olympic flag has this many rings", "answer": "Five" },
+        { "value": 400,  "clue": "This swimmer is the most decorated Olympian of all time", "answer": "Michael Phelps" },
+        { "value": 600,  "clue": "The ancient Olympic Games began in this country", "answer": "Greece" },
+        { "value": 800,  "clue": "Sprinter Usain Bolt represented this Caribbean country", "answer": "Jamaica" },
+        { "value": 1000, "clue": "This U.S. city will host the 2028 Summer Olympics", "answer": "Los Angeles" }
+      ]
+    },
+    {
+      "name": "Soccer",
+      "clues": [
+        { "value": 200,  "clue": "This is the only player allowed to use their hands", "answer": "The goalkeeper" },
+        { "value": 400,  "clue": "The referee shows this color card to send a player off", "answer": "Red" },
+        { "value": 600,  "clue": "When one player scores three goals in a game, it's called this", "answer": "A hat trick" },
+        { "value": 800,  "clue": "Lionel Messi led this country to win the 2022 World Cup", "answer": "Argentina" },
+        { "value": 1000, "clue": "This country has won the most men's World Cups, with five", "answer": "Brazil" }
+      ]
+    },
+    {
+      "name": "Sports Grab Bag",
+      "clues": [
+        { "value": 200,  "clue": "The Stanley Cup is the championship trophy in this sport", "answer": "Hockey" },
+        { "value": 400,  "clue": "The Tour de France is the most famous race in this sport", "answer": "Cycling" },
+        { "value": 600,  "clue": "In tennis, a score of zero is called this", "answer": "Love" },
+        { "value": 800,  "clue": "In golf, finishing a hole one stroke under par is called this", "answer": "A birdie" },
+        { "value": 1000, "clue": "A marathon is about this many miles long", "answer": "26.2" }
+      ]
+    }
+  ],
+  "final": {"category":"Sports Trophies","clue":"The Super Bowl winner receives the trophy named after this legendary Green Bay Packers coach","answer":"Vince Lombardi","seconds":30}
+}

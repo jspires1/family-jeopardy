@@ -1,0 +1,66 @@
+{
+  "title": "Disney & Pixar Jeopardy",
+  "categories": [
+    {
+      "name": "Princesses",
+      "clues": [
+        { "value": 200,  "clue": "She leaves a glass slipper behind at the ball", "answer": "Cinderella" },
+        { "value": 400,  "clue": "This mermaid princess has a crab friend named Sebastian", "answer": "Ariel" },
+        { "value": 600,  "clue": "She falls into a deep sleep after pricking her finger on a spinning wheel", "answer": "Aurora (Sleeping Beauty)" },
+        { "value": 800,  "clue": "This princess has a pet tiger named Rajah", "answer": "Jasmine" },
+        { "value": 1000, "clue": "She starred in Disney's very first full-length animated film, from 1937", "answer": "Snow White" }
+      ]
+    },
+    {
+      "name": "Pixar Movies",
+      "clues": [
+        { "value": 200,  "clue": "Woody and Buzz Lightyear star in this film series", "answer": "Toy Story" },
+        { "value": 400,  "clue": "A clownfish dad crosses the ocean to find his son in this movie", "answer": "Finding Nemo" },
+        { "value": 600,  "clue": "A lonely trash-compacting robot cleans up an abandoned Earth in this movie", "answer": "WALL-E" },
+        { "value": 800,  "clue": "Remy the rat dreams of becoming a chef in Paris in this movie", "answer": "Ratatouille" },
+        { "value": 1000, "clue": "In Monsters, Inc., the city of Monstropolis is powered by this", "answer": "Children's screams (later, laughter)" }
+      ]
+    },
+    {
+      "name": "Sidekicks",
+      "clues": [
+        { "value": 200,  "clue": "This snowman in Frozen loves warm hugs", "answer": "Olaf" },
+        { "value": 400,  "clue": "Aladdin's mischievous pet monkey", "answer": "Abu" },
+        { "value": 600,  "clue": "This meerkat and warthog duo teach Simba \"Hakuna Matata\"", "answer": "Timon and Pumbaa" },
+        { "value": 800,  "clue": "Mulan's tiny, talkative dragon guardian", "answer": "Mushu" },
+        { "value": 1000, "clue": "Moana's not-so-bright rooster", "answer": "Heihei" }
+      ]
+    },
+    {
+      "name": "Villains",
+      "clues": [
+        { "value": 200,  "clue": "This sea witch takes Ariel's voice", "answer": "Ursula" },
+        { "value": 400,  "clue": "Simba's jealous uncle in The Lion King", "answer": "Scar" },
+        { "value": 600,  "clue": "She wants a coat made of 101 Dalmatians", "answer": "Cruella de Vil" },
+        { "value": 800,  "clue": "This villain in Aladdin has a parrot named Iago", "answer": "Jafar" },
+        { "value": 1000, "clue": "This horned fairy curses baby Aurora", "answer": "Maleficent" }
+      ]
+    },
+    {
+      "name": "Name That Movie Song",
+      "clues": [
+        { "value": 200,  "clue": "\"Let It Go\"", "answer": "Frozen" },
+        { "value": 400,  "clue": "\"Hakuna Matata\"", "answer": "The Lion King" },
+        { "value": 600,  "clue": "\"You've Got a Friend in Me\"", "answer": "Toy Story" },
+        { "value": 800,  "clue": "\"How Far I'll Go\"", "answer": "Moana" },
+        { "value": 1000, "clue": "\"We Don't Talk About Bruno\"", "answer": "Encanto" }
+      ]
+    },
+    {
+      "name": "Mickey & Friends",
+      "clues": [
+        { "value": 200,  "clue": "Mickey's girlfriend, who wears a bow", "answer": "Minnie Mouse" },
+        { "value": 400,  "clue": "This hot-tempered duck wears a sailor shirt", "answer": "Donald Duck" },
+        { "value": 600,  "clue": "Mickey's loyal pet dog", "answer": "Pluto" },
+        { "value": 800,  "clue": "Goofy's son, star of A Goofy Movie", "answer": "Max" },
+        { "value": 1000, "clue": "Mickey whistles at the wheel of a boat in this 1928 cartoon", "answer": "Steamboat Willie" }
+      ]
+    }
+  ],
+  "final": {"category":"Disney Parks","clue":"Walt Disney World is near this Florida city","answer":"Orlando","seconds":30}
+}

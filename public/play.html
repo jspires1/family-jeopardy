@@ -3,14 +3,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <link rel="stylesheet" href="/style.css">
 <style>
-  body { display:flex; flex-direction:column; user-select:none; -webkit-user-select:none; -webkit-tap-highlight-color:transparent; overscroll-behavior:none; touch-action:manipulation; }
+  body { display:flex; flex-direction:column; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; -webkit-tap-highlight-color:transparent; overscroll-behavior:none; touch-action:manipulation; }
   #join { padding:24px; display:flex; flex-direction:column; gap:14px; max-width:420px; margin:auto; width:100%; }
   #join h1 { color:var(--gold); text-align:center; margin:0 0 8px; }
-  input { font-size:20px; padding:14px; border-radius:10px; border:0; width:100%; }
+  input { font-size:20px; padding:14px; border-radius:10px; border:0; width:100%; user-select:text; -webkit-user-select:text; }
   label { font-size:14px; opacity:.8; }
   .chips { display:flex; gap:8px; flex-wrap:wrap; } .chip { background:#1530e0; padding:8px 14px; border-radius:20px; }
-  button.go { font-size:22px; font-weight:800; padding:16px; border:0; border-radius:12px; background:var(--gold); color:#000; }
-  #play { display:none; flex:1; flex-direction:column; }
+  button.go { font-size:22px; font-weight:800; padding:16px; border:0; border-radius:12px; background:var(--gold); color:#000; width:100%; }
+  #play { display:none; flex:1; flex-direction:column; min-height:0; }
   #top { display:flex; justify-content:space-between; padding:10px 16px; font-weight:700; }
   #top .sc { color:var(--gold); font-size:22px; }
   #buzz { flex:1; margin:8px 16px 16px; border:0; border-radius:28px; font-size:12vw; font-weight:900; color:#fff; letter-spacing:2px; touch-action:none; text-transform:uppercase; padding:16px; transition:none; }
@@ -19,22 +19,39 @@
   #buzz.open:active { transform:scale(.97); background:#ff4a40; }
   #buzz.you { background:var(--green); font-size:9vw; }
   #buzz.other { background:#8a6d00; font-size:7vw; }
-  #conn { position:fixed; top:0; left:0; right:0; background:var(--red); text-align:center; padding:4px; display:none; font-size:14px; }
+  #form { display:none; flex:1; flex-direction:column; gap:12px; padding:16px; }
+  #form h2 { margin:0; color:var(--gold); text-transform:uppercase; }
+  #fHint, #fSaved { font-size:15px; opacity:.85; } #fSaved { color:#7dffa8; font-weight:700; }
+  .quick { display:flex; gap:8px; } .quick button { flex:1; padding:12px; border:0; border-radius:10px; font:inherit; font-weight:700; background:#3b4bd8; color:#fff; }
+  #conn { position:fixed; top:0; left:0; right:0; background:var(--red); text-align:center; padding:4px; display:none; font-size:14px; z-index:5; }
 </style></head><body>
 <div id="conn">Reconnecting…</div>
 <div id="join">
   <h1>🎄 Jeopardy</h1>
+  <div id="removed" style="display:none;background:#d6362f;padding:10px;border-radius:10px;text-align:center">The host removed you from the game. Join again below.</div>
   <div><label>Your name</label><input id="name" maxlength="20" autocomplete="off"></div>
   <div><label>Team (leave blank to play solo)</label><input id="team" maxlength="20" autocomplete="off"><div class="chips" id="chips" style="margin-top:8px"></div></div>
   <button class="go" id="go">Join game</button>
 </div>
-<div id="play"><div id="top"><span id="who"></span><span class="sc" id="sc"></span></div><button id="buzz" class="wait">…</button></div>
+<div id="play">
+  <div id="top"><span id="who"></span><span class="sc" id="sc"></span></div>
+  <button id="buzz" class="wait">…</button>
+  <div id="form">
+    <h2 id="fTitle"></h2>
+    <div id="fText" style="font-size:18px"></div>
+    <input id="fIn" autocomplete="off">
+    <div class="quick" id="fQuick"></div>
+    <button class="go" id="fGo">Submit</button>
+    <div id="fHint"></div><div id="fSaved"></div>
+  </div>
+</div>
 <script src="/common.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const id = localStorage.jid || (localStorage.jid = Math.random().toString(36).slice(2) + Date.now().toString(36));
-let me = JSON.parse(localStorage.me || 'null'), S = null, api;
+let me = JSON.parse(localStorage.me || 'null'), S = null, api, formMode = null;
 $('name').value = me ? me.name : ''; $('team').value = me ? me.team : '';
+if (location.search.includes('removed')) { $('removed').style.display = 'block'; history.replaceState(null, '', '/'); }
 
 function start() {
   me = { name: $('name').value.trim(), team: $('team').value.trim() };
@@ -42,32 +59,97 @@ function start() {
   localStorage.me = JSON.stringify(me);
   $('join').style.display = 'none'; $('play').style.display = 'flex';
   api = connect(() => ({ t: 'hello', role: 'player', id, ...me }), render, ok => $('conn').style.display = ok ? 'none' : 'block');
-  try { navigator.wakeLock && navigator.wakeLock.request('screen'); } catch {}
+  try { navigator.wakeLock && navigator.wakeLock.request('screen').catch(() => {}); } catch {}
 }
 $('go').onclick = start;
 if (me && me.name) start();
 else {
-  // show team suggestions before joining
-  const t = connect({ t: 'hello', role: 'tv' }, s => {
+  // show existing team names before joining
+  connect({ t: 'hello', role: 'tv' }, s => {
     $('chips').innerHTML = s.teams.map(x => `<span class="chip">${esc(x)}</span>`).join('');
     document.querySelectorAll('.chip').forEach(c => c.onclick = () => $('team').value = c.textContent);
   });
 }
 
+// Wager / answer form. Only rebuilt when the mode changes so typing isn't interrupted.
+function showForm(mode, cfg) {
+  $('buzz').style.display = 'none'; $('form').style.display = 'flex';
+  if (formMode !== mode) {
+    formMode = mode;
+    $('fTitle').textContent = cfg.title; $('fText').textContent = cfg.text || '';
+    const inp = $('fIn');
+    inp.type = cfg.number ? 'number' : 'text'; inp.inputMode = cfg.number ? 'numeric' : 'text';
+    inp.placeholder = cfg.placeholder; inp.value = cfg.value ?? '';
+    $('fQuick').innerHTML = (cfg.quick || []).map(q => `<button data-v="${q.v}">${q.label}</button>`).join('');
+    $('fQuick').querySelectorAll('button').forEach(b => b.onclick = () => { inp.value = b.dataset.v; });
+    $('fGo').textContent = cfg.button;
+    $('fGo').onclick = () => {
+      if (inp.value.trim() === '') return inp.focus();
+      api.send(cfg.msg(cfg.number ? +inp.value : inp.value)); inp.blur();
+    };
+    setTimeout(() => inp.focus(), 50);
+  }
+  $('fHint').textContent = cfg.hint || '';
+  $('fSaved').textContent = cfg.saved || '';
+}
+function hideForm() { formMode = null; $('form').style.display = 'none'; $('buzz').style.display = ''; }
+
 function render(s) {
+  if (s.kicked) {
+    // removed by the host: forget this phone's identity and go back to the join screen
+    localStorage.removeItem('me'); localStorage.removeItem('jid');
+    location.replace('/?removed=1'); return;
+  }
   S = s;
-  if (s.me && (s.me.name !== me.name)) { /* server is source of truth */ }
-  const ent = s.ents.find(e => e.key === (s.me && s.me.key));
+  const myKey = s.me && s.me.key, ent = s.ents.find(e => e.key === myKey);
   $('who').textContent = me.team ? `${me.name} · ${me.team}` : me.name;
   $('sc').textContent = ent ? money(ent.score) : '$0';
-  const b = $('buzz'), locked = s.me && s.locked.includes(s.me.key);
+  const mine = myKey && s.buzz === myKey;
+
+  // Daily Double wager (only the player/team who has it)
+  if (s.phase === 'ddwager' && mine) {
+    return showForm('dd', { title: 'Daily Double!', text: `Category: ${s.cur.cat}`, number: true, placeholder: 'Your wager', button: 'Lock in wager',
+      hint: `Wager $0 to ${money(s.ddMax)}`, quick: [{ v: 0, label: '$0' }, { v: Math.round(s.ddMax / 2), label: 'Half' }, { v: s.ddMax, label: 'All in' }],
+      msg: v => ({ t: 'ddWager', wager: v }) });
+  }
+  // Final Jeopardy wager
+  if (s.phase === 'fj-cat' && s.me) {
+    const max = s.me.fjMax;
+    return showForm('fjw', { title: 'Final Jeopardy', text: `Category: ${s.fj.cat}`, number: true, placeholder: 'Your wager', button: 'Lock in wager',
+      value: s.me.fjWager ?? '', hint: max > 0 ? `Wager $0 to ${money(max)}` : `You have ${money(ent ? ent.score : 0)}, so your wager is $0 — but you can still answer!`,
+      quick: max > 0 ? [{ v: 0, label: '$0' }, { v: Math.round(max / 2), label: 'Half' }, { v: max, label: 'All in' }] : [{ v: 0, label: '$0' }],
+      saved: s.me.fjWager !== null ? `✓ Wager locked: ${money(s.me.fjWager)} (you can change it until the clue appears)` : '',
+      msg: v => ({ t: 'fjWager', wager: v }) });
+  }
+  // Final Jeopardy answer
+  if (s.phase === 'fj-clue' && s.me) {
+    return showForm('fja', { title: 'Final Jeopardy', text: s.fj.clue, placeholder: 'Your answer', button: 'Submit answer',
+      value: s.me.fjAnswer ?? '', hint: `Your wager: ${money(s.me.fjWager || 0)}`,
+      saved: s.me.fjAnswer !== null ? `✓ Answer saved: "${s.me.fjAnswer}" (you can change it until time's up)` : '',
+      msg: v => ({ t: 'fjAnswer', answer: v }) });
+  }
+  hideForm();
+
+  const b = $('buzz'), locked = myKey && s.locked.includes(myKey);
   if (s.phase === 'open' && !locked) { b.className = 'open'; b.textContent = 'BUZZ!'; }
+  else if (s.phase === 'dd') { b.className = 'wait'; b.textContent = 'Daily Double!'; }
+  else if (s.phase === 'ddwager') { b.className = 'other'; b.textContent = `${s.buzzName} is wagering…`; }
+  else if (s.phase === 'answering' && s.wager !== null) {
+    b.className = mine ? 'you' : 'other';
+    b.textContent = mine ? `Daily Double! You wagered ${money(s.wager)}` : `${s.buzzName} has the Daily Double`;
+  }
   else if (s.phase === 'answering') {
-    if (s.me && s.buzz === s.me.key) { b.className = 'you'; b.textContent = s.buzzName === me.name ? "You're up!" : `${s.buzzName} (your team) is up`; }
+    if (mine) { b.className = 'you'; b.textContent = s.buzzName === me.name ? "You're up!" : `${s.buzzName} (your team) is up`; }
     else { b.className = 'other'; b.textContent = `${s.buzzName} is answering`; }
   }
   else if (s.phase === 'open' && locked) { b.className = 'wait'; b.textContent = 'You already tried'; }
   else if (s.phase === 'clue') { b.className = 'wait'; b.textContent = 'Listen to the clue…'; }
+  else if (s.phase === 'fj-reveal') { b.className = 'wait'; b.textContent = 'Revealing answers…'; }
+  else if (s.phase === 'final') {
+    const top = [...s.ents].sort((a, b) => b.score - a.score)[0];
+    b.className = top && top.key === myKey ? 'you' : 'wait';
+    b.textContent = top && top.key === myKey ? '🏆 You win!' : 'Game over!';
+  }
   else { b.className = 'wait'; b.textContent = 'Waiting…'; }
 }
 

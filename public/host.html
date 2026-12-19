@@ -3,10 +3,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="/style.css">
 <style>
-  body { display:grid; grid-template-columns:1fr 420px; gap:14px; padding:14px; height:100vh; }
+  body { display:grid; grid-template-columns:1fr 440px; gap:14px; padding:14px; height:100vh; }
   #left { display:flex; flex-direction:column; min-height:0; }
   #board { flex:1; grid-template-rows:auto repeat(var(--rows),1fr); min-height:0; }
-  .cat { font-size:14px; } .cell { font-size:26px; cursor:pointer; } .cell:hover { background:#2a44ff; }
+  .cat { font-size:14px; } .cell { font-size:26px; cursor:pointer; position:relative; } .cell:hover { background:#2a44ff; }
+  .cell .ddtag { position:absolute; top:3px; right:5px; font-size:11px; background:var(--gold); color:#000; border-radius:4px; padding:0 4px; text-shadow:none; }
   #right { display:flex; flex-direction:column; gap:12px; overflow:auto; }
   .card { background:#0a1aa8; border-radius:10px; padding:12px; }
   .card h3 { margin:0 0 8px; font-size:13px; text-transform:uppercase; opacity:.7; letter-spacing:1px; }
@@ -15,14 +16,19 @@
   #status { padding:8px; border-radius:8px; font-weight:800; text-align:center; background:#222a9e; margin:8px 0; }
   #status.open { background:var(--green); } #status.buzz { background:var(--gold); color:#000; }
   .btns { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
-  button, select { font:inherit; font-weight:700; padding:10px; border:0; border-radius:8px; cursor:pointer; }
-  button:disabled { opacity:.3; cursor:default; }
+  button, select, input { font:inherit; font-weight:700; padding:10px; border:0; border-radius:8px; }
+  button { cursor:pointer; } button:disabled { opacity:.3; cursor:default; }
   .b-open { background:var(--green); color:#fff; grid-column:span 2; font-size:18px; } .b-ok { background:#37d67a; } .b-no { background:var(--red); color:#fff; }
-  .b-n { background:#3b4bd8; color:#fff; }
+  .b-n { background:#3b4bd8; color:#fff; } .b-g { background:var(--gold); color:#000; }
   kbd { background:rgba(0,0,0,.3); padding:1px 6px; border-radius:4px; font-size:12px; margin-left:4px; }
   .row { display:flex; align-items:center; gap:6px; padding:4px 0; } .row .nm { flex:1; } .row .sv { font-weight:900; color:var(--gold); min-width:70px; text-align:right; }
   .row button { padding:3px 8px; background:#3b4bd8; color:#fff; } .row.buzzed { background:rgba(255,204,51,.2); border-radius:6px; }
   .row small { opacity:.6; } .off { opacity:.4; }
+  .panel { background:#5a3d00; border-radius:8px; padding:10px; margin-bottom:8px; display:none; }
+  .panel .t { font-weight:900; color:var(--gold); margin-bottom:6px; }
+  .fjrow { background:rgba(0,0,0,.25); border-radius:8px; padding:8px; margin-top:6px; }
+  .fjrow .a { font-size:18px; font-weight:800; margin:4px 0; }
+  .fjrow.ok { outline:2px solid #37d67a; } .fjrow.no { outline:2px solid var(--red); }
   #err { background:var(--red); padding:8px; border-radius:8px; display:none; }
   a { color:var(--gold); }
 </style></head><body>
@@ -34,49 +40,120 @@
     <div id="clue"></div>
     <div id="ans"></div>
     <div id="status"></div>
-    <div class="btns">
+
+    <div class="panel" id="ddp">
+      <div class="t">DAILY DOUBLE: who's playing?</div>
+      <select id="ddWho" style="width:100%;margin-bottom:6px"></select>
+      <button class="b-g" id="ddAsk" style="width:100%">Ask their phone for a wager</button>
+      <div style="display:flex;gap:6px;margin-top:8px"><input id="ddAmt" type="number" min="0" step="100" placeholder="…or type the wager" style="flex:1">
+        <button class="b-n" id="ddGo">Use this</button></div>
+      <div id="ddHint" style="font-size:12px;opacity:.8;margin-top:4px"></div>
+    </div>
+
+    <div class="panel" id="fjp">
+      <div class="t" id="fjT">FINAL JEOPARDY</div>
+      <div id="fjInfo" style="font-size:14px"></div>
+      <div id="fjRows"></div>
+      <div class="btns" style="margin-top:8px">
+        <button class="b-g" id="fjClue" style="grid-column:span 2">Show the clue + start timer</button>
+        <button class="b-g" id="fjReveal" style="grid-column:span 2">Reveal answers</button>
+        <button class="b-g" id="fjFinish" style="grid-column:span 2">Finish game &amp; crown the winner</button>
+        <button class="b-n" id="fjCancel" style="grid-column:span 2">Cancel Final Jeopardy</button>
+      </div>
+    </div>
+
+    <div class="btns" id="mainBtns">
       <button class="b-open" id="bOpen">Open buzzers <kbd>Space</kbd></button>
       <button class="b-ok" id="bOk">Correct <kbd>C</kbd></button>
       <button class="b-no" id="bNo">Wrong <kbd>X</kbd></button>
       <button class="b-n" id="bRev">Show answer / skip <kbd>R</kbd></button>
       <button class="b-n" id="bBack">Back to board <kbd>B</kbd></button>
     </div>
+    <button class="b-g" id="fjStart" style="width:100%;margin-top:8px">Start Final Jeopardy</button>
   </div>
   <div class="card"><h3>Scores</h3><div id="scores"></div>
     <div style="margin-top:8px"><button class="b-n" id="bReset">Reset scores</button></div></div>
+  <div class="card"><h3>Players</h3><div id="players"></div>
+    <div style="margin-top:8px"><button class="b-no" id="bClear">Remove all players</button></div></div>
   <div class="card"><h3>Game</h3>
-    <div style="display:flex;gap:8px"><select id="games" style="flex:1"></select><button class="b-n" id="bLoad">Load / restart</button></div>
-    <p style="font-size:13px;opacity:.8;margin:8px 0 0">Edit the file in <b>games/</b>, then press Load to pick up changes.</p></div>
+    <div style="display:flex;gap:8px"><select id="games" style="flex:1;min-width:0"></select><button class="b-n" id="bLoad">Load / restart</button></div>
+    <p style="font-size:13px;opacity:.8;margin:8px 0 0">Edit the files in <b>games/</b>, then press Load to pick up changes.</p></div>
   <div class="card"><h3>Players join at</h3><div id="url" style="font-weight:800"></div>
     <p style="margin:8px 0 0;font-size:13px">TV page: <a href="/tv" target="_blank">/tv</a> (open it in its own window and share/cast that window — never this one).</p></div>
 </div>
 <script src="/common.js"></script>
 <script>
 const $ = id => document.getElementById(id);
-let S = null;
+let S = null, ddBuilt = false;
 const api = connect({ t: 'hello', role: 'host' }, s => { S = s; render(s); });
 const send = m => api.send(m);
+const show = (id, on) => { $(id).style.display = on ? '' : 'none'; };
 
 function render(s) {
   const rows = Math.max(0, ...s.cats.map(c => c.cells.length));
   const b = $('board'); b.style.setProperty('--rows', rows); b.style.gridTemplateColumns = `repeat(${s.cats.length},1fr)`;
   b.innerHTML = s.cats.map(c => `<div class="cat">${esc(c.name)}</div>`).join('') +
-    Array.from({ length: rows }, (_, r) => s.cats.map((c, ci) => { const x = c.cells[r]; return x ? `<div class="cell ${x.used ? 'used' : ''}" data-c="${ci}" data-i="${r}">$${x.v}</div>` : '<div></div>'; }).join('')).join('');
+    Array.from({ length: rows }, (_, r) => s.cats.map((c, ci) => { const x = c.cells[r]; return x ? `<div class="cell ${x.used ? 'used' : ''}" data-c="${ci}" data-i="${r}">$${x.v}${s.host.ddCells.includes(ci + '-' + r) ? '<span class="ddtag">DD</span>' : ''}</div>` : '<div></div>'; }).join('')).join('');
   b.querySelectorAll('.cell:not(.used)').forEach(el => el.onclick = () => send({ t: 'select', c: +el.dataset.c, i: +el.dataset.i }));
 
-  $('meta').textContent = s.cur ? `${s.cur.cat} · $${s.cur.value}` : (s.over ? 'Game over!' : 'Pick a clue from the board');
-  $('clue').textContent = s.cur ? s.cur.clue : '';
-  $('ans').textContent = s.host.answer || '';
+  const inFinal = !!s.fj;
   const st = $('status'), who = s.ents.find(e => e.key === s.buzz);
-  if (s.phase === 'answering') { st.className = 'buzz'; st.textContent = `${s.buzzName}${who && who.team ? ' (' + who.name + ')' : ''} buzzed in!`; }
+
+  if (inFinal) {
+    const f = s.host.final;
+    $('meta').textContent = `FINAL JEOPARDY · ${f.category}`;
+    $('clue').textContent = f.clue; $('ans').textContent = f.answer;
+  } else {
+    $('meta').textContent = s.cur ? `${s.cur.cat} · $${s.cur.value}${s.dd ? ' · DAILY DOUBLE' : ''}` : (s.over ? 'Game over!' : s.finalNext ? 'Board cleared! Start Final Jeopardy below.' : 'Pick a clue from the board');
+    $('clue').textContent = s.host.clue || ''; $('ans').textContent = s.host.answer || '';
+  }
+
+  // ---- Daily Double panel (built once per Daily Double so typing isn't interrupted)
+  show('ddp', s.phase === 'dd' || s.phase === 'ddwager');
+  if ((s.phase === 'dd' || s.phase === 'ddwager') && !ddBuilt) {
+    ddBuilt = true;
+    $('ddWho').innerHTML = s.ents.map(e => `<option value="${esc(e.key)}" ${e.key === s.lastCorrect ? 'selected' : ''}>${esc(e.name)} (${money(e.score)})</option>`).join('');
+    $('ddAmt').value = ''; updHint();
+  }
+  if (s.phase !== 'dd' && s.phase !== 'ddwager') ddBuilt = false;
+
+  // ---- Final Jeopardy panel
+  show('fjp', inFinal && s.phase !== 'final');
+  show('mainBtns', !inFinal);
+  show('fjStart', s.host.hasFinal && !inFinal);
+  $('fjStart').disabled = s.phase !== 'board' || !s.ents.length;
+  if (inFinal) {
+    const all = s.host.fjAll;
+    show('fjClue', s.phase === 'fj-cat'); show('fjReveal', s.phase === 'fj-clue'); show('fjFinish', s.phase === 'fj-reveal');
+    if (s.phase === 'fj-cat') $('fjInfo').textContent = `Wagers in: ${all.filter(x => x.wager !== null).length} of ${all.length}. Anyone who doesn't wager plays for $0.`;
+    if (s.phase === 'fj-clue') $('fjInfo').textContent = `Answers in: ${all.filter(x => x.answer !== null).length} of ${all.length}. Timer is on the TV.`;
+    if (s.phase === 'fj-reveal') $('fjInfo').textContent = 'Go one at a time: each ✓ / ✗ reveals that answer on the TV and updates the score.';
+    $('fjRows').innerHTML = all.map(x => `<div class="fjrow ${x.judged === true ? 'ok' : x.judged === false ? 'no' : ''}">
+      <b>${esc(x.name)}</b> <small>(${money(x.score)})</small> · wager <b>${x.wager === null ? '—' : money(x.wager)}</b>
+      ${s.phase !== 'fj-cat' ? `<div class="a">${x.answer === null ? '<i style="opacity:.6">no answer yet</i>' : '“' + esc(x.answer) + '”'}</div>` : ''}
+      ${s.phase === 'fj-reveal' ? `<button class="b-ok" data-k="${esc(x.key)}" data-ok="1">✓ Correct</button> <button class="b-no" data-k="${esc(x.key)}" data-ok="0">✗ Wrong</button>` : ''}
+    </div>`).join('');
+    $('fjRows').querySelectorAll('button').forEach(el => el.onclick = () => send({ t: 'fjJudge', key: el.dataset.k, correct: el.dataset.ok === '1' }));
+  }
+
+  // ---- status line
+  if (s.phase === 'dd') { st.className = 'buzz'; st.textContent = s.ents.length ? 'Daily Double! Pick who is playing below' : 'Daily Double! (no players have joined)'; }
+  else if (s.phase === 'ddwager') { st.className = 'buzz'; st.textContent = `Waiting for ${s.buzzName} to wager on their phone…`; }
+  else if (s.phase === 'answering' && s.wager !== null) { st.className = 'buzz'; st.textContent = `${s.buzzName} wagered ${money(s.wager)}. Read the clue. Correct or wrong?`; }
+  else if (s.phase === 'answering') { st.className = 'buzz'; st.textContent = `${s.buzzName}${who && who.team ? ' (' + who.name + ')' : ''} buzzed in!`; }
   else if (s.phase === 'open') { st.className = 'open'; st.textContent = 'Buzzers OPEN'; }
   else if (s.phase === 'clue') { st.className = ''; st.textContent = 'Read the clue, then open buzzers'; }
+  else if (s.phase === 'fj-cat') { st.className = 'buzz'; st.textContent = 'Players are wagering on their phones'; }
+  else if (s.phase === 'fj-clue') { st.className = 'open'; st.textContent = 'Players are writing answers'; }
+  else if (s.phase === 'fj-reveal') { st.className = ''; st.textContent = 'Reveal each answer'; }
+  else if (s.phase === 'final') { const t = [...s.ents].sort((a, b) => b.score - a.score)[0]; st.className = 'buzz'; st.textContent = t ? `🏆 ${t.name} wins with ${money(t.score)}!` : 'Game over'; }
   else { st.className = ''; st.textContent = s.phase === 'reveal' ? 'Answer shown on TV' : 'Buzzers closed'; }
-  $('bOpen').disabled = !(s.phase === 'clue');
+  $('bOpen').disabled = s.phase !== 'clue';
   $('bOk').disabled = $('bNo').disabled = s.phase !== 'answering';
-  $('bRev').disabled = !['clue', 'open', 'answering'].includes(s.phase);
+  $('bRev').disabled = !['dd', 'ddwager', 'clue', 'open', 'answering'].includes(s.phase);
   $('bBack').disabled = !s.cur;
 
+  // ---- scores
   $('scores').innerHTML = s.ents.length ? s.ents.map(e => `<div class="row ${s.buzz === e.key ? 'buzzed' : ''}">
     <div class="nm">${esc(e.name)}${e.team ? `<br><small>${e.members.map(m => `<span class="${m.on ? '' : 'off'}">${esc(m.name)}</span>`).join(', ')}</small>` : (e.members[0].on ? '' : ' <small>(offline)</small>')}</div>
     <div class="sv">${money(e.score)}</div>
@@ -84,10 +161,35 @@ function render(s) {
     : '<small>No one has joined yet.</small>';
   $('scores').querySelectorAll('button').forEach(el => el.onclick = () => send({ t: 'adjust', key: el.dataset.k, delta: +el.dataset.d }));
 
-  const g = $('games'); if (document.activeElement !== g) g.innerHTML = s.host.games.map(f => `<option ${f === s.host.gameFile ? 'selected' : ''}>${esc(f)}</option>`).join('');
+  // ---- players
+  $('players').innerHTML = s.host.players.length ? s.host.players.map(p => `<div class="row">
+    <div class="nm ${p.on ? '' : 'off'}">${esc(p.name)} <small>${p.team ? esc(p.team) : 'solo'}${p.on ? '' : ' · offline'}</small></div>
+    <button data-id="${esc(p.id)}" style="background:var(--red)">Remove</button></div>`).join('') : '<small>No one has joined yet.</small>';
+  $('players').querySelectorAll('button').forEach(el => el.onclick = () => confirm('Remove this player? Their phone goes back to the join screen.') && send({ t: 'kick', id: el.dataset.id }));
+
+  // ---- game picker
+  const g = $('games'); if (document.activeElement !== g) g.innerHTML = s.host.games.map(f => `<option value="${esc(f.file)}" ${f.file === s.host.gameFile ? 'selected' : ''}>${esc(f.title)}</option>`).join('');
   $('err').style.display = s.host.error ? 'block' : 'none'; $('err').textContent = s.host.error || '';
   $('url').textContent = s.joinUrl;
 }
+
+// Daily Double
+const ddMaxFor = () => { const e = S && S.ents.find(x => x.key === $('ddWho').value); return Math.max(e ? e.score : 0, S ? S.host.maxWager : 1000); };
+function updHint() { $('ddHint').textContent = `Allowed wager: $0 to ${money(ddMaxFor())} (their score, or the board's top value if that's higher).`; }
+$('ddWho').onchange = () => { updHint(); if (S.phase === 'ddwager') send({ t: 'ddAsk', key: $('ddWho').value }); };
+$('ddAsk').onclick = () => $('ddWho').value && send({ t: 'ddAsk', key: $('ddWho').value });
+const ddGo = () => { if ($('ddWho').value && $('ddAmt').value !== '') send({ t: 'ddStart', key: $('ddWho').value, wager: +$('ddAmt').value }); };
+$('ddGo').onclick = ddGo;
+$('ddAmt').addEventListener('keydown', e => { if (e.key === 'Enter') ddGo(); });
+
+// Final Jeopardy
+$('fjStart').onclick = () => confirm('Start Final Jeopardy now?') && send({ t: 'fjStart' });
+$('fjClue').onclick = () => send({ t: 'fjClue' });
+$('fjReveal').onclick = () => send({ t: 'fjReveal' });
+$('fjFinish').onclick = () => send({ t: 'fjFinish' });
+$('fjCancel').onclick = () => confirm('Cancel Final Jeopardy and go back to the board? Wagers and answers are discarded.') && send({ t: 'fjCancel' });
+
+$('bClear').onclick = () => confirm('Remove ALL players and clear scores? Everyone will need to join again.') && send({ t: 'clearPlayers' });
 $('bOpen').onclick = () => send({ t: 'open' });
 $('bOk').onclick = () => send({ t: 'correct' });
 $('bNo').onclick = () => send({ t: 'wrong' });

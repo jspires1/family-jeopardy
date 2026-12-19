@@ -1,0 +1,66 @@
+{
+  "title": "Across America Jeopardy",
+  "categories": [
+    {
+      "name": "State Capitals",
+      "clues": [
+        { "value": 200,  "clue": "The capital of Texas", "answer": "Austin" },
+        { "value": 400,  "clue": "The capital of California", "answer": "Sacramento" },
+        { "value": 600,  "clue": "The capital of New York", "answer": "Albany" },
+        { "value": 800,  "clue": "The capital of Florida", "answer": "Tallahassee" },
+        { "value": 1000, "clue": "The capital of Nevada", "answer": "Carson City" }
+      ]
+    },
+    {
+      "name": "Landmarks",
+      "clues": [
+        { "value": 200,  "clue": "This gift from France stands in New York Harbor", "answer": "The Statue of Liberty" },
+        { "value": 400,  "clue": "Four presidents' faces are carved into this South Dakota mountain", "answer": "Mount Rushmore" },
+        { "value": 600,  "clue": "The Colorado River carved this Arizona wonder", "answer": "The Grand Canyon" },
+        { "value": 800,  "clue": "This orange-red suspension bridge spans the entrance to San Francisco Bay", "answer": "The Golden Gate Bridge" },
+        { "value": 1000, "clue": "Established in 1872, this was the world's first national park", "answer": "Yellowstone" }
+      ]
+    },
+    {
+      "name": "Nicknames",
+      "clues": [
+        { "value": 200,  "clue": "The Sunshine State", "answer": "Florida" },
+        { "value": 400,  "clue": "The Lone Star State", "answer": "Texas" },
+        { "value": 600,  "clue": "The Windy City", "answer": "Chicago" },
+        { "value": 800,  "clue": "The Garden State", "answer": "New Jersey" },
+        { "value": 1000, "clue": "The Bluegrass State", "answer": "Kentucky" }
+      ]
+    },
+    {
+      "name": "Presidents",
+      "clues": [
+        { "value": 200,  "clue": "His face is on the $5 bill and the penny", "answer": "Abraham Lincoln" },
+        { "value": 400,  "clue": "The teddy bear is named after this president", "answer": "Theodore Roosevelt" },
+        { "value": 600,  "clue": "He's the only president elected to more than two terms", "answer": "Franklin D. Roosevelt" },
+        { "value": 800,  "clue": "He was the first president to live in the White House", "answer": "John Adams" },
+        { "value": 1000, "clue": "At 43, he was the youngest person ever elected president", "answer": "John F. Kennedy" }
+      ]
+    },
+    {
+      "name": "U.S. Geography",
+      "clues": [
+        { "value": 200,  "clue": "This is the largest U.S. state by area", "answer": "Alaska" },
+        { "value": 400,  "clue": "This is the smallest U.S. state by area", "answer": "Rhode Island" },
+        { "value": 600,  "clue": "This is the only state made up entirely of islands", "answer": "Hawaii" },
+        { "value": 800,  "clue": "Arizona, Colorado, New Mexico and this state meet at the Four Corners", "answer": "Utah" },
+        { "value": 1000, "clue": "This Alaska peak is the tallest mountain in North America", "answer": "Denali (Mount McKinley)" }
+      ]
+    },
+    {
+      "name": "Famous Foods",
+      "clues": [
+        { "value": 200,  "clue": "The cheesesteak is this city's signature sandwich", "answer": "Philadelphia" },
+        { "value": 400,  "clue": "Deep-dish pizza is a specialty of this city", "answer": "Chicago" },
+        { "value": 600,  "clue": "Beignets and gumbo are famous in this Louisiana city", "answer": "New Orleans" },
+        { "value": 800,  "clue": "This state grows more potatoes than any other", "answer": "Idaho" },
+        { "value": 1000, "clue": "Unlike creamy New England clam chowder, this city's version has a tomato base", "answer": "Manhattan" }
+      ]
+    }
+  ],
+  "final": {"category":"American Documents","clue":"Adopted in 1776, this document begins \"When in the Course of human events...\"","answer":"The Declaration of Independence","seconds":30}
+}

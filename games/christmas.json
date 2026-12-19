@@ -51,5 +51,6 @@
         { "value": 1000, "clue": "This tall, dome-shaped Italian sweet bread with candied fruit is a Christmas staple", "answer": "Panettone" }
       ]
     }
-  ]
+  ],
+  "final": {"category":"Christmas Songs","clue":"Written in 1857, this song was originally titled \"One Horse Open Sleigh\"","answer":"Jingle Bells","seconds":30}
 }

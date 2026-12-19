@@ -27,35 +27,56 @@ const JOIN_URL = `http://${lanIp()}:${PORT}/`;
 
 // ---------- game state ----------
 let game = null, gameFile = null, gameError = null;
-let phase = 'lobby';            // lobby | board | clue | open | answering | reveal
+let phase = 'lobby';            // lobby | board | dd | clue | open | answering | reveal
 let cur = null;                 // {c, i}
 let buzzKey = null, buzzName = null;
+let ddWager = null;             // set while a Daily Double is being answered
+let lastCorrect = null;         // entity that last answered correctly (has "control")
 let locked = new Set();         // entity keys that already tried this clue
 const players = new Map();      // id -> {id,name,team,on}
 const teamNames = new Map();    // lowercase -> display
 const scores = new Map();       // entity key -> score
+const kicked = new Set();       // player ids removed by the host
+let fj = null;                  // Final Jeopardy: {wagers, answers, judged: Map key->..., ends}
 
-const listGames = () => fs.readdirSync(GAMES_DIR).filter(f => f.endsWith('.json')).sort();
+function readGame(file) {
+  return JSON.parse(fs.readFileSync(path.join(GAMES_DIR, path.basename(file)), 'utf8').replace(/^\uFEFF/, ''));
+}
+function listGames() {
+  return fs.readdirSync(GAMES_DIR).filter(f => f.endsWith('.json')).sort().map(file => {
+    let title = file; try { title = readGame(file).title || file; } catch { title = file + ' (has an error)'; }
+    return { file, title };
+  });
+}
 
 function loadGame(file) {
   try {
-    const raw = JSON.parse(fs.readFileSync(path.join(GAMES_DIR, path.basename(file)), 'utf8').replace(/^\uFEFF/, ''));
+    const raw = readGame(file);
     if (!Array.isArray(raw.categories) || !raw.categories.length) throw new Error('"categories" must be a non-empty list');
-    game = {
+    const f = raw.final;
+    if (f && (!f.clue || !f.answer)) throw new Error('"final" needs "clue" and "answer"');
+    const g = {
       title: raw.title || 'Jeopardy!',
+      final: f ? { category: String(f.category || 'Final Jeopardy'), clue: String(f.clue), answer: String(f.answer), seconds: Number(f.seconds) || 30 } : null,
       categories: raw.categories.map((c, ci) => {
         if (!c.name || !Array.isArray(c.clues)) throw new Error(`Category ${ci + 1} needs a "name" and a "clues" list`);
         return {
           name: String(c.name),
           clues: c.clues.map((x, i) => {
             if (!x.clue || !x.answer) throw new Error(`"${c.name}" clue ${i + 1} needs "clue" and "answer"`);
-            return { value: Number(x.value) || (i + 1) * 200, clue: String(x.clue), answer: String(x.answer), used: false };
+            return { value: Number(x.value) || (i + 1) * 200, clue: String(x.clue), answer: String(x.answer), dd: !!x.dailyDouble, used: false };
           }),
         };
       }),
     };
-    gameFile = path.basename(file); gameError = null;
-    scores.clear(); cur = null; buzzKey = buzzName = null; locked = new Set();
+    // Daily Doubles: use clues marked "dailyDouble": true, otherwise hide N at random (never in the top row).
+    if (!g.categories.some(c => c.clues.some(q => q.dd))) {
+      const n = raw.dailyDoubles === undefined ? 1 : Number(raw.dailyDoubles) || 0;
+      const pool = g.categories.flatMap(c => c.clues.filter((q, i) => i > 0));
+      for (let k = 0; k < n && pool.length; k++) pool.splice(Math.floor(Math.random() * pool.length), 1)[0].dd = true;
+    }
+    game = g; gameFile = path.basename(file); gameError = null;
+    scores.clear(); closeClue(); lastCorrect = null; fj = null;
     phase = 'board';
   } catch (e) {
     gameError = `Could not load ${file}: ${e.message}`;
@@ -64,6 +85,7 @@ function loadGame(file) {
 
 const entKey = p => (p.team ? 't:' + p.team.toLowerCase() : 'p:' + p.id);
 const curClue = () => (cur && game ? game.categories[cur.c].clues[cur.i] : null);
+const maxValue = () => (game ? Math.max(0, ...game.categories.flatMap(c => c.clues.map(q => q.value))) : 1000);
 
 function entities() {
   const m = new Map();
@@ -75,16 +97,38 @@ function entities() {
   return [...m.values()];
 }
 
+const ddMaxFor = key => Math.max(scores.get(key) || 0, maxValue());   // Daily Double: score or top board value
+const fjMaxFor = key => Math.max(0, scores.get(key) || 0);               // Final: up to your score
+const inFinal = () => ['fj-cat', 'fj-clue', 'fj-reveal', 'final'].includes(phase);
+
+function finalState(ents) {
+  if (!inFinal() || !fj || !game.final) return null;
+  const name = k => (ents.find(e => e.key === k) || { name: '(left)' }).name;
+  const allJudged = ents.length > 0 && ents.every(e => fj.judged.has(e.key));
+  return {
+    cat: game.final.category,
+    clue: phase === 'fj-cat' ? null : game.final.clue,
+    ends: fj.ends, now: Date.now(),
+    wagered: [...fj.wagers.keys()], answered: [...fj.answers.keys()],
+    results: [...fj.judged].map(([k, ok]) => ({ key: k, name: name(k), answer: fj.answers.get(k) || '', wager: fj.wagers.get(k) || 0, correct: ok })),
+    answer: phase === 'final' || allJudged ? game.final.answer : null,
+  };
+}
+
 function publicState() {
-  const x = curClue();
+  const x = curClue(), ents = entities();
+  const allUsed = !!game && game.categories.every(c => c.clues.every(q => q.used));
   return {
     phase, title: game && game.title, joinUrl: JOIN_URL,
     cats: game ? game.categories.map(c => ({ name: c.name, cells: c.clues.map(q => ({ v: q.value, used: q.used })) })) : [],
-    over: !!game && game.categories.every(c => c.clues.every(q => q.used)) && phase === 'board',
-    cur: x ? { c: cur.c, i: cur.i, cat: game.categories[cur.c].name, value: x.value, clue: x.clue } : null,
+    over: (allUsed && phase === 'board' && !game.final) || phase === 'final',
+    finalNext: allUsed && phase === 'board' && !!game.final,
+    cur: x ? { c: cur.c, i: cur.i, cat: game.categories[cur.c].name, value: x.value, clue: ['dd', 'ddwager'].includes(phase) ? '' : x.clue } : null,
     answer: x && phase === 'reveal' ? x.answer : null,
-    ents: entities(), buzz: buzzKey, buzzName, locked: [...locked],
+    dd: !!x && x.dd, wager: ddWager, ddMax: phase === 'ddwager' && buzzKey ? ddMaxFor(buzzKey) : null,
+    ents, buzz: buzzKey, buzzName, locked: [...locked], lastCorrect,
     teams: [...teamNames.values()],
+    fj: finalState(ents),
   };
 }
 
@@ -92,11 +136,24 @@ function viewFor(client) {
   const s = publicState();
   if (client.role === 'host') {
     const x = curClue();
-    s.host = { answer: x ? x.answer : null, games: listGames(), gameFile, error: gameError };
+    s.host = {
+      answer: x ? x.answer : null, clue: x ? x.clue : null, games: listGames(), gameFile, error: gameError, maxWager: maxValue(),
+      ddCells: game ? game.categories.flatMap((c, ci) => c.clues.map((q, i) => (q.dd ? `${ci}-${i}` : null)).filter(Boolean)) : [],
+      players: [...players.values()],
+      hasFinal: !!(game && game.final),
+      final: game && game.final ? { ...game.final } : null,
+      fjAll: fj ? s.ents.map(e => ({ key: e.key, name: e.name, score: e.score, wager: fj.wagers.has(e.key) ? fj.wagers.get(e.key) : null, answer: fj.answers.get(e.key) ?? null, judged: fj.judged.has(e.key) ? fj.judged.get(e.key) : null })) : [],
+    };
   }
   if (client.role === 'player') {
     const p = players.get(client.id);
     s.me = p ? { id: p.id, name: p.name, team: p.team, key: entKey(p) } : null;
+    if (p && fj) {
+      const k = entKey(p);
+      s.me.fjWager = fj.wagers.has(k) ? fj.wagers.get(k) : null;
+      s.me.fjAnswer = fj.answers.get(k) ?? null;
+      s.me.fjMax = fjMaxFor(k);
+    }
   }
   return JSON.stringify(s);
 }
@@ -109,7 +166,20 @@ function broadcast() {
 }
 
 // ---------- actions ----------
-function closeClue() { phase = 'board'; cur = null; buzzKey = buzzName = null; locked = new Set(); }
+function closeClue() { phase = 'board'; cur = null; buzzKey = buzzName = null; ddWager = null; locked = new Set(); }
+
+function removePlayer(id) {
+  const p = players.get(id); if (!p) return;
+  players.delete(id); kicked.add(id);
+  if (!p.team) scores.delete(entKey(p));
+  for (const c of clients) if (c.role === 'player' && c.id === id) { c.ws.send('{"kicked":1}'); clients.delete(c); }
+  // if whoever was answering is gone, give the clue back
+  if (buzzKey && !entities().some(e => e.key === buzzKey)) {
+    buzzKey = buzzName = null;
+    if (ddWager !== null || phase === 'ddwager') { ddWager = null; phase = 'dd'; } else if (phase === 'answering') phase = 'open';
+  }
+  if (lastCorrect && !entities().some(e => e.key === lastCorrect)) lastCorrect = null;
+}
 
 const hostActions = {
   load: m => { loadGame(m.file); },
@@ -117,47 +187,85 @@ const hostActions = {
     if (phase !== 'board' || !game) return;
     const q = game.categories[m.c]?.clues[m.i];
     if (!q || q.used) return;
-    q.used = true; cur = { c: m.c, i: m.i }; locked = new Set(); buzzKey = buzzName = null; phase = 'clue';
+    q.used = true; cur = { c: m.c, i: m.i }; locked = new Set(); buzzKey = buzzName = null; ddWager = null;
+    phase = q.dd ? 'dd' : 'clue';
   },
+  // Daily Double: host picks who plays; their phone then asks for the wager (host can also type it in).
+  ddAsk: m => {
+    if (phase !== 'dd' && phase !== 'ddwager') return;
+    const e = entities().find(x => x.key === m.key); if (!e) return;
+    buzzKey = e.key; buzzName = e.name; phase = 'ddwager';
+  },
+  ddStart: m => {
+    if (phase !== 'dd' && phase !== 'ddwager') return;
+    const e = entities().find(x => x.key === m.key); if (!e) return;
+    ddWager = clamp(m.wager, ddMaxFor(e.key));
+    buzzKey = e.key; buzzName = e.name; phase = 'answering';
+  },
+  // Final Jeopardy
+  fjStart: () => {
+    if (!game || !game.final || inFinal()) return;
+    closeClue(); fj = { wagers: new Map(), answers: new Map(), judged: new Map(), ends: null }; phase = 'fj-cat';
+  },
+  fjClue: () => { if (phase === 'fj-cat') { phase = 'fj-clue'; fj.ends = Date.now() + game.final.seconds * 1000; } },
+  fjReveal: () => { if (phase === 'fj-clue') phase = 'fj-reveal'; },
+  fjJudge: m => {
+    if (phase !== 'fj-reveal') return;
+    const k = String(m.key), w = fj.wagers.get(k) || 0;
+    if (fj.judged.has(k)) scores.set(k, (scores.get(k) || 0) - (fj.judged.get(k) ? w : -w)); // undo a previous ruling
+    scores.set(k, (scores.get(k) || 0) + (m.correct ? w : -w));
+    fj.judged.set(k, !!m.correct);
+  },
+  fjFinish: () => { if (phase === 'fj-reveal') phase = 'final'; },
+  fjCancel: () => { if (inFinal()) { fj = null; phase = 'board'; } },
   open: () => { if (phase === 'clue' || phase === 'open') phase = 'open'; },
   correct: () => {
     const x = curClue(); if (phase !== 'answering' || !x) return;
-    scores.set(buzzKey, (scores.get(buzzKey) || 0) + x.value); phase = 'reveal';
+    scores.set(buzzKey, (scores.get(buzzKey) || 0) + (ddWager ?? x.value));
+    lastCorrect = buzzKey; phase = 'reveal';
   },
   wrong: () => {
     const x = curClue(); if (phase !== 'answering' || !x) return;
-    scores.set(buzzKey, (scores.get(buzzKey) || 0) - x.value);
+    scores.set(buzzKey, (scores.get(buzzKey) || 0) - (ddWager ?? x.value));
+    if (ddWager !== null) { phase = 'reveal'; return; } // only the Daily Double player gets a shot
     locked.add(buzzKey); buzzKey = buzzName = null;
     phase = entities().every(e => locked.has(e.key)) ? 'reveal' : 'open';
   },
-  reveal: () => { if (['clue', 'open', 'answering'].includes(phase)) { buzzKey = buzzName = null; phase = 'reveal'; } },
+  reveal: () => { if (['dd', 'ddwager', 'clue', 'open', 'answering'].includes(phase)) { if (ddWager === null) buzzKey = buzzName = null; phase = 'reveal'; } },
   back: () => { if (cur) closeClue(); },
-  adjust: m => { if (scores.has(m.key) || entities().some(e => e.key === m.key)) scores.set(m.key, (scores.get(m.key) || 0) + Number(m.delta || 0)); },
-  resetScores: () => scores.clear(),
-  newGame: () => { if (gameFile) loadGame(gameFile); },
-  kick: m => { const p = players.get(m.id); if (p) { players.delete(m.id); } },
+  adjust: m => { if (entities().some(e => e.key === m.key)) scores.set(m.key, (scores.get(m.key) || 0) + Number(m.delta || 0)); },
+  resetScores: () => { scores.clear(); lastCorrect = null; },
+  kick: m => removePlayer(String(m.id)),
+  clearPlayers: () => { for (const id of [...players.keys()]) removePlayer(id); scores.clear(); teamNames.clear(); lastCorrect = null; },
 };
 
+const clamp = (v, max) => Math.max(0, Math.min(max, Math.round(Number(v) || 0)));
+
 function playerMsg(client, m) {
+  const p = players.get(client.id); if (!p) return;
+  const k = entKey(p);
   if (m.t === 'buzz') {
-    const p = players.get(client.id);
-    if (!p || phase !== 'open') return;
-    const k = entKey(p);
-    if (locked.has(k)) return;
+    if (phase !== 'open' || locked.has(k)) return;
     buzzKey = k; buzzName = p.name; phase = 'answering';
+  } else if (m.t === 'ddWager') {
+    if (phase !== 'ddwager' || k !== buzzKey) return;
+    ddWager = clamp(m.wager, ddMaxFor(k)); phase = 'answering';
+  } else if (m.t === 'fjWager') {
+    if (phase === 'fj-cat') fj.wagers.set(k, clamp(m.wager, fjMaxFor(k)));
+  } else if (m.t === 'fjAnswer') {
+    if (phase === 'fj-clue' && Date.now() <= fj.ends + 2000) fj.answers.set(k, String(m.answer || '').trim().slice(0, 120));
   }
 }
 
 function join(client, m) {
-  const id = String(m.id || '').slice(0, 40); if (!id) return;
+  const id = String(m.id || '').slice(0, 40); if (!id) return false;
+  if (kicked.has(id)) { client.ws.send('{"kicked":1}'); return false; }
   const name = String(m.name || '').trim().slice(0, 20) || 'Player';
   let team = String(m.team || '').trim().slice(0, 20);
   if (team) { const l = team.toLowerCase(); if (!teamNames.has(l)) teamNames.set(l, team); team = teamNames.get(l); }
-  const old = players.get(id);
   players.set(id, { id, name, team, on: true });
   client.id = id;
-  // moving teams: a solo player's old score stays with them
-  if (old && entKey(old) !== entKey(players.get(id))) { /* scores stay with the entity they earned them for */ }
+  return true;
 }
 
 // ---------- http ----------
@@ -187,15 +295,12 @@ wss.on('connection', (ws, req) => {
     if (m.t === 'hello') {
       if (m.role === 'host') { if (!isLocal(req)) return ws.close(); client.role = 'host'; }
       else if (m.role === 'tv') client.role = 'tv';
-      else { client.role = 'player'; join(client, m); }
+      else { client.role = 'player'; if (!join(client, m)) return; }
       clients.add(client); broadcast(); return;
     }
     if (m.t === 'ping') return ws.send('{"pong":1}');
     if (client.role === 'host' && hostActions[m.t]) { hostActions[m.t](m); broadcast(); }
-    else if (client.role === 'player') {
-      if (m.t === 'join') join(client, m); else playerMsg(client, m);
-      broadcast();
-    }
+    else if (client.role === 'player' && players.has(client.id)) { playerMsg(client, m); broadcast(); }
   });
   ws.on('close', () => {
     clients.delete(client);
@@ -208,7 +313,7 @@ wss.on('connection', (ws, req) => {
 });
 
 const first = listGames()[0];
-if (first) loadGame(process.argv[2] ? path.basename(process.argv[2]) : first);
+if (first) loadGame(process.argv[2] ? path.basename(process.argv[2]) : (fs.existsSync(path.join(GAMES_DIR, 'christmas.json')) ? 'christmas.json' : first.file));
 
 server.listen(PORT, '0.0.0.0', () => {
   console.log('\n  FAMILY JEOPARDY\n');

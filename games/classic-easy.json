@@ -61,5 +61,6 @@
         { "value": 1000, "clue": "The world's most expensive spice by weight comes from the threads of a crocus flower", "answer": "Saffron" }
       ]
     }
-  ]
+  ],
+  "final": {"category":"World Capitals","clue":"The Danube River divides this European capital into two historic halves, Buda and Pest","answer":"Budapest","seconds":30}
 }
