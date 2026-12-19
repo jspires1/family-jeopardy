@@ -11,6 +11,8 @@ Name each file after the moment it plays (.mp3, .wav, .ogg or .m4a):
   round.mp3     Double Jeopardy starts
   final.mp3     Final Jeopardy category is revealed
   win.mp3       game over, winner crowned
+  fill.mp3      the board fills in at the start of a round
+  cat.mp3       each category is revealed (plays once per category)
 
 You only need the ones you want; anything missing uses the built-in sound.
 Then refresh the TV page (and click it once so sound is allowed).

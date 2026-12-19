@@ -42,6 +42,7 @@
       <b id="roundName" style="font-size:13px;opacity:.75;text-transform:uppercase;letter-spacing:1px"></b>
       <button class="b-n" id="bUndo" style="padding:5px 10px;font-size:13px">↶ Undo <kbd>U</kbd></button>
     </div>
+    <button class="b-g" id="bStart" hidden style="width:100%;font-size:18px;margin-bottom:8px">▶ Everyone's in: show the board on the TV</button>
     <div id="meta">Pick a clue from the board</div>
     <img id="cimg" hidden style="display:block;max-width:100%;max-height:180px;border-radius:8px;margin:6px 0;background:#fff">
     <div id="clue"></div>
@@ -201,7 +202,13 @@ function render(s) {
   $('err').style.display = s.host.error ? 'block' : 'none'; $('err').textContent = s.host.error || '';
   $('url').textContent = s.joinUrl;
   $('bJoin').innerHTML = (s.showJoin ? 'Hide' : 'Show') + ' the big QR code on the TV <kbd>Q</kbd>';
+  // before the game: one big button to dismiss the join screen and reveal the board + categories
+  show('bStart', s.showJoin && !inFinal);
+  $('bStart').disabled = !s.ents.length;
+  $('bStart').innerHTML = s.ents.length ? `▶ Everyone's in: show the board on the TV <kbd>Q</kbd>` : 'Waiting for players to join…';
+  if (s.showJoin && !s.cur && !inFinal) $('meta').textContent = s.ents.length ? `${s.ents.length} joined. When everyone's in, show the board.` : 'Players: scan the QR code on the TV to join.';
 }
+$('bStart').onclick = () => send({ t: 'toggleJoin' });
 $('bJoin').onclick = () => send({ t: 'toggleJoin' });
 
 // Daily Double

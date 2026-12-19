@@ -41,6 +41,8 @@ const Sounds = (() => {
     round:   () => { arp([60, 64, 67, 72], 0.16, 'sawtooth', 0.12, 0.5); tone(N(72), 0.64, 1.0, 'sawtooth', 0.12); tone(N(76), 0.64, 1.0, 'sine', 0.2); tone(N(79), 0.64, 1.0, 'sine', 0.2); },
     final:   () => { arp([55, 60, 64, 67], 0.22, 'sawtooth', 0.12, 0.6); tone(N(72), 0.88, 1.4, 'sine', 0.25); },
     win:     () => { arp([60, 64, 67, 72, 76, 79, 84], 0.1, 'triangle', 0.25, 0.6); [72, 76, 79].forEach(n => tone(N(n), 0.75, 1.6, 'sine', 0.18)); },
+    fill:    () => { for (let i = 0; i < 24; i++) tone(N(72 + (i * 7) % 24), i * 0.06, 0.12, 'sine', 0.07); }, // board filling in
+    cat:     () => { tone(300, 0, 0.25, 'triangle', 0.1, 900); tone(N(79), 0.18, 0.5, 'sine', 0.22); },    // a category revealed
     think:   (secs = 30) => playThink(secs),
     stop:    () => stopMusic(),
   };

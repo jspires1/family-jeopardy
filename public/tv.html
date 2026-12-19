@@ -42,6 +42,10 @@
   #over { color:var(--gold); font-size:8vh; font-weight:900; text-align:center; }
   #splash { position:fixed; inset:0; background:#0a1aa8; display:none; align-items:center; justify-content:center; text-align:center; z-index:15; }
   #splash.show { display:flex; }
+  /* board intro: the $ values pop in at random, then each category is revealed one at a time */
+  @keyframes fillin { from { opacity:0; transform:scale(.5); } to { opacity:1; transform:none; } }
+  @keyframes catin { 0% { opacity:0; transform:scale(.3); } 70% { opacity:1; transform:scale(1.15); } 100% { opacity:1; transform:none; } }
+  .cat .cn { display:inline-block; }
   #snd { position:fixed; left:8vw; bottom:8vh; z-index:30; background:var(--gold); color:#000; font-weight:900; font-size:2.6vh; padding:1.4vh 2.4vh; border-radius:1.4vh; box-shadow:0 0 0 .6vh rgba(0,0,0,.3); }
 </style></head><body class="needclick">
 <h1 id="title"></h1>
@@ -81,6 +85,21 @@ function splash(text) {
   clearTimeout(splash.t); splash.t = setTimeout(() => $('splash').classList.remove('show'), 2800);
 }
 
+let intro = null, introTimers = [], joinWasShown = true, lastRound = null;
+function stopIntro() { introTimers.forEach(clearTimeout); introTimers = []; intro = null; }
+function startIntro(s, wait) {
+  stopIntro();
+  const n = s.cats.length, rows = Math.max(0, ...s.cats.map(c => c.cells.length));
+  const order = [...Array(n * rows).keys()].sort(() => Math.random() - 0.5);
+  const cell = []; order.forEach((idx, k) => { cell[idx] = wait + k * (1.5 / Math.max(1, order.length)); });
+  const cat = s.cats.map((_, i) => wait + 2.1 + i * 0.9);
+  intro = { cell, cat };
+  const at = (sec, fn) => introTimers.push(setTimeout(fn, sec * 1000));
+  at(wait, () => Sounds.play('fill'));
+  cat.forEach(d => at(d, () => Sounds.play('cat')));
+  at(cat[cat.length - 1] + 0.8, () => { intro = null; introTimers = []; S && render(S); });
+}
+
 function render(s) {
   S = s;
   // sound effects: play each new event once (skip whatever was last before this page loaded)
@@ -95,7 +114,14 @@ function render(s) {
   const ctl = s.ents.find(e => e.key === s.control);
   $('title').innerHTML = esc(s.title || '') + (s.rounds > 1 ? ' · ' + esc(s.roundName) : '') +
     (ctl && s.phase === 'board' && !s.over ? `<span class="ctl">🎯 ${esc(ctl.name)} picks next</span>` : '');
-  $('join').classList.toggle('show', s.showJoin || !s.ents.length);
+  const joinShown = s.showJoin || !s.ents.length;
+  $('join').classList.toggle('show', joinShown);
+  // Board intro when a fresh board is first shown: after the join screen goes away, or after the Double Jeopardy splash
+  const fresh = s.phase === 'board' && !s.cur && !s.fj && !s.over && s.cats.every(c => c.cells.every(x => !x.used));
+  if (fresh && lastRound !== null && s.round !== lastRound) startIntro(s, 2.9);
+  else if (fresh && joinWasShown && !joinShown) startIntro(s, 0.3);
+  else if (!fresh && intro) stopIntro();
+  joinWasShown = joinShown; lastRound = s.round;
   $('jt').textContent = s.title || 'Jeopardy!'; $('ju').textContent = s.joinUrl;
   $('jc').textContent = s.ents.length ? `${s.ents.length} ${s.ents.length === 1 ? 'player/team' : 'players & teams'} ready:` : 'Waiting for players…';
   const jp = s.ents.map(e => `<span>${esc(e.name)}</span>`).join('');
@@ -107,14 +133,16 @@ function render(s) {
   b.style.gridTemplateColumns = `repeat(${s.cats.length},1fr)`;
   if (s.over || s.finalNext || s.doubleNext) {
     const top = [...s.ents].sort((a, b) => b.score - a.score)[0];
-    b.style.display = 'block';
+    b.style.display = 'block'; b.dataset.h = '';
     b.innerHTML = s.doubleNext ? `<div id="over" style="margin-top:20vh">DOUBLE JEOPARDY<br>IS NEXT!</div>`
       : s.finalNext ? `<div id="over" style="margin-top:20vh">FINAL JEOPARDY<br>IS NEXT!</div>`
       : `<div id="over" style="margin-top:20vh">GAME OVER<br>${top ? '🏆 ' + esc(top.name) + ' wins with ' + money(top.score) + '!' : ''}</div>`;
   } else {
     b.style.display = 'grid';
-    b.innerHTML = s.cats.map(c => `<div class="cat">${esc(c.name)}</div>`).join('') +
-      Array.from({ length: rows }, (_, r) => s.cats.map(c => { const x = c.cells[r]; return x ? `<div class="cell ${x.used ? 'used' : ''}">${x.used ? '' : '$' + x.v}</div>` : '<div></div>'; }).join('')).join('');
+    const anim = (name, len, d) => intro ? ` style="animation:${name} ${len}s ${d.toFixed(2)}s both"` : '';
+    const h = s.cats.map((c, ci) => `<div class="cat"><span class="cn"${anim('catin', 0.6, intro ? intro.cat[ci] : 0)}>${esc(c.name)}</span></div>`).join('') +
+      Array.from({ length: rows }, (_, r) => s.cats.map((c, ci) => { const x = c.cells[r]; return x ? `<div class="cell ${x.used ? 'used' : ''}"${anim('fillin', 0.3, intro ? intro.cell[r * s.cats.length + ci] : 0)}>${x.used ? '' : '$' + x.v}</div>` : '<div></div>'; }).join('')).join('');
+    if (b.dataset.h !== h) { b.innerHTML = h; b.dataset.h = h; } // only rebuild on change, so the intro isn't restarted
   }
 
   // scores
