@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Jeopardy – Host</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/style.css">
+<style>
+  body { display:grid; grid-template-columns:1fr 420px; gap:14px; padding:14px; height:100vh; }
+  #left { display:flex; flex-direction:column; min-height:0; }
+  #board { flex:1; grid-template-rows:auto repeat(var(--rows),1fr); min-height:0; }
+  .cat { font-size:14px; } .cell { font-size:26px; cursor:pointer; } .cell:hover { background:#2a44ff; }
+  #right { display:flex; flex-direction:column; gap:12px; overflow:auto; }
+  .card { background:#0a1aa8; border-radius:10px; padding:12px; }
+  .card h3 { margin:0 0 8px; font-size:13px; text-transform:uppercase; opacity:.7; letter-spacing:1px; }
+  #ans { font-size:30px; font-weight:900; color:#7dffa8; margin:6px 0; min-height:38px; }
+  #clue { font-size:18px; } #meta { color:var(--gold); font-weight:700; }
+  #status { padding:8px; border-radius:8px; font-weight:800; text-align:center; background:#222a9e; margin:8px 0; }
+  #status.open { background:var(--green); } #status.buzz { background:var(--gold); color:#000; }
+  .btns { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  button, select { font:inherit; font-weight:700; padding:10px; border:0; border-radius:8px; cursor:pointer; }
+  button:disabled { opacity:.3; cursor:default; }
+  .b-open { background:var(--green); color:#fff; grid-column:span 2; font-size:18px; } .b-ok { background:#37d67a; } .b-no { background:var(--red); color:#fff; }
+  .b-n { background:#3b4bd8; color:#fff; }
+  kbd { background:rgba(0,0,0,.3); padding:1px 6px; border-radius:4px; font-size:12px; margin-left:4px; }
+  .row { display:flex; align-items:center; gap:6px; padding:4px 0; } .row .nm { flex:1; } .row .sv { font-weight:900; color:var(--gold); min-width:70px; text-align:right; }
+  .row button { padding:3px 8px; background:#3b4bd8; color:#fff; } .row.buzzed { background:rgba(255,204,51,.2); border-radius:6px; }
+  .row small { opacity:.6; } .off { opacity:.4; }
+  #err { background:var(--red); padding:8px; border-radius:8px; display:none; }
+  a { color:var(--gold); }
+</style></head><body>
+<div id="left"><div id="board" class="board"></div></div>
+<div id="right">
+  <div id="err"></div>
+  <div class="card">
+    <div id="meta">Pick a clue from the board</div>
+    <div id="clue"></div>
+    <div id="ans"></div>
+    <div id="status"></div>
+    <div class="btns">
+      <button class="b-open" id="bOpen">Open buzzers <kbd>Space</kbd></button>
+      <button class="b-ok" id="bOk">Correct <kbd>C</kbd></button>
+      <button class="b-no" id="bNo">Wrong <kbd>X</kbd></button>
+      <button class="b-n" id="bRev">Show answer / skip <kbd>R</kbd></button>
+      <button class="b-n" id="bBack">Back to board <kbd>B</kbd></button>
+    </div>
+  </div>
+  <div class="card"><h3>Scores</h3><div id="scores"></div>
+    <div style="margin-top:8px"><button class="b-n" id="bReset">Reset scores</button></div></div>
+  <div class="card"><h3>Game</h3>
+    <div style="display:flex;gap:8px"><select id="games" style="flex:1"></select><button class="b-n" id="bLoad">Load / restart</button></div>
+    <p style="font-size:13px;opacity:.8;margin:8px 0 0">Edit the file in <b>games/</b>, then press Load to pick up changes.</p></div>
+  <div class="card"><h3>Players join at</h3><div id="url" style="font-weight:800"></div>
+    <p style="margin:8px 0 0;font-size:13px">TV page: <a href="/tv" target="_blank">/tv</a> (open it in its own window and share/cast that window — never this one).</p></div>
+</div>
+<script src="/common.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+let S = null;
+const api = connect({ t: 'hello', role: 'host' }, s => { S = s; render(s); });
+const send = m => api.send(m);
+
+function render(s) {
+  const rows = Math.max(0, ...s.cats.map(c => c.cells.length));
+  const b = $('board'); b.style.setProperty('--rows', rows); b.style.gridTemplateColumns = `repeat(${s.cats.length},1fr)`;
+  b.innerHTML = s.cats.map(c => `<div class="cat">${esc(c.name)}</div>`).join('') +
+    Array.from({ length: rows }, (_, r) => s.cats.map((c, ci) => { const x = c.cells[r]; return x ? `<div class="cell ${x.used ? 'used' : ''}" data-c="${ci}" data-i="${r}">$${x.v}</div>` : '<div></div>'; }).join('')).join('');
+  b.querySelectorAll('.cell:not(.used)').forEach(el => el.onclick = () => send({ t: 'select', c: +el.dataset.c, i: +el.dataset.i }));
+
+  $('meta').textContent = s.cur ? `${s.cur.cat} · $${s.cur.value}` : (s.over ? 'Game over!' : 'Pick a clue from the board');
+  $('clue').textContent = s.cur ? s.cur.clue : '';
+  $('ans').textContent = s.host.answer || '';
+  const st = $('status'), who = s.ents.find(e => e.key === s.buzz);
+  if (s.phase === 'answering') { st.className = 'buzz'; st.textContent = `${s.buzzName}${who && who.team ? ' (' + who.name + ')' : ''} buzzed in!`; }
+  else if (s.phase === 'open') { st.className = 'open'; st.textContent = 'Buzzers OPEN'; }
+  else if (s.phase === 'clue') { st.className = ''; st.textContent = 'Read the clue, then open buzzers'; }
+  else { st.className = ''; st.textContent = s.phase === 'reveal' ? 'Answer shown on TV' : 'Buzzers closed'; }
+  $('bOpen').disabled = !(s.phase === 'clue');
+  $('bOk').disabled = $('bNo').disabled = s.phase !== 'answering';
+  $('bRev').disabled = !['clue', 'open', 'answering'].includes(s.phase);
+  $('bBack').disabled = !s.cur;
+
+  $('scores').innerHTML = s.ents.length ? s.ents.map(e => `<div class="row ${s.buzz === e.key ? 'buzzed' : ''}">
+    <div class="nm">${esc(e.name)}${e.team ? `<br><small>${e.members.map(m => `<span class="${m.on ? '' : 'off'}">${esc(m.name)}</span>`).join(', ')}</small>` : (e.members[0].on ? '' : ' <small>(offline)</small>')}</div>
+    <div class="sv">${money(e.score)}</div>
+    <button data-k="${esc(e.key)}" data-d="-100">−</button><button data-k="${esc(e.key)}" data-d="100">+</button></div>`).join('')
+    : '<small>No one has joined yet.</small>';
+  $('scores').querySelectorAll('button').forEach(el => el.onclick = () => send({ t: 'adjust', key: el.dataset.k, delta: +el.dataset.d }));
+
+  const g = $('games'); if (document.activeElement !== g) g.innerHTML = s.host.games.map(f => `<option ${f === s.host.gameFile ? 'selected' : ''}>${esc(f)}</option>`).join('');
+  $('err').style.display = s.host.error ? 'block' : 'none'; $('err').textContent = s.host.error || '';
+  $('url').textContent = s.joinUrl;
+}
+$('bOpen').onclick = () => send({ t: 'open' });
+$('bOk').onclick = () => send({ t: 'correct' });
+$('bNo').onclick = () => send({ t: 'wrong' });
+$('bRev').onclick = () => send({ t: 'reveal' });
+$('bBack').onclick = () => send({ t: 'back' });
+$('bReset').onclick = () => confirm('Reset all scores to $0?') && send({ t: 'resetScores' });
+$('bLoad').onclick = () => confirm('Load this game? This clears the board and all scores (players stay).') && send({ t: 'load', file: $('games').value });
+addEventListener('keydown', e => {
+  if (['SELECT', 'INPUT'].includes(document.activeElement.tagName)) return;
+  const k = { ' ': 'open', c: 'correct', x: 'wrong', r: 'reveal', b: 'back' }[e.key.toLowerCase()];
+  if (k) { e.preventDefault(); send({ t: k }); }
+});
+</script></body></html>

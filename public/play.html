@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Jeopardy Buzzer</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="/style.css">
+<style>
+  body { display:flex; flex-direction:column; user-select:none; -webkit-user-select:none; -webkit-tap-highlight-color:transparent; overscroll-behavior:none; touch-action:manipulation; }
+  #join { padding:24px; display:flex; flex-direction:column; gap:14px; max-width:420px; margin:auto; width:100%; }
+  #join h1 { color:var(--gold); text-align:center; margin:0 0 8px; }
+  input { font-size:20px; padding:14px; border-radius:10px; border:0; width:100%; }
+  label { font-size:14px; opacity:.8; }
+  .chips { display:flex; gap:8px; flex-wrap:wrap; } .chip { background:#1530e0; padding:8px 14px; border-radius:20px; }
+  button.go { font-size:22px; font-weight:800; padding:16px; border:0; border-radius:12px; background:var(--gold); color:#000; }
+  #play { display:none; flex:1; flex-direction:column; }
+  #top { display:flex; justify-content:space-between; padding:10px 16px; font-weight:700; }
+  #top .sc { color:var(--gold); font-size:22px; }
+  #buzz { flex:1; margin:8px 16px 16px; border:0; border-radius:28px; font-size:12vw; font-weight:900; color:#fff; letter-spacing:2px; touch-action:none; text-transform:uppercase; padding:16px; transition:none; }
+  #buzz.wait { background:#2a3070; color:#8890d0; font-size:7vw; }
+  #buzz.open { background:var(--red); box-shadow:inset 0 -14px 0 rgba(0,0,0,.25); }
+  #buzz.open:active { transform:scale(.97); background:#ff4a40; }
+  #buzz.you { background:var(--green); font-size:9vw; }
+  #buzz.other { background:#8a6d00; font-size:7vw; }
+  #conn { position:fixed; top:0; left:0; right:0; background:var(--red); text-align:center; padding:4px; display:none; font-size:14px; }
+</style></head><body>
+<div id="conn">Reconnecting…</div>
+<div id="join">
+  <h1>🎄 Jeopardy</h1>
+  <div><label>Your name</label><input id="name" maxlength="20" autocomplete="off"></div>
+  <div><label>Team (leave blank to play solo)</label><input id="team" maxlength="20" autocomplete="off"><div class="chips" id="chips" style="margin-top:8px"></div></div>
+  <button class="go" id="go">Join game</button>
+</div>
+<div id="play"><div id="top"><span id="who"></span><span class="sc" id="sc"></span></div><button id="buzz" class="wait">…</button></div>
+<script src="/common.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const id = localStorage.jid || (localStorage.jid = Math.random().toString(36).slice(2) + Date.now().toString(36));
+let me = JSON.parse(localStorage.me || 'null'), S = null, api;
+$('name').value = me ? me.name : ''; $('team').value = me ? me.team : '';
+
+function start() {
+  me = { name: $('name').value.trim(), team: $('team').value.trim() };
+  if (!me.name) return $('name').focus();
+  localStorage.me = JSON.stringify(me);
+  $('join').style.display = 'none'; $('play').style.display = 'flex';
+  api = connect(() => ({ t: 'hello', role: 'player', id, ...me }), render, ok => $('conn').style.display = ok ? 'none' : 'block');
+  try { navigator.wakeLock && navigator.wakeLock.request('screen'); } catch {}
+}
+$('go').onclick = start;
+if (me && me.name) start();
+else {
+  // show team suggestions before joining
+  const t = connect({ t: 'hello', role: 'tv' }, s => {
+    $('chips').innerHTML = s.teams.map(x => `<span class="chip">${esc(x)}</span>`).join('');
+    document.querySelectorAll('.chip').forEach(c => c.onclick = () => $('team').value = c.textContent);
+  });
+}
+
+function render(s) {
+  S = s;
+  if (s.me && (s.me.name !== me.name)) { /* server is source of truth */ }
+  const ent = s.ents.find(e => e.key === (s.me && s.me.key));
+  $('who').textContent = me.team ? `${me.name} · ${me.team}` : me.name;
+  $('sc').textContent = ent ? money(ent.score) : '$0';
+  const b = $('buzz'), locked = s.me && s.locked.includes(s.me.key);
+  if (s.phase === 'open' && !locked) { b.className = 'open'; b.textContent = 'BUZZ!'; }
+  else if (s.phase === 'answering') {
+    if (s.me && s.buzz === s.me.key) { b.className = 'you'; b.textContent = s.buzzName === me.name ? "You're up!" : `${s.buzzName} (your team) is up`; }
+    else { b.className = 'other'; b.textContent = `${s.buzzName} is answering`; }
+  }
+  else if (s.phase === 'open' && locked) { b.className = 'wait'; b.textContent = 'You already tried'; }
+  else if (s.phase === 'clue') { b.className = 'wait'; b.textContent = 'Listen to the clue…'; }
+  else { b.className = 'wait'; b.textContent = 'Waiting…'; }
+}
+
+// Fire on touch-down, not release, for the lowest latency.
+$('buzz').addEventListener('pointerdown', e => {
+  e.preventDefault();
+  if ($('buzz').className === 'open') { api.send({ t: 'buzz' }); navigator.vibrate && navigator.vibrate(40); }
+});
+</script></body></html>

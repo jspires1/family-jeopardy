@@ -1,0 +1,55 @@
+{
+  "title": "Christmas Jeopardy",
+  "categories": [
+    {
+      "name": "Christmas Movies",
+      "clues": [
+        { "value": 200,  "clue": "In this 1990 movie, Macaulay Culkin defends his house from the Wet Bandits", "answer": "Home Alone" },
+        { "value": 400,  "clue": "Buddy the Elf leaves the North Pole for this city to find his dad", "answer": "New York City" },
+        { "value": 600,  "clue": "In A Christmas Story, Ralphie desperately wants an official Red Ryder one of these", "answer": "BB gun (air rifle)" },
+        { "value": 800,  "clue": "This green grump tries to steal Christmas from the Whos down in Whoville", "answer": "The Grinch" },
+        { "value": 1000, "clue": "James Stewart plays George Bailey in this 1946 Frank Capra classic", "answer": "It's a Wonderful Life" }
+      ]
+    },
+    {
+      "name": "Carols & Songs",
+      "clues": [
+        { "value": 200,  "clue": "Finish the lyric: \"Jingle bells, jingle bells, jingle all the ___\"", "answer": "Way" },
+        { "value": 400,  "clue": "This reindeer had a very shiny nose", "answer": "Rudolph" },
+        { "value": 600,  "clue": "On the fifth day of Christmas, my true love gave to me this", "answer": "Five golden rings" },
+        { "value": 800,  "clue": "\"Silent Night\" was first performed in 1818 in this European country", "answer": "Austria" },
+        { "value": 1000, "clue": "This songwriter, first name Irving, wrote \"White Christmas\"", "answer": "Irving Berlin" }
+      ]
+    },
+    {
+      "name": "Around the World",
+      "clues": [
+        { "value": 200,  "clue": "In France, Santa Claus is known as Père ___", "answer": "Noël" },
+        { "value": 400,  "clue": "This prickly-leaved plant with red berries is a classic Christmas decoration", "answer": "Holly" },
+        { "value": 600,  "clue": "In Japan, a popular Christmas dinner tradition is ordering from this fast-food chain", "answer": "KFC" },
+        { "value": 800,  "clue": "During Las Posadas in Mexico, kids break one of these candy-filled papier-mâché figures", "answer": "A piñata" },
+        { "value": 1000, "clue": "St. Lucia's Day on December 13th, with candle crowns, is a big celebration in this Nordic country", "answer": "Sweden" }
+      ]
+    },
+    {
+      "name": "Santa & the North Pole",
+      "clues": [
+        { "value": 200,  "clue": "Santa famously enters houses by coming down this", "answer": "The chimney" },
+        { "value": 400,  "clue": "Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner and this one pull the sleigh", "answer": "Blitzen" },
+        { "value": 600,  "clue": "'Twas the night before Christmas, when all through the house, not a creature was stirring, not even this", "answer": "A mouse" },
+        { "value": 800,  "clue": "This soft drink company's 1930s ads helped popularize Santa's red-suited look", "answer": "Coca-Cola" },
+        { "value": 1000, "clue": "St. Nicholas, who inspired Santa, was a bishop in Myra, in what is now this country", "answer": "Turkey" }
+      ]
+    },
+    {
+      "name": "Food & Treats",
+      "clues": [
+        { "value": 200,  "clue": "This spicy cookie shaped like a person often has gumdrop buttons", "answer": "Gingerbread man" },
+        { "value": 400,  "clue": "This creamy holiday drink is made with milk, eggs, sugar and nutmeg", "answer": "Eggnog" },
+        { "value": 600,  "clue": "This red-and-white striped treat is shaped like a shepherd's hook", "answer": "Candy cane" },
+        { "value": 800,  "clue": "This traditional British dessert is doused in brandy and set on fire", "answer": "Christmas (plum) pudding" },
+        { "value": 1000, "clue": "This tall, dome-shaped Italian sweet bread with candied fruit is a Christmas staple", "answer": "Panettone" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Jeopardy – TV</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/style.css">
+<style>
+  body { display:flex; flex-direction:column; padding:1.2vh 1.2vw; gap:1.2vh; overflow:hidden; cursor:none; }
+  h1 { margin:0; text-align:center; font-size:3.4vh; color:var(--gold); letter-spacing:4px; text-transform:uppercase; }
+  #board { flex:1; grid-template-rows:auto repeat(var(--rows),1fr); min-height:0; }
+  .cat { font-size:2.4vh; } .cell { font-size:7vh; }
+  #scores { display:flex; gap:1vw; justify-content:center; flex-wrap:wrap; }
+  .score .n { font-size:2.4vh; } .score .v { font-size:4vh; }
+  #overlay { position:fixed; inset:0; background:#0a1aa8; display:none; flex-direction:column; align-items:center; justify-content:center; padding:6vh 8vw; text-align:center; }
+  #overlay.show { display:flex; }
+  #oc { color:var(--gold); font-size:3.4vh; font-weight:800; text-transform:uppercase; letter-spacing:3px; }
+  #clue { font-size:7vh; font-weight:700; line-height:1.2; margin:3vh 0; text-shadow:3px 3px 0 #000; text-transform:uppercase; }
+  #answer { font-size:6vh; color:var(--gold); font-weight:900; }
+  #status { position:absolute; bottom:0; left:0; right:0; padding:2.2vh; font-size:4vh; font-weight:900; letter-spacing:3px; text-transform:uppercase; }
+  #status.wait { background:#222a9e; color:#aab; } #status.open { background:var(--green); } #status.buzz { background:var(--gold); color:#000; }
+  #status.rev { background:#222a9e; }
+  #join { position:fixed; inset:0; background:#050a5c; display:none; flex-direction:column; align-items:center; justify-content:center; gap:2vh; }
+  #join.show { display:flex; } #join img { width:42vh; border-radius:16px; } #join .u { font-size:4vh; color:var(--gold); font-weight:800; }
+  #over { color:var(--gold); font-size:8vh; font-weight:900; text-align:center; }
+  #qr { position:fixed; right:1vw; bottom:1vh; width:11vh; border-radius:8px; opacity:.9; }
+</style></head><body>
+<h1 id="title"></h1>
+<div id="board" class="board"></div>
+<div id="scores"></div>
+<img id="qr" src="/qr.svg" alt="">
+<div id="overlay"><div id="oc"></div><div id="clue"></div><div id="answer"></div><div id="status"></div></div>
+<div id="join"><div id="jt" style="font-size:6vh;font-weight:900;color:var(--gold)"></div><img src="/qr.svg" alt=""><div>Scan to join, or open</div><div class="u" id="ju"></div></div>
+<script src="/common.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+connect({ t: 'hello', role: 'tv' }, s => {
+  $('title').textContent = s.title || '';
+  $('join').classList.toggle('show', !s.ents.length);
+  $('jt').textContent = s.title || 'Jeopardy!'; $('ju').textContent = s.joinUrl;
+  $('qr').style.display = s.ents.length ? '' : 'none';
+
+  // board
+  const rows = Math.max(0, ...s.cats.map(c => c.cells.length));
+  const b = $('board'); b.style.setProperty('--rows', rows);
+  b.style.gridTemplateColumns = `repeat(${s.cats.length},1fr)`;
+  if (s.over) {
+    const top = [...s.ents].sort((a, b) => b.score - a.score)[0];
+    b.style.display = 'block';
+    b.innerHTML = `<div id="over" style="margin-top:20vh">GAME OVER<br>${top ? esc(top.name) + ' wins with ' + money(top.score) + '!' : ''}</div>`;
+  } else {
+    b.style.display = 'grid';
+    b.innerHTML = s.cats.map(c => `<div class="cat">${esc(c.name)}</div>`).join('') +
+      Array.from({ length: rows }, (_, r) => s.cats.map(c => { const x = c.cells[r]; return x ? `<div class="cell ${x.used ? 'used' : ''}">${x.used ? '' : '$' + x.v}</div>` : '<div></div>'; }).join('')).join('');
+  }
+
+  // scores
+  $('scores').innerHTML = s.ents.map(e => `<div class="score ${e.score < 0 ? 'neg' : ''} ${s.buzz === e.key ? 'buzzed' : ''} ${s.locked.includes(e.key) ? 'locked' : ''}">
+    <div class="n">${esc(e.name)}</div><div class="v">${money(e.score)}</div></div>`).join('');
+
+  // clue overlay
+  const ov = $('overlay'), inClue = s.cur && s.phase !== 'board';
+  ov.classList.toggle('show', !!inClue);
+  if (inClue) {
+    $('oc').textContent = `${s.cur.cat} · $${s.cur.value}`;
+    $('clue').textContent = s.cur.clue;
+    $('answer').textContent = s.answer ? s.answer : '';
+    const st = $('status');
+    if (s.phase === 'clue') { st.className = 'wait'; st.textContent = 'Listen to the clue…'; }
+    else if (s.phase === 'open') { st.className = 'open'; st.textContent = 'Buzzers open!'; }
+    else if (s.phase === 'answering') { st.className = 'buzz'; st.textContent = `${s.ents.find(e => e.key === s.buzz)?.name || ''} — ${s.buzzName}`; }
+    else { st.className = 'rev'; st.textContent = ''; }
+  }
+});
+</script></body></html>
