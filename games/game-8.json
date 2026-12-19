@@ -62,6 +62,70 @@
       ]
     }
   ],
+  "double": {
+    "categories": [
+      {
+        "name": "Rivers & Lakes",
+        "clues": [
+          { "value": 400,  "clue": "This is the longest river in Africa", "answer": "The Nile" },
+          { "value": 800,  "clue": "Superior, Michigan, Huron, Erie and this make up the Great Lakes", "answer": "Ontario" },
+          { "value": 1200, "clue": "This river flows through London", "answer": "The Thames" },
+          { "value": 1600, "clue": "This river flows through Paris", "answer": "The Seine" },
+          { "value": 2000, "clue": "Lake Baikal, the deepest lake in the world, is in this region of Russia", "answer": "Siberia" }
+        ]
+      },
+      {
+        "name": "Colonial America",
+        "clues": [
+          { "value": 400,  "clue": "The Pilgrims sailed to America on this ship in 1620", "answer": "The Mayflower" },
+          { "value": 800,  "clue": "In 1607, this became the first permanent English settlement in America", "answer": "Jamestown" },
+          { "value": 1200, "clue": "Paul Revere's signal: \"one if by land, two if by\" this", "answer": "Sea" },
+          { "value": 1600, "clue": "There were this many original colonies", "answer": "13" },
+          { "value": 2000, "clue": "Pocahontas married this English settler", "answer": "John Rolfe" }
+        ]
+      },
+      {
+        "name": "Crossword Clues \"B\"",
+        "clues": [
+          { "value": 400,  "clue": "Honey maker (3 letters)", "answer": "Bee" },
+          { "value": 800,  "clue": "Large animal that hibernates (4)", "answer": "Bear" },
+          { "value": 1200, "clue": "One of 206 in your body (4)", "answer": "Bone" },
+          { "value": 1600, "clue": "European country whose capital is Brussels (7)", "answer": "Belgium" },
+          { "value": 2000, "clue": "Capital of Thailand (7)", "answer": "Bangkok" }
+        ]
+      },
+      {
+        "name": "Animal Groups",
+        "clues": [
+          { "value": 400,  "clue": "A group of wolves", "answer": "A pack" },
+          { "value": 800,  "clue": "A group of fish", "answer": "A school" },
+          { "value": 1200, "clue": "A group of geese on the ground", "answer": "A gaggle" },
+          { "value": 1600, "clue": "A group of crows", "answer": "A murder" },
+          { "value": 2000, "clue": "A group of owls", "answer": "A parliament" }
+        ]
+      },
+      {
+        "name": "Fairy Tales",
+        "clues": [
+          { "value": 400,  "clue": "She sampled the Three Bears' porridge", "answer": "Goldilocks" },
+          { "value": 800,  "clue": "She let down her long hair from a tower", "answer": "Rapunzel" },
+          { "value": 1200, "clue": "These siblings left a trail of breadcrumbs in the woods", "answer": "Hansel and Gretel" },
+          { "value": 1600, "clue": "These German brothers collected many famous fairy tales", "answer": "The Brothers Grimm" },
+          { "value": 2000, "clue": "A queen must guess this imp's name to keep her baby", "answer": "Rumpelstiltskin" }
+        ]
+      },
+      {
+        "name": "Sports Legends",
+        "clues": [
+          { "value": 400,  "clue": "This boxer said he could \"float like a butterfly, sting like a bee\"", "answer": "Muhammad Ali" },
+          { "value": 800,  "clue": "This tennis star won 23 Grand Slam singles titles; her sister is Venus", "answer": "Serena Williams" },
+          { "value": 1200, "clue": "This quarterback won seven Super Bowls", "answer": "Tom Brady" },
+          { "value": 1600, "clue": "Simone Biles is a legend in this sport", "answer": "Gymnastics" },
+          { "value": 2000, "clue": "Jesse Owens won four gold medals at the 1936 Olympics in this city", "answer": "Berlin" }
+        ]
+      }
+    ]
+  },
   "final": {
     "category": "Theme Parks",
     "clue": "Walt Disney World is near this Florida city",

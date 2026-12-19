@@ -36,8 +36,14 @@
 <div id="left"><div id="board" class="board"></div></div>
 <div id="right">
   <div id="err"></div>
+  <div id="sndWarn" hidden style="background:var(--gold);color:#000;padding:8px;border-radius:8px;font-weight:700">🔇 TV sound is off: click once inside the TV window to turn it on.</div>
   <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+      <b id="roundName" style="font-size:13px;opacity:.75;text-transform:uppercase;letter-spacing:1px"></b>
+      <button class="b-n" id="bUndo" style="padding:5px 10px;font-size:13px">↶ Undo <kbd>U</kbd></button>
+    </div>
     <div id="meta">Pick a clue from the board</div>
+    <img id="cimg" hidden style="display:block;max-width:100%;max-height:180px;border-radius:8px;margin:6px 0;background:#fff">
     <div id="clue"></div>
     <div id="ans"></div>
     <div id="status"></div>
@@ -70,6 +76,7 @@
       <button class="b-n" id="bRev">Show answer / skip <kbd>R</kbd></button>
       <button class="b-n" id="bBack">Back to board <kbd>B</kbd></button>
     </div>
+    <button class="b-g" id="djStart" style="width:100%;margin-top:8px">Start Double Jeopardy</button>
     <button class="b-g" id="fjStart" style="width:100%;margin-top:8px">Start Final Jeopardy</button>
   </div>
   <div class="card"><h3>Scores</h3><div id="scores"></div>
@@ -101,20 +108,30 @@ function render(s) {
   const inFinal = !!s.fj;
   const st = $('status'), who = s.ents.find(e => e.key === s.buzz);
 
+  $('roundName').textContent = inFinal ? 'Final Jeopardy' : s.roundName;
+  $('bUndo').disabled = !s.host.undo;
+  $('bUndo').title = s.host.undo ? 'Undo: ' + s.host.undo : 'Nothing to undo';
+  $('bUndo').innerHTML = s.host.undo ? `↶ Undo ${esc(s.host.undo)} <kbd>U</kbd>` : '↶ Undo <kbd>U</kbd>';
+  show('sndWarn', !s.sound);
+  let img = null;
   if (inFinal) {
     const f = s.host.final;
     $('meta').textContent = `FINAL JEOPARDY · ${f.category}`;
-    $('clue').textContent = f.clue; $('ans').textContent = f.answer;
+    $('clue').textContent = f.clue; $('ans').textContent = f.answer; img = f.image;
   } else {
-    $('meta').textContent = s.cur ? `${s.cur.cat} · $${s.cur.value}${s.dd ? ' · DAILY DOUBLE' : ''}` : (s.over ? 'Game over!' : s.finalNext ? 'Board cleared! Start Final Jeopardy below.' : 'Pick a clue from the board');
-    $('clue').textContent = s.host.clue || ''; $('ans').textContent = s.host.answer || '';
+    const ctl = s.ents.find(e => e.key === s.control);
+    $('meta').textContent = s.cur ? `${s.cur.cat} · $${s.cur.value}${s.dd ? ' · DAILY DOUBLE' : ''}`
+      : s.over ? 'Game over!' : s.doubleNext ? 'Board cleared! Start Double Jeopardy below.' : s.finalNext ? 'Board cleared! Start Final Jeopardy below.'
+      : ctl ? `🎯 ${ctl.name} picks the next clue` : 'Pick a clue from the board';
+    $('clue').textContent = s.host.clue || ''; $('ans').textContent = s.host.answer || ''; img = s.host.image;
   }
+  show('cimg', !!img); if (img && $('cimg').getAttribute('src') !== img) $('cimg').src = img;
 
   // ---- Daily Double panel (built once per Daily Double so typing isn't interrupted)
   show('ddp', s.phase === 'dd' || s.phase === 'ddwager');
   if ((s.phase === 'dd' || s.phase === 'ddwager') && !ddBuilt) {
     ddBuilt = true;
-    $('ddWho').innerHTML = s.ents.map(e => `<option value="${esc(e.key)}" ${e.key === s.lastCorrect ? 'selected' : ''}>${esc(e.name)} (${money(e.score)})</option>`).join('');
+    $('ddWho').innerHTML = s.ents.map(e => `<option value="${esc(e.key)}" ${e.key === s.control ? 'selected' : ''}>${esc(e.name)} (${money(e.score)})</option>`).join('');
     $('ddAmt').value = ''; updHint();
   }
   if (s.phase !== 'dd' && s.phase !== 'ddwager') ddBuilt = false;
@@ -122,7 +139,10 @@ function render(s) {
   // ---- Final Jeopardy panel
   show('fjp', inFinal && s.phase !== 'final');
   show('mainBtns', !inFinal);
-  show('fjStart', s.host.hasFinal && !inFinal);
+  show('djStart', s.host.hasDouble && !inFinal);
+  $('djStart').disabled = s.phase !== 'board';
+  $('djStart').className = s.doubleNext ? 'b-g' : 'b-n';
+  show('fjStart', s.host.hasFinal && !inFinal && !s.host.hasDouble); // Final comes after the last round
   $('fjStart').disabled = s.phase !== 'board' || !s.ents.length;
   if (inFinal) {
     const all = s.host.fjAll;
@@ -162,11 +182,13 @@ function render(s) {
 
   // ---- scores
   $('scores').innerHTML = s.ents.length ? s.ents.map(e => `<div class="row ${s.buzz === e.key ? 'buzzed' : ''}">
+    <button data-ctl="${esc(e.key)}" title="Make them pick next" style="${e.key === s.control ? 'background:#fff;color:#000' : 'opacity:.45'}">🎯</button>
     <div class="nm">${esc(e.name)}${e.team ? `<br><small>${e.members.map(m => `<span class="${m.on ? '' : 'off'}">${esc(m.name)}</span>`).join(', ')}</small>` : (e.members[0].on ? '' : ' <small>(offline)</small>')}</div>
     <div class="sv">${money(e.score)}</div>
     <button data-k="${esc(e.key)}" data-d="-100">−</button><button data-k="${esc(e.key)}" data-d="100">+</button></div>`).join('')
     : '<small>No one has joined yet.</small>';
-  $('scores').querySelectorAll('button').forEach(el => el.onclick = () => send({ t: 'adjust', key: el.dataset.k, delta: +el.dataset.d }));
+  $('scores').querySelectorAll('button[data-d]').forEach(el => el.onclick = () => send({ t: 'adjust', key: el.dataset.k, delta: +el.dataset.d }));
+  $('scores').querySelectorAll('button[data-ctl]').forEach(el => el.onclick = () => send({ t: 'setControl', key: el.dataset.ctl }));
 
   // ---- players
   $('players').innerHTML = s.host.players.length ? s.host.players.map(p => `<div class="row">
@@ -193,6 +215,8 @@ $('ddAmt').addEventListener('keydown', e => { if (e.key === 'Enter') ddGo(); });
 
 // Final Jeopardy
 $('fjStart').onclick = () => confirm('Start Final Jeopardy now?') && send({ t: 'fjStart' });
+$('djStart').onclick = () => (S.doubleNext || confirm('Some clues are still on the board. Skip to Double Jeopardy anyway?')) && send({ t: 'nextRound' });
+$('bUndo').onclick = () => send({ t: 'undo' });
 $('fjClue').onclick = () => send({ t: 'fjClue' });
 $('fjReveal').onclick = () => send({ t: 'fjReveal' });
 $('fjFinish').onclick = () => send({ t: 'fjFinish' });
@@ -208,7 +232,7 @@ $('bReset').onclick = () => confirm('Reset all scores to $0?') && send({ t: 'res
 $('bLoad').onclick = () => confirm('Load this game? This clears the board and all scores (players stay).') && send({ t: 'load', file: $('games').value });
 addEventListener('keydown', e => {
   if (['SELECT', 'INPUT'].includes(document.activeElement.tagName)) return;
-  const k = { ' ': 'open', c: 'correct', x: 'wrong', r: 'reveal', b: 'back', q: 'toggleJoin' }[e.key.toLowerCase()];
+  const k = { ' ': 'open', c: 'correct', x: 'wrong', r: 'reveal', b: 'back', q: 'toggleJoin', u: 'undo' }[e.key.toLowerCase()];
   if (k) { e.preventDefault(); send({ t: k }); }
 });
 </script></body></html>

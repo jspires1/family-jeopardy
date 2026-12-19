@@ -62,6 +62,70 @@
       ]
     }
   ],
+  "double": {
+    "categories": [
+      {
+        "name": "The Ancient World",
+        "clues": [
+          { "value": 400,  "clue": "These giant tombs stand at Giza in Egypt", "answer": "The pyramids" },
+          { "value": 800,  "clue": "Gladiators fought in this Roman arena", "answer": "The Colosseum" },
+          { "value": 1200, "clue": "This Greek city-state was famous for its tough warriors", "answer": "Sparta" },
+          { "value": 1600, "clue": "This Macedonian king conquered the Persian Empire", "answer": "Alexander the Great" },
+          { "value": 2000, "clue": "This volcano buried Pompeii in 79 A.D.", "answer": "Mount Vesuvius" }
+        ]
+      },
+      {
+        "name": "Instruments",
+        "clues": [
+          { "value": 400,  "clue": "A standard one has 88 keys", "answer": "A piano" },
+          { "value": 800,  "clue": "Bagpipes are most associated with this country", "answer": "Scotland" },
+          { "value": 1200, "clue": "This brass instrument uses a slide instead of valves", "answer": "The trombone" },
+          { "value": 1600, "clue": "This is the largest bowed string instrument in an orchestra", "answer": "The double bass" },
+          { "value": 2000, "clue": "This double-reed woodwind plays the note the orchestra tunes to", "answer": "The oboe" }
+        ]
+      },
+      {
+        "name": "Oceans & Seas",
+        "clues": [
+          { "value": 400,  "clue": "This is the largest ocean on Earth", "answer": "The Pacific" },
+          { "value": 800,  "clue": "The Titanic sank in this ocean", "answer": "The Atlantic" },
+          { "value": 1200, "clue": "This sea between Israel and Jordan is so salty you float", "answer": "The Dead Sea" },
+          { "value": 1600, "clue": "This ocean surrounds the North Pole", "answer": "The Arctic Ocean" },
+          { "value": 2000, "clue": "This deepest known point on Earth is in the Mariana Trench", "answer": "The Challenger Deep" }
+        ]
+      },
+      {
+        "name": "Rhyme Time",
+        "clues": [
+          { "value": 400,  "clue": "A soaked dog", "answer": "Wet pet" },
+          { "value": 800,  "clue": "A rodent's home", "answer": "Mouse house" },
+          { "value": 1200, "clue": "A story about a huge sea mammal", "answer": "Whale tale" },
+          { "value": 1600, "clue": "A spooky party thrower", "answer": "Ghost host" },
+          { "value": 2000, "clue": "A fake friend", "answer": "Phony crony" }
+        ]
+      },
+      {
+        "name": "Comedy Movies",
+        "clues": [
+          { "value": 400,  "clue": "\"Who you gonna call?\"", "answer": "Ghostbusters" },
+          { "value": 800,  "clue": "Robin Williams dresses up as an elderly British nanny in this film", "answer": "Mrs. Doubtfire" },
+          { "value": 1200, "clue": "Jim Carrey plays Ace Ventura, this kind of detective", "answer": "Pet detective" },
+          { "value": 1600, "clue": "Adam Sandler plays a hockey player turned golfer in this film", "answer": "Happy Gilmore" },
+          { "value": 2000, "clue": "He played a fake substitute teacher in School of Rock", "answer": "Jack Black" }
+        ]
+      },
+      {
+        "name": "Track & Field",
+        "clues": [
+          { "value": 400,  "clue": "Relay runners pass this to each other", "answer": "A baton" },
+          { "value": 800,  "clue": "The decathlon has this many events", "answer": "10" },
+          { "value": 1200, "clue": "Athletes use a long, bendy pole in this event", "answer": "The pole vault" },
+          { "value": 1600, "clue": "Usain Bolt represented this country", "answer": "Jamaica" },
+          { "value": 2000, "clue": "Legend says the first marathon runner ran from Marathon to this city", "answer": "Athens" }
+        ]
+      }
+    ]
+  },
   "final": {
     "category": "TV Theme Songs",
     "clue": "\"I'll Be There for You\" by The Rembrandts is the theme song of this sitcom",

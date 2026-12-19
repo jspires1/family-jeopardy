@@ -62,6 +62,70 @@
       ]
     }
   ],
+  "double": {
+    "categories": [
+      {
+        "name": "World History",
+        "clues": [
+          { "value": 400,  "clue": "This \"unsinkable\" ship sank in 1912 after hitting an iceberg", "answer": "The Titanic" },
+          { "value": 800,  "clue": "The Great Wall was built to protect this country", "answer": "China" },
+          { "value": 1200, "clue": "This French emperor was exiled to Elba and later Saint Helena", "answer": "Napoleon Bonaparte" },
+          { "value": 1600, "clue": "This barrier dividing a German city fell in 1989", "answer": "The Berlin Wall" },
+          { "value": 2000, "clue": "Signed in 1215, this English charter limited the power of the king", "answer": "The Magna Carta" }
+        ]
+      },
+      {
+        "name": "Literature",
+        "clues": [
+          { "value": 400,  "clue": "This Dr. Seuss character \"speaks for the trees\"", "answer": "The Lorax" },
+          { "value": 800,  "clue": "A spider saves a pig named Wilbur in this book", "answer": "Charlotte's Web" },
+          { "value": 1200, "clue": "Mark Twain's boy hero tricks his friends into whitewashing a fence", "answer": "Tom Sawyer" },
+          { "value": 1600, "clue": "\"It was the best of times, it was the worst of times\" opens this Dickens novel", "answer": "A Tale of Two Cities" },
+          { "value": 2000, "clue": "In To Kill a Mockingbird, this lawyer defends Tom Robinson", "answer": "Atticus Finch" }
+        ]
+      },
+      {
+        "name": "Rhyme Time",
+        "clues": [
+          { "value": 400,  "clue": "An unhappy father", "answer": "Sad dad" },
+          { "value": 800,  "clue": "An insect's carpet", "answer": "Bug rug" },
+          { "value": 1200, "clue": "A brawl after sunset", "answer": "Night fight" },
+          { "value": 1600, "clue": "A frightened female horse", "answer": "Mare scare" },
+          { "value": 2000, "clue": "A trout's hope", "answer": "Fish wish" }
+        ]
+      },
+      {
+        "name": "Weather",
+        "clues": [
+          { "value": 400,  "clue": "A spinning column of air that touches the ground", "answer": "A tornado" },
+          { "value": 800,  "clue": "This instrument measures temperature", "answer": "A thermometer" },
+          { "value": 1200, "clue": "A hurricane in the western Pacific is called this", "answer": "A typhoon" },
+          { "value": 1600, "clue": "This tall, towering cloud brings thunderstorms", "answer": "Cumulonimbus" },
+          { "value": 2000, "clue": "This scale rates hurricanes from Category 1 to 5", "answer": "The Saffir-Simpson scale" }
+        ]
+      },
+      {
+        "name": "Classic TV",
+        "clues": [
+          { "value": 400,  "clue": "\"Here's the story of a lovely lady\" begins the theme of this family sitcom", "answer": "The Brady Bunch" },
+          { "value": 800,  "clue": "Lucy and Ricky Ricardo starred in this 1950s sitcom", "answer": "I Love Lucy" },
+          { "value": 1200, "clue": "Fonzie was the coolest guy on this sitcom", "answer": "Happy Days" },
+          { "value": 1600, "clue": "This sitcom followed the 4077th medical unit in the Korean War", "answer": "M*A*S*H" },
+          { "value": 2000, "clue": "\"Heeere's Johnny!\" introduced this Tonight Show host", "answer": "Johnny Carson" }
+        ]
+      },
+      {
+        "name": "Golf & Tennis",
+        "clues": [
+          { "value": 400,  "clue": "In golf, it's the number of strokes you're expected to take on a hole", "answer": "Par" },
+          { "value": 800,  "clue": "This tennis tournament is played on grass in London", "answer": "Wimbledon" },
+          { "value": 1200, "clue": "Serena Williams won many doubles titles with this sister", "answer": "Venus Williams" },
+          { "value": 1600, "clue": "Winners of this golf tournament receive a green jacket", "answer": "The Masters" },
+          { "value": 2000, "clue": "Winning all four major tennis tournaments in one year is called this", "answer": "A Grand Slam" }
+        ]
+      }
+    ]
+  },
   "final": {
     "category": "Stars",
     "clue": "This is the closest star to Earth",

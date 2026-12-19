@@ -62,6 +62,70 @@
       ]
     }
   ],
+  "double": {
+    "categories": [
+      {
+        "name": "Mythology",
+        "clues": [
+          { "value": 400,  "clue": "He was king of the Greek gods", "answer": "Zeus" },
+          { "value": 800,  "clue": "This Norse god of thunder carries a hammer", "answer": "Thor" },
+          { "value": 1200, "clue": "This Greek hero's only weak spot was his heel", "answer": "Achilles" },
+          { "value": 1600, "clue": "This Greek goddess of wisdom is the namesake of Athens", "answer": "Athena" },
+          { "value": 2000, "clue": "This winged horse sprang from the neck of Medusa", "answer": "Pegasus" }
+        ]
+      },
+      {
+        "name": "Art & Artists",
+        "clues": [
+          { "value": 400,  "clue": "Leonardo da Vinci painted this woman with a famous smile", "answer": "The Mona Lisa" },
+          { "value": 800,  "clue": "This Dutch painter of The Starry Night cut off part of his own ear", "answer": "Vincent van Gogh" },
+          { "value": 1200, "clue": "Michelangelo painted the ceiling of this Vatican chapel", "answer": "The Sistine Chapel" },
+          { "value": 1600, "clue": "He painted the melting clocks of The Persistence of Memory", "answer": "Salvador Dalí" },
+          { "value": 2000, "clue": "This Spanish artist co-founded Cubism and painted Guernica", "answer": "Pablo Picasso" }
+        ]
+      },
+      {
+        "name": "Fruits & Veggies",
+        "clues": [
+          { "value": 400,  "clue": "Popeye gets his strength from this leafy vegetable", "answer": "Spinach" },
+          { "value": 800,  "clue": "Raisins are dried versions of this fruit", "answer": "Grapes" },
+          { "value": 1200, "clue": "Botanically, this ketchup ingredient is a fruit, not a vegetable", "answer": "The tomato" },
+          { "value": 1600, "clue": "This red fruit wears its seeds on the outside", "answer": "The strawberry" },
+          { "value": 2000, "clue": "This spiky Southeast Asian fruit is famous for its terrible smell", "answer": "Durian" }
+        ]
+      },
+      {
+        "name": "Before & After",
+        "clues": [
+          { "value": 400,  "clue": "Ballpark food + where Snoopy sleeps", "answer": "Hot doghouse" },
+          { "value": 800,  "clue": "A classic American dessert + a circle graph", "answer": "Apple pie chart" },
+          { "value": 1200, "clue": "Disney's famous rodent + a device for catching rodents", "answer": "Mickey Mousetrap" },
+          { "value": 1600, "clue": "A famous singer + George Lucas's space saga", "answer": "Pop Star Wars" },
+          { "value": 2000, "clue": "He flew a kite in a thunderstorm + the 32nd president", "answer": "Benjamin Franklin Roosevelt" }
+        ]
+      },
+      {
+        "name": "Broadway",
+        "clues": [
+          { "value": 400,  "clue": "\"The hills are alive\" in this musical", "answer": "The Sound of Music" },
+          { "value": 800,  "clue": "This hip-hop musical tells the story of the Founding Father on the $10 bill", "answer": "Hamilton" },
+          { "value": 1200, "clue": "Elphaba sings \"Defying Gravity\" in this musical", "answer": "Wicked" },
+          { "value": 1600, "clue": "\"Memory\" is the big song in this musical about felines", "answer": "Cats" },
+          { "value": 2000, "clue": "Jean Valjean is the hero of this musical set in France", "answer": "Les Misérables" }
+        ]
+      },
+      {
+        "name": "Hockey",
+        "clues": [
+          { "value": 400,  "clue": "Hockey players hit this flat rubber disk", "answer": "A puck" },
+          { "value": 800,  "clue": "This player was nicknamed \"The Great One\"", "answer": "Wayne Gretzky" },
+          { "value": 1200, "clue": "Fans throw these on the ice after a player scores three goals", "answer": "Hats" },
+          { "value": 1600, "clue": "This country is considered the birthplace of modern hockey", "answer": "Canada" },
+          { "value": 2000, "clue": "The U.S. upset of the Soviet Union at the 1980 Olympics is known as this", "answer": "The Miracle on Ice" }
+        ]
+      }
+    ]
+  },
   "final": {
     "category": "World Capitals",
     "clue": "The Danube River divides this European capital into two historic halves, Buda and Pest",

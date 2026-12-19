@@ -62,6 +62,70 @@
       ]
     }
   ],
+  "double": {
+    "categories": [
+      {
+        "name": "More Christmas Movies",
+        "clues": [
+          { "value": 400,  "clue": "Tim Allen accidentally becomes Santa in this 1994 film", "answer": "The Santa Clause" },
+          { "value": 800,  "clue": "Jack Skellington discovers Christmas Town in this film", "answer": "The Nightmare Before Christmas" },
+          { "value": 1200, "clue": "Clark Griswold covers his house in 25,000 lights in this film", "answer": "National Lampoon's Christmas Vacation" },
+          { "value": 1600, "clue": "Tom Hanks voices a train conductor heading to the North Pole in this film", "answer": "The Polar Express" },
+          { "value": 2000, "clue": "Michael Caine plays Scrooge alongside Kermit the Frog in this film", "answer": "The Muppet Christmas Carol" }
+        ]
+      },
+      {
+        "name": "Holiday Sounds Alike",
+        "clues": [
+          { "value": 400,  "clue": "Name both: Santa's ride, and a word meaning \"to defeat a dragon\"", "answer": "Sleigh / slay" },
+          { "value": 800,  "clue": "Name both: Rudolph, and how a letter to Santa begins", "answer": "Deer / dear" },
+          { "value": 1200, "clue": "Name both: Santa's last name, and a cat's sharp nails", "answer": "Claus / claws" },
+          { "value": 1600, "clue": "Name both: what you do to presents, and a style of music with rhymes", "answer": "Wrap / rap" },
+          { "value": 2000, "clue": "Name both: a tree branch, and what a performer does at the end of a show", "answer": "Bough / bow" }
+        ]
+      },
+      {
+        "name": "Christmas History",
+        "clues": [
+          { "value": 400,  "clue": "The Christmas tree tradition is usually traced to this country", "answer": "Germany" },
+          { "value": 800,  "clue": "In 1843, this author published A Christmas Carol", "answer": "Charles Dickens" },
+          { "value": 1200, "clue": "Clement Clarke Moore's poem \"A Visit from St. Nicholas\" is better known by this title", "answer": "'Twas the Night Before Christmas" },
+          { "value": 1600, "clue": "The first commercial Christmas card was printed in 1843 in this country", "answer": "England" },
+          { "value": 2000, "clue": "In 1923, he became the first president to light a National Christmas Tree", "answer": "Calvin Coolidge" }
+        ]
+      },
+      {
+        "name": "Rudolph",
+        "clues": [
+          { "value": 400,  "clue": "Rudolph's nose is this color", "answer": "Red" },
+          { "value": 800,  "clue": "In the 1964 TV special, Hermey the elf dreams of becoming this", "answer": "A dentist" },
+          { "value": 1200, "clue": "Unwanted toys live on this island in the special", "answer": "The Island of Misfit Toys" },
+          { "value": 1600, "clue": "In the 1964 special, Rudolph's father is this reindeer", "answer": "Donner" },
+          { "value": 2000, "clue": "Sam the Snowman, the special's narrator, was voiced by this folk singer", "answer": "Burl Ives" }
+        ]
+      },
+      {
+        "name": "Winter Animals",
+        "clues": [
+          { "value": 400,  "clue": "This white bear lives in the Arctic", "answer": "The polar bear" },
+          { "value": 800,  "clue": "This dog breed is famous for pulling sleds", "answer": "The Siberian husky" },
+          { "value": 1200, "clue": "Both male and female reindeer grow these", "answer": "Antlers" },
+          { "value": 1600, "clue": "This red bird on many Christmas cards is the state bird of seven states", "answer": "The cardinal" },
+          { "value": 2000, "clue": "Emperor penguin dads keep their eggs warm by balancing them on these", "answer": "Their feet" }
+        ]
+      },
+      {
+        "name": "Christmas Abroad",
+        "clues": [
+          { "value": 400,  "clue": "In this country, Santa is called Babbo Natale", "answer": "Italy" },
+          { "value": 800,  "clue": "In Australia, Christmas falls in this season", "answer": "Summer" },
+          { "value": 1200, "clue": "In the Netherlands, Sinterklaas arrives from Spain on one of these", "answer": "A steamboat" },
+          { "value": 1600, "clue": "The poinsettia is native to this country", "answer": "Mexico" },
+          { "value": 2000, "clue": "In Iceland, 13 mischievous figures called these visit before Christmas", "answer": "The Yule Lads" }
+        ]
+      }
+    ]
+  },
   "final": {
     "category": "Christmas Songs",
     "clue": "Written in 1857, this song was originally titled \"One Horse Open Sleigh\"",

@@ -62,6 +62,70 @@
       ]
     }
   ],
+  "double": {
+    "categories": [
+      {
+        "name": "Christmas by the Numbers",
+        "clues": [
+          { "value": 400,  "clue": "Santa's team has this many reindeer, counting Rudolph", "answer": "Nine" },
+          { "value": 800,  "clue": "On the twelfth day, my true love sent this many drummers drumming", "answer": "Twelve" },
+          { "value": 1200, "clue": "The twelve days of Christmas begin on this date", "answer": "December 25 (Christmas Day)" },
+          { "value": 1600, "clue": "Seven of these are \"a-swimming\" in the song", "answer": "Swans" },
+          { "value": 2000, "clue": "Counting every repeat, this is the total number of gifts in \"The Twelve Days of Christmas\"", "answer": "364" }
+        ]
+      },
+      {
+        "name": "Toys & Gifts",
+        "clues": [
+          { "value": 400,  "clue": "These Danish plastic bricks snap together", "answer": "LEGO" },
+          { "value": 800,  "clue": "This Mattel fashion doll debuted in 1959", "answer": "Barbie" },
+          { "value": 1200, "clue": "This spring toy can \"walk\" down the stairs", "answer": "Slinky" },
+          { "value": 1600, "clue": "This giggling Sesame Street toy was the hit gift of 1996", "answer": "Tickle Me Elmo" },
+          { "value": 2000, "clue": "These \"adoptable\" dolls caused shopping frenzies in 1983", "answer": "Cabbage Patch Kids" }
+        ]
+      },
+      {
+        "name": "Holiday Rhyme Time",
+        "clues": [
+          { "value": 400,  "clue": "A present that cheers you up", "answer": "Gift lift" },
+          { "value": 800,  "clue": "The happiness a new plaything brings", "answer": "Toy joy" },
+          { "value": 1200, "clue": "A cheerful red holly fruit", "answer": "Merry berry" },
+          { "value": 1600, "clue": "The shine of fresh snow in the moonlight", "answer": "Snow glow" },
+          { "value": 2000, "clue": "A drink squeezed from a Christmas tree", "answer": "Spruce juice" }
+        ]
+      },
+      {
+        "name": "Christmas Trees",
+        "clues": [
+          { "value": 400,  "clue": "Since 1933, a famous Christmas tree has gone up at this New York center", "answer": "Rockefeller Center" },
+          { "value": 800,  "clue": "These shiny silver strands are draped on trees", "answer": "Tinsel" },
+          { "value": 1200, "clue": "The Douglas this is a popular Christmas tree", "answer": "Fir" },
+          { "value": 1600, "clue": "The first electric Christmas tree lights were shown in 1882 by a partner of this inventor", "answer": "Thomas Edison" },
+          { "value": 2000, "clue": "Every year Norway gives a Christmas tree to this London square", "answer": "Trafalgar Square" }
+        ]
+      },
+      {
+        "name": "Christmas Music Stars",
+        "clues": [
+          { "value": 400,  "clue": "Mariah Carey sings \"All I Want for Christmas Is\" this", "answer": "You" },
+          { "value": 800,  "clue": "This crooner was \"Dreaming of a White Christmas\"", "answer": "Bing Crosby" },
+          { "value": 1200, "clue": "Wham! gave their heart away on this holiday hit", "answer": "\"Last Christmas\"" },
+          { "value": 1600, "clue": "These singing rodents asked for a hula hoop in their 1958 Christmas song", "answer": "Alvin and the Chipmunks" },
+          { "value": 2000, "clue": "She was just 13 when she recorded \"Rockin' Around the Christmas Tree\"", "answer": "Brenda Lee" }
+        ]
+      },
+      {
+        "name": "Christmas Eats",
+        "clues": [
+          { "value": 400,  "clue": "This big bird is the centerpiece of many Christmas dinners", "answer": "Turkey" },
+          { "value": 800,  "clue": "These are \"roasting on an open fire\"", "answer": "Chestnuts" },
+          { "value": 1200, "clue": "This hot spiced wine is sold at German Christmas markets", "answer": "Glühwein (mulled wine)" },
+          { "value": 1600, "clue": "This French Christmas cake is shaped like a log", "answer": "Bûche de Noël (Yule log)" },
+          { "value": 2000, "clue": "Italian-Americans celebrate Christmas Eve with the Feast of the Seven these", "answer": "Fishes" }
+        ]
+      }
+    ]
+  },
   "final": {
     "category": "Christmas Stories",
     "clue": "In this 1843 Charles Dickens story, a miser is visited by ghosts on Christmas Eve",

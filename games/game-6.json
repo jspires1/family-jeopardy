@@ -62,6 +62,70 @@
       ]
     }
   ],
+  "double": {
+    "categories": [
+      {
+        "name": "Famous Explorers",
+        "clues": [
+          { "value": 400,  "clue": "In 1492 he \"sailed the ocean blue\"", "answer": "Christopher Columbus" },
+          { "value": 800,  "clue": "This Venetian traveled to China and met Kublai Khan", "answer": "Marco Polo" },
+          { "value": 1200, "clue": "Meriwether Lewis's partner exploring the American West", "answer": "William Clark" },
+          { "value": 1600, "clue": "His expedition was the first to sail around the world", "answer": "Ferdinand Magellan" },
+          { "value": 2000, "clue": "He led the first team to reach the South Pole, in 1911", "answer": "Roald Amundsen" }
+        ]
+      },
+      {
+        "name": "Languages",
+        "clues": [
+          { "value": 400,  "clue": "\"Hola\" means hello in this language", "answer": "Spanish" },
+          { "value": 800,  "clue": "\"Merci\" means thank you in this language", "answer": "French" },
+          { "value": 1200, "clue": "\"Danke\" means thank you in this language", "answer": "German" },
+          { "value": 1600, "clue": "This language has the most native speakers in the world", "answer": "Mandarin Chinese" },
+          { "value": 2000, "clue": "\"Mahalo\" means thank you in this language", "answer": "Hawaiian" }
+        ]
+      },
+      {
+        "name": "Trees & Plants",
+        "clues": [
+          { "value": 400,  "clue": "Acorns grow on this tree", "answer": "The oak" },
+          { "value": 800,  "clue": "Plants make food from sunlight in this process", "answer": "Photosynthesis" },
+          { "value": 1200, "clue": "These California giants are the tallest trees in the world", "answer": "Redwoods" },
+          { "value": 1600, "clue": "This carnivorous plant snaps shut on insects", "answer": "The Venus flytrap" },
+          { "value": 2000, "clue": "Bamboo is actually a type of this plant", "answer": "Grass" }
+        ]
+      },
+      {
+        "name": "Sitcoms",
+        "clues": [
+          { "value": 400,  "clue": "This animated family lives in Springfield", "answer": "The Simpsons" },
+          { "value": 800,  "clue": "Physicist Sheldon Cooper is a star of this sitcom", "answer": "The Big Bang Theory" },
+          { "value": 1200, "clue": "Phil, Claire and Jay belong to this mockumentary family", "answer": "Modern Family" },
+          { "value": 1600, "clue": "The bar in Cheers is in this city", "answer": "Boston" },
+          { "value": 2000, "clue": "Leslie Knope works for the town of Pawnee, Indiana, in this sitcom", "answer": "Parks and Recreation" }
+        ]
+      },
+      {
+        "name": "Before & After",
+        "clues": [
+          { "value": 400,  "clue": "The princess with seven dwarfs + the president's home", "answer": "Snow White House" },
+          { "value": 800,  "clue": "Frozen breaded seafood + a simple drawing of a person", "answer": "Fish stick figure" },
+          { "value": 1200, "clue": "A cozy winter drink + a classic cookie", "answer": "Hot chocolate chip cookie" },
+          { "value": 1600, "clue": "The NFL championship + a breakfast dish", "answer": "Super Bowl of cereal" },
+          { "value": 2000, "clue": "A 1939 Civil War film epic + a Dutch landmark that grinds grain", "answer": "Gone with the Windmill" }
+        ]
+      },
+      {
+        "name": "Racing",
+        "clues": [
+          { "value": 400,  "clue": "The Kentucky Derby is a race for these animals", "answer": "Horses" },
+          { "value": 800,  "clue": "This NASCAR race is called \"The Great American Race\"", "answer": "The Daytona 500" },
+          { "value": 1200, "clue": "This flag waves when the winner crosses the finish line", "answer": "The checkered flag" },
+          { "value": 1600, "clue": "Winning the Kentucky Derby, Preakness and Belmont is called this", "answer": "The Triple Crown" },
+          { "value": 2000, "clue": "This Formula 1 race winds through the streets of a tiny European country", "answer": "The Monaco Grand Prix" }
+        ]
+      }
+    ]
+  },
   "final": {
     "category": "American Documents",
     "clue": "Adopted in 1776, this document begins \"When in the Course of human events...\"",

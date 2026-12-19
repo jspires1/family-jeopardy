@@ -19,6 +19,7 @@
   #buzz.open:active { transform:scale(.97); background:#ff4a40; }
   #buzz.you { background:var(--green); font-size:9vw; }
   #buzz.other { background:#8a6d00; font-size:7vw; }
+  #buzz.early { background:#5a1a1a; color:#ffb0a8; font-size:7vw; }
   #form { display:none; flex:1; flex-direction:column; gap:12px; padding:16px; }
   #form h2 { margin:0; color:var(--gold); text-transform:uppercase; }
   #fHint, #fSaved { font-size:15px; opacity:.85; } #fSaved { color:#7dffa8; font-weight:700; }
@@ -154,7 +155,9 @@ function render(s) {
     else { b.className = 'other'; b.textContent = `${s.buzzName} is answering`; }
   }
   else if (s.phase === 'open' && locked) { b.className = 'wait'; b.textContent = 'You already tried'; }
+  else if (s.phase === 'clue' && Date.now() < earlyFlash) { b.className = 'early'; b.textContent = 'Too early! Wait for red'; }
   else if (s.phase === 'clue') { b.className = 'wait'; b.textContent = 'Listen to the clue…'; }
+  else if (s.phase === 'board' && myKey && s.control === myKey && !s.over) { b.className = 'you'; b.textContent = s.doubleNext || s.finalNext ? 'Waiting…' : '🎯 You pick the next clue!'; }
   else if (s.phase === 'fj-reveal') { b.className = 'wait'; b.textContent = 'Revealing answers…'; }
   else if (s.phase === 'final') {
     const top = [...s.ents].sort((a, b) => b.score - a.score)[0];
@@ -165,8 +168,15 @@ function render(s) {
 }
 
 // Fire on touch-down, not release, for the lowest latency.
+// Buzzing while the clue is still being read counts as early: the server locks you out for a quarter second.
+let earlyFlash = 0;
 $('buzz').addEventListener('pointerdown', e => {
   e.preventDefault();
-  if ($('buzz').className === 'open') { api.send({ t: 'buzz' }); navigator.vibrate && navigator.vibrate(40); }
+  const cls = $('buzz').className;
+  if (cls === 'open') { api.send({ t: 'buzz' }); navigator.vibrate && navigator.vibrate(40); }
+  else if (S && S.phase === 'clue') {
+    api.send({ t: 'buzz' }); navigator.vibrate && navigator.vibrate([20, 40, 20]);
+    earlyFlash = Date.now() + 600; render(S); setTimeout(() => S && render(S), 650);
+  }
 });
 </script></body></html>

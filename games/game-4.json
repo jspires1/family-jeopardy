@@ -62,6 +62,70 @@
       ]
     }
   ],
+  "double": {
+    "categories": [
+      {
+        "name": "Flags",
+        "clues": [
+          { "value": 400,  "clue": "This country's flag has a red maple leaf", "answer": "Canada" },
+          { "value": 800,  "clue": "The red circle on Japan's flag stands for this", "answer": "The sun" },
+          { "value": 1200, "clue": "The U.S. flag has this many stripes", "answer": "13" },
+          { "value": 1600, "clue": "This country's flag shows an eagle on a cactus eating a snake", "answer": "Mexico" },
+          { "value": 2000, "clue": "This Scandinavian country's flag is red with a white cross", "answer": "Denmark" }
+        ]
+      },
+      {
+        "name": "The 1900s",
+        "clues": [
+          { "value": 400,  "clue": "He gave the \"I Have a Dream\" speech in 1963", "answer": "Martin Luther King Jr." },
+          { "value": 800,  "clue": "The U.S. entered World War II after this 1941 attack", "answer": "Pearl Harbor" },
+          { "value": 1200, "clue": "The Wright brothers first flew near this North Carolina town", "answer": "Kitty Hawk" },
+          { "value": 1600, "clue": "The Great Depression began with this event in 1929", "answer": "The stock market crash" },
+          { "value": 2000, "clue": "This president's New Deal fought the Great Depression", "answer": "Franklin D. Roosevelt" }
+        ]
+      },
+      {
+        "name": "Common Bonds",
+        "clues": [
+          { "value": 400,  "clue": "Mickey, Minnie, Mighty", "answer": "Mouse (they're all ___ Mouse)" },
+          { "value": 800,  "clue": "Fire, police, train", "answer": "Station" },
+          { "value": 1200, "clue": "Pine, Christmas, family", "answer": "Tree" },
+          { "value": 1600, "clue": "Brooklyn, London, Golden Gate", "answer": "Bridge" },
+          { "value": 2000, "clue": "Rocky, Appalachian, Smoky", "answer": "Mountains" }
+        ]
+      },
+      {
+        "name": "Health & Medicine",
+        "clues": [
+          { "value": 400,  "clue": "Doctors feel this to count your heartbeats", "answer": "Your pulse" },
+          { "value": 800,  "clue": "This vitamin is called the \"sunshine vitamin\"", "answer": "Vitamin D" },
+          { "value": 1200, "clue": "Insulin is used to treat this disease", "answer": "Diabetes" },
+          { "value": 1600, "clue": "Edward Jenner developed the first vaccine, against this disease", "answer": "Smallpox" },
+          { "value": 2000, "clue": "This is the largest artery in the human body", "answer": "The aorta" }
+        ]
+      },
+      {
+        "name": "Superheroes",
+        "clues": [
+          { "value": 400,  "clue": "Peter Parker's secret identity", "answer": "Spider-Man" },
+          { "value": 800,  "clue": "Tony Stark suits up as this hero", "answer": "Iron Man" },
+          { "value": 1200, "clue": "Batman protects this city", "answer": "Gotham City" },
+          { "value": 1600, "clue": "Superman was born on this planet", "answer": "Krypton" },
+          { "value": 2000, "clue": "The Hulk is the alter ego of Dr. Bruce this", "answer": "Banner" }
+        ]
+      },
+      {
+        "name": "Board Games",
+        "clues": [
+          { "value": 400,  "clue": "In this game you can buy Boardwalk and Park Place", "answer": "Monopoly" },
+          { "value": 800,  "clue": "\"Colonel Mustard in the library with the candlestick\"", "answer": "Clue" },
+          { "value": 1200, "clue": "In chess, this piece moves in an L shape", "answer": "The knight" },
+          { "value": 1600, "clue": "In this word game, a Q tile is worth 10 points", "answer": "Scrabble" },
+          { "value": 2000, "clue": "In Monopoly, Reading, Pennsylvania, B&O and Short Line are all these", "answer": "Railroads" }
+        ]
+      }
+    ]
+  },
   "final": {
     "category": "Insect Science",
     "clue": "Butterfly and moth wings are covered in thousands of these tiny overlapping structures",

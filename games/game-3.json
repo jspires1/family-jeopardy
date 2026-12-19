@@ -62,6 +62,70 @@
       ]
     }
   ],
+  "double": {
+    "categories": [
+      {
+        "name": "Islands",
+        "clues": [
+          { "value": 400,  "clue": "Tokyo is the capital of this island nation", "answer": "Japan" },
+          { "value": 800,  "clue": "This is the largest island in the world", "answer": "Greenland" },
+          { "value": 1200, "clue": "Napoleon was born on this French island", "answer": "Corsica" },
+          { "value": 1600, "clue": "Easter Island and its giant stone heads belong to this country", "answer": "Chile" },
+          { "value": 2000, "clue": "Lemurs live in the wild only on this African island", "answer": "Madagascar" }
+        ]
+      },
+      {
+        "name": "Famous Women",
+        "clues": [
+          { "value": 400,  "clue": "In 1955 she refused to give up her seat on a Montgomery bus", "answer": "Rosa Parks" },
+          { "value": 800,  "clue": "She was the first woman to fly solo across the Atlantic", "answer": "Amelia Earhart" },
+          { "value": 1200, "clue": "This nurse was called \"The Lady with the Lamp\"", "answer": "Florence Nightingale" },
+          { "value": 1600, "clue": "She was the first woman to win a Nobel Prize", "answer": "Marie Curie" },
+          { "value": 2000, "clue": "She founded the American Red Cross", "answer": "Clara Barton" }
+        ]
+      },
+      {
+        "name": "Dinosaurs",
+        "clues": [
+          { "value": 400,  "clue": "Its name means \"tyrant lizard king\"", "answer": "Tyrannosaurus rex" },
+          { "value": 800,  "clue": "This plant-eater had three horns on its face", "answer": "Triceratops" },
+          { "value": 1200, "clue": "This dinosaur had plates on its back and spikes on its tail", "answer": "Stegosaurus" },
+          { "value": 1600, "clue": "Dinosaurs died out about this many million years ago", "answer": "66" },
+          { "value": 2000, "clue": "Scientists who study dinosaur fossils work in this field", "answer": "Paleontology" }
+        ]
+      },
+      {
+        "name": "Crossword Clues \"S\"",
+        "clues": [
+          { "value": 400,  "clue": "Frozen flakes from the sky (4 letters)", "answer": "Snow" },
+          { "value": 800,  "clue": "Opposite of north (5)", "answer": "South" },
+          { "value": 1200, "clue": "Eight-legged web spinner (6)", "answer": "Spider" },
+          { "value": 1600, "clue": "Huge desert in northern Africa (6)", "answer": "Sahara" },
+          { "value": 2000, "clue": "Egyptian statue with a lion's body and a human head (6)", "answer": "Sphinx" }
+        ]
+      },
+      {
+        "name": "Cartoons",
+        "clues": [
+          { "value": 400,  "clue": "This rabbit asks \"What's up, Doc?\"", "answer": "Bugs Bunny" },
+          { "value": 800,  "clue": "Scooby-Doo is this breed of dog", "answer": "A Great Dane" },
+          { "value": 1200, "clue": "This bear from Jellystone Park loves \"pic-a-nic baskets\"", "answer": "Yogi Bear" },
+          { "value": 1600, "clue": "The Flintstones live in this prehistoric town", "answer": "Bedrock" },
+          { "value": 2000, "clue": "Alvin and Simon's chubby chipmunk brother", "answer": "Theodore" }
+        ]
+      },
+      {
+        "name": "Cars",
+        "clues": [
+          { "value": 400,  "clue": "Henry Ford's famous early car was the Model this", "answer": "T" },
+          { "value": 800,  "clue": "Elon Musk led this electric car company", "answer": "Tesla" },
+          { "value": 1200, "clue": "The original Beetle was made by this German company", "answer": "Volkswagen" },
+          { "value": 1600, "clue": "This Italian sports car maker's logo is a prancing horse", "answer": "Ferrari" },
+          { "value": 2000, "clue": "The Indy 500 is held in this city", "answer": "Indianapolis" }
+        ]
+      }
+    ]
+  },
   "final": {
     "category": "The Beatles",
     "clue": "The cover of this 1969 Beatles album shows the band walking across a London crosswalk",
