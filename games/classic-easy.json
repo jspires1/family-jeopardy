@@ -1,0 +1,65 @@
+{
+  "title": "Family Jeopardy",
+  "categories": [
+    {
+      "name": "World Geography",
+      "clues": [
+        { "value": 200,  "clue": "This is the longest river in South America", "answer": "The Amazon" },
+        { "value": 400,  "clue": "The ancient Inca city of Machu Picchu is in this country", "answer": "Peru" },
+        { "value": 600,  "clue": "Canberra, not Sydney, is the capital of this country", "answer": "Australia" },
+        { "value": 800,  "clue": "This is the smallest country in the world by area", "answer": "Vatican City" },
+        { "value": 1000, "clue": "The Strait of Gibraltar separates Spain from this African country", "answer": "Morocco" }
+      ]
+    },
+    {
+      "name": "American History",
+      "clues": [
+        { "value": 200,  "clue": "He was the first President of the United States", "answer": "George Washington" },
+        { "value": 400,  "clue": "In 1773, colonists protested taxes by dumping this into Boston Harbor", "answer": "Tea (the Boston Tea Party)" },
+        { "value": 600,  "clue": "This president delivered the Gettysburg Address", "answer": "Abraham Lincoln" },
+        { "value": 800,  "clue": "In 1803, the U.S. doubled in size by buying this territory from France", "answer": "The Louisiana Purchase" },
+        { "value": 1000, "clue": "Before Washington, D.C., this city served as the U.S. capital from 1790 to 1800", "answer": "Philadelphia" }
+      ]
+    },
+    {
+      "name": "Science & Nature",
+      "clues": [
+        { "value": 200,  "clue": "H2O is the chemical formula for this", "answer": "Water" },
+        { "value": 400,  "clue": "This planet is nicknamed the Red Planet", "answer": "Mars" },
+        { "value": 600,  "clue": "This is the hardest natural substance on Earth", "answer": "Diamond" },
+        { "value": 800,  "clue": "This part of the cell is famously called its \"powerhouse\"", "answer": "Mitochondria" },
+        { "value": 1000, "clue": "This gas makes up about 78% of Earth's atmosphere", "answer": "Nitrogen" }
+      ]
+    },
+    {
+      "name": "Books & Authors",
+      "clues": [
+        { "value": 200,  "clue": "This boy wizard attends Hogwarts School of Witchcraft and Wizardry", "answer": "Harry Potter" },
+        { "value": 400,  "clue": "This playwright wrote \"Romeo and Juliet\"", "answer": "William Shakespeare" },
+        { "value": 600,  "clue": "\"Call me Ishmael\" is the famous first line of this novel about a whale", "answer": "Moby-Dick" },
+        { "value": 800,  "clue": "In this George Orwell novel, Big Brother is watching you", "answer": "1984" },
+        { "value": 1000, "clue": "This author created detective Sherlock Holmes", "answer": "Arthur Conan Doyle" }
+      ]
+    },
+    {
+      "name": "Movies & TV",
+      "clues": [
+        { "value": 200,  "clue": "In this Disney movie, Queen Elsa sings \"Let It Go\"", "answer": "Frozen" },
+        { "value": 400,  "clue": "The six main characters of this sitcom hang out at Central Perk", "answer": "Friends" },
+        { "value": 600,  "clue": "Jack and Rose fall in love aboard a doomed ship in this 1997 film", "answer": "Titanic" },
+        { "value": 800,  "clue": "In The Wizard of Oz, this is the name of Dorothy's dog", "answer": "Toto" },
+        { "value": 1000, "clue": "This director made Jaws, E.T. and Jurassic Park", "answer": "Steven Spielberg" }
+      ]
+    },
+    {
+      "name": "Food & Drink",
+      "clues": [
+        { "value": 200,  "clue": "Guacamole is made mainly from this fruit", "answer": "Avocado" },
+        { "value": 400,  "clue": "Sushi comes from this country", "answer": "Japan" },
+        { "value": 600,  "clue": "Hummus is made mainly from these legumes", "answer": "Chickpeas (garbanzo beans)" },
+        { "value": 800,  "clue": "This bright yellow spice gives curry much of its color", "answer": "Turmeric" },
+        { "value": 1000, "clue": "The world's most expensive spice by weight comes from the threads of a crocus flower", "answer": "Saffron" }
+      ]
+    }
+  ]
+}
