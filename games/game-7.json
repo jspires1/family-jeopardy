@@ -1,0 +1,71 @@
+{
+  "title": "Jeopardy! Game 7",
+  "categories": [
+    {
+      "name": "Food & Drink",
+      "clues": [
+        { "value": 200,  "clue": "Guacamole is made mainly from this fruit", "answer": "Avocado" },
+        { "value": 400,  "clue": "Sushi comes from this country", "answer": "Japan" },
+        { "value": 600,  "clue": "Hummus is made mainly from these legumes", "answer": "Chickpeas (garbanzo beans)" },
+        { "value": 800,  "clue": "This bright yellow spice gives curry much of its color", "answer": "Turmeric" },
+        { "value": 1000, "clue": "The world's most expensive spice by weight comes from the threads of a crocus flower", "answer": "Saffron" }
+      ]
+    },
+    {
+      "name": "Toys & Tech",
+      "clues": [
+        { "value": 200,  "clue": "\"Gotta catch 'em all!\" was the slogan of this Japanese franchise", "answer": "Pokémon" },
+        { "value": 400,  "clue": "Apple put \"1,000 songs in your pocket\" with this 2001 device", "answer": "The iPod" },
+        { "value": 600,  "clue": "This furry, owl-like talking toy was the must-have gift of 1998", "answer": "Furby" },
+        { "value": 800,  "clue": "Mark Zuckerberg launched this site from his Harvard dorm in 2004", "answer": "Facebook" },
+        { "value": 1000, "clue": "This egg-shaped keychain virtual pet from Japan needed feeding or it would die", "answer": "Tamagotchi" }
+      ]
+    },
+    {
+      "name": "Creepy Crawlies",
+      "clues": [
+        { "value": 200,  "clue": "A caterpillar turns into one of these", "answer": "A butterfly (or moth)" },
+        { "value": 400,  "clue": "This beetle lights up summer nights", "answer": "The firefly (lightning bug)" },
+        { "value": 600,  "clue": "Every insect has this many legs", "answer": "Six" },
+        { "value": 800,  "clue": "Spiders aren't insects; they belong to this group of eight-legged creatures", "answer": "Arachnids" },
+        { "value": 1000, "clue": "Monarch butterfly caterpillars eat only this plant", "answer": "Milkweed" }
+      ]
+    },
+    {
+      "name": "Name That Movie Song",
+      "clues": [
+        { "value": 200,  "clue": "\"Let It Go\"", "answer": "Frozen" },
+        { "value": 400,  "clue": "\"Hakuna Matata\"", "answer": "The Lion King" },
+        { "value": 600,  "clue": "\"You've Got a Friend in Me\"", "answer": "Toy Story" },
+        { "value": 800,  "clue": "\"How Far I'll Go\"", "answer": "Moana" },
+        { "value": 1000, "clue": "\"We Don't Talk About Bruno\"", "answer": "Encanto" }
+      ]
+    },
+    {
+      "name": "Baseball",
+      "clues": [
+        { "value": 200,  "clue": "Hitting the ball over the outfield fence is called this", "answer": "A home run" },
+        { "value": 400,  "clue": "It takes this many strikes to strike out", "answer": "Three" },
+        { "value": 600,  "clue": "Each baseball team has this many players on the field", "answer": "Nine" },
+        { "value": 800,  "clue": "\"The Bambino\" and \"The Sultan of Swat\" were nicknames of this slugger", "answer": "Babe Ruth" },
+        { "value": 1000, "clue": "Jackie Robinson broke baseball's color barrier in 1947 playing for this team", "answer": "The Brooklyn Dodgers" }
+      ]
+    },
+    {
+      "name": "Add a Letter",
+      "clues": [
+        { "value": 200,  "clue": "Add a letter to HAT to get a friendly conversation", "answer": "Chat" },
+        { "value": 400,  "clue": "Add a letter to EAR to get a large furry animal", "answer": "Bear" },
+        { "value": 600,  "clue": "Add a letter to RAIN to get something that runs on tracks", "answer": "Train" },
+        { "value": 800,  "clue": "Add a letter to PLAN to get something green that grows", "answer": "Plant" },
+        { "value": 1000, "clue": "Add a letter to LOVE to get something you wear on your hand", "answer": "Glove" }
+      ]
+    }
+  ],
+  "final": {
+    "category": "Sports Trophies",
+    "clue": "The Super Bowl winner receives the trophy named after this legendary Green Bay Packers coach",
+    "answer": "Vince Lombardi",
+    "seconds": 30
+  }
+}

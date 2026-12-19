@@ -1,0 +1,71 @@
+{
+  "title": "Jeopardy! Game 6",
+  "categories": [
+    {
+      "name": "Put Them Together",
+      "clues": [
+        { "value": 200,  "clue": "The star in our sky + a blossom", "answer": "Sunflower" },
+        { "value": 400,  "clue": "Toast spread + a pesky insect", "answer": "Butterfly" },
+        { "value": 600,  "clue": "When the sun is down + a female horse", "answer": "Nightmare" },
+        { "value": 800,  "clue": "A bee's sweet product + what orbits the Earth", "answer": "Honeymoon" },
+        { "value": 1000, "clue": "What you hear with + a wedding band", "answer": "Earring" }
+      ]
+    },
+    {
+      "name": "Planet Earth",
+      "clues": [
+        { "value": 200,  "clue": "Molten rock that flows out of a volcano", "answer": "Lava" },
+        { "value": 400,  "clue": "This is the largest ocean on Earth", "answer": "The Pacific" },
+        { "value": 600,  "clue": "This is the name for the hot center of the Earth", "answer": "The core" },
+        { "value": 800,  "clue": "This scale was famously used to measure earthquake strength", "answer": "The Richter scale" },
+        { "value": 1000, "clue": "This supercontinent broke apart about 200 million years ago", "answer": "Pangaea" }
+      ]
+    },
+    {
+      "name": "Mammals",
+      "clues": [
+        { "value": 200,  "clue": "This is the largest land animal on Earth", "answer": "The African elephant" },
+        { "value": 400,  "clue": "This is the only mammal that can truly fly", "answer": "The bat" },
+        { "value": 600,  "clue": "A group of lions is called this", "answer": "A pride" },
+        { "value": 800,  "clue": "A baby kangaroo is called this", "answer": "A joey" },
+        { "value": 1000, "clue": "The platypus and the echidna are the only mammals that do this", "answer": "Lay eggs" }
+      ]
+    },
+    {
+      "name": "Princesses",
+      "clues": [
+        { "value": 200,  "clue": "She leaves a glass slipper behind at the ball", "answer": "Cinderella" },
+        { "value": 400,  "clue": "This mermaid princess has a crab friend named Sebastian", "answer": "Ariel" },
+        { "value": 600,  "clue": "She falls into a deep sleep after pricking her finger on a spinning wheel", "answer": "Aurora (Sleeping Beauty)" },
+        { "value": 800,  "clue": "This princess has a pet tiger named Rajah", "answer": "Jasmine" },
+        { "value": 1000, "clue": "She starred in Disney's very first full-length animated film, from 1937", "answer": "Snow White" }
+      ]
+    },
+    {
+      "name": "The Olympics",
+      "clues": [
+        { "value": 200,  "clue": "The Olympic flag has this many rings", "answer": "Five" },
+        { "value": 400,  "clue": "This swimmer is the most decorated Olympian of all time", "answer": "Michael Phelps" },
+        { "value": 600,  "clue": "The ancient Olympic Games began in this country", "answer": "Greece" },
+        { "value": 800,  "clue": "Sprinter Usain Bolt represented this Caribbean country", "answer": "Jamaica" },
+        { "value": 1000, "clue": "This U.S. city will host the 2028 Summer Olympics", "answer": "Los Angeles" }
+      ]
+    },
+    {
+      "name": "Famous Faces",
+      "clues": [
+        { "value": 200,  "clue": "This basketball legend led the Chicago Bulls to six championships in the 1990s", "answer": "Michael Jordan" },
+        { "value": 400,  "clue": "\"You get a car! You get a car!\" this talk show host shouted in 2004", "answer": "Oprah Winfrey" },
+        { "value": 600,  "clue": "This golfer won the 1997 Masters at just 21 years old", "answer": "Tiger Woods" },
+        { "value": 800,  "clue": "He played Harry Potter in all eight films", "answer": "Daniel Radcliffe" },
+        { "value": 1000, "clue": "This Canadian singer's \"My Heart Will Go On\" was the theme from Titanic", "answer": "Céline Dion" }
+      ]
+    }
+  ],
+  "final": {
+    "category": "American Documents",
+    "clue": "Adopted in 1776, this document begins \"When in the Course of human events...\"",
+    "answer": "The Declaration of Independence",
+    "seconds": 30
+  }
+}

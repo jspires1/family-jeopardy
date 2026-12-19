@@ -1,0 +1,71 @@
+{
+  "title": "Jeopardy! Game 8",
+  "categories": [
+    {
+      "name": "Famous Foods",
+      "clues": [
+        { "value": 200,  "clue": "The cheesesteak is this city's signature sandwich", "answer": "Philadelphia" },
+        { "value": 400,  "clue": "Deep-dish pizza is a specialty of this city", "answer": "Chicago" },
+        { "value": 600,  "clue": "Beignets and gumbo are famous in this Louisiana city", "answer": "New Orleans" },
+        { "value": 800,  "clue": "This state grows more potatoes than any other", "answer": "Idaho" },
+        { "value": 1000, "clue": "Unlike creamy New England clam chowder, this city's version has a tomato base", "answer": "Manhattan" }
+      ]
+    },
+    {
+      "name": "Country Music",
+      "clues": [
+        { "value": 200,  "clue": "She sang \"Jolene\" and \"9 to 5\"", "answer": "Dolly Parton" },
+        { "value": 400,  "clue": "This Tennessee city is called \"Music City\"", "answer": "Nashville" },
+        { "value": 600,  "clue": "This singer was known as \"The Man in Black\"", "answer": "Johnny Cash" },
+        { "value": 800,  "clue": "He had \"Friends in Low Places\"", "answer": "Garth Brooks" },
+        { "value": 1000, "clue": "This American Idol winner sang \"Before He Cheats\"", "answer": "Carrie Underwood" }
+      ]
+    },
+    {
+      "name": "Palindromes",
+      "clues": [
+        { "value": 200,  "clue": "Another word for mother", "answer": "Mom" },
+        { "value": 400,  "clue": "12 o'clock in the daytime", "answer": "Noon" },
+        { "value": 600,  "clue": "A small boat you paddle", "answer": "Kayak" },
+        { "value": 800,  "clue": "This system finds aircraft using radio waves", "answer": "Radar" },
+        { "value": 1000, "clue": "A speedy vehicle at the Indy 500", "answer": "Racecar" }
+      ]
+    },
+    {
+      "name": "Science & Nature",
+      "clues": [
+        { "value": 200,  "clue": "H2O is the chemical formula for this", "answer": "Water" },
+        { "value": 400,  "clue": "This planet is nicknamed the Red Planet", "answer": "Mars" },
+        { "value": 600,  "clue": "This is the hardest natural substance on Earth", "answer": "Diamond" },
+        { "value": 800,  "clue": "This part of the cell is famously called its \"powerhouse\"", "answer": "Mitochondria" },
+        { "value": 1000, "clue": "This gas makes up about 78% of Earth's atmosphere", "answer": "Nitrogen" }
+      ]
+    },
+    {
+      "name": "Video Games",
+      "clues": [
+        { "value": 200,  "clue": "Nintendo's famous mustached plumber", "answer": "Mario" },
+        { "value": 400,  "clue": "Sega's speedy blue hedgehog", "answer": "Sonic" },
+        { "value": 600,  "clue": "This 2006 Nintendo console had players swinging motion controllers at their TVs", "answer": "The Wii" },
+        { "value": 800,  "clue": "This block-building game, first released in 2009, features Creepers", "answer": "Minecraft" },
+        { "value": 1000, "clue": "Master Chief is the hero of this Xbox series", "answer": "Halo" }
+      ]
+    },
+    {
+      "name": "Soccer",
+      "clues": [
+        { "value": 200,  "clue": "This is the only player allowed to use their hands", "answer": "The goalkeeper" },
+        { "value": 400,  "clue": "The referee shows this color card to send a player off", "answer": "Red" },
+        { "value": 600,  "clue": "When one player scores three goals in a game, it's called this", "answer": "A hat trick" },
+        { "value": 800,  "clue": "Lionel Messi led this country to win the 2022 World Cup", "answer": "Argentina" },
+        { "value": 1000, "clue": "This country has won the most men's World Cups, with five", "answer": "Brazil" }
+      ]
+    }
+  ],
+  "final": {
+    "category": "Theme Parks",
+    "clue": "Walt Disney World is near this Florida city",
+    "answer": "Orlando",
+    "seconds": 30
+  }
+}

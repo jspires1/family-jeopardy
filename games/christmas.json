@@ -50,7 +50,22 @@
         { "value": 800,  "clue": "This traditional British dessert is doused in brandy and set on fire", "answer": "Christmas (plum) pudding" },
         { "value": 1000, "clue": "This tall, dome-shaped Italian sweet bread with candied fruit is a Christmas staple", "answer": "Panettone" }
       ]
+    },
+    {
+      "name": "Christmas Rhyme Time",
+      "clues": [
+        { "value": 200,  "clue": "Where a Christmas pixie sits on the bookcase", "answer": "Elf shelf" },
+        { "value": 400,  "clue": "A cheerful prickly Christmas plant", "answer": "Jolly holly" },
+        { "value": 600,  "clue": "Rudolph's terror", "answer": "Deer fear" },
+        { "value": 800,  "clue": "A tiny Christmas evergreen", "answer": "Wee tree" },
+        { "value": 1000, "clue": "When Santa takes a break", "answer": "Claus pause" }
+      ]
     }
   ],
-  "final": {"category":"Christmas Songs","clue":"Written in 1857, this song was originally titled \"One Horse Open Sleigh\"","answer":"Jingle Bells","seconds":30}
+  "final": {
+    "category": "Christmas Songs",
+    "clue": "Written in 1857, this song was originally titled \"One Horse Open Sleigh\"",
+    "answer": "Jingle Bells",
+    "seconds": 30
+  }
 }

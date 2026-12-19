@@ -1,0 +1,71 @@
+{
+  "title": "Jeopardy! Game 1",
+  "categories": [
+    {
+      "name": "World Geography",
+      "clues": [
+        { "value": 200,  "clue": "This is the longest river in South America", "answer": "The Amazon" },
+        { "value": 400,  "clue": "The ancient Inca city of Machu Picchu is in this country", "answer": "Peru" },
+        { "value": 600,  "clue": "Canberra, not Sydney, is the capital of this country", "answer": "Australia" },
+        { "value": 800,  "clue": "This is the smallest country in the world by area", "answer": "Vatican City" },
+        { "value": 1000, "clue": "The Strait of Gibraltar separates Spain from this African country", "answer": "Morocco" }
+      ]
+    },
+    {
+      "name": "American History",
+      "clues": [
+        { "value": 200,  "clue": "He was the first President of the United States", "answer": "George Washington" },
+        { "value": 400,  "clue": "In 1773, colonists protested taxes by dumping this into Boston Harbor", "answer": "Tea (the Boston Tea Party)" },
+        { "value": 600,  "clue": "This president delivered the Gettysburg Address", "answer": "Abraham Lincoln" },
+        { "value": 800,  "clue": "In 1803, the U.S. doubled in size by buying this territory from France", "answer": "The Louisiana Purchase" },
+        { "value": 1000, "clue": "Before Washington, D.C., this city served as the U.S. capital from 1790 to 1800", "answer": "Philadelphia" }
+      ]
+    },
+    {
+      "name": "The Human Body",
+      "clues": [
+        { "value": 200,  "clue": "This organ pumps blood through your body", "answer": "The heart" },
+        { "value": 400,  "clue": "This is the largest organ of the human body", "answer": "The skin" },
+        { "value": 600,  "clue": "This bony structure protects your brain", "answer": "The skull" },
+        { "value": 800,  "clue": "An adult human has this many bones", "answer": "206" },
+        { "value": 1000, "clue": "The smallest bone in the body, it's in the ear and shaped like a stirrup", "answer": "The stapes (stirrup)" }
+      ]
+    },
+    {
+      "name": "At the Movies",
+      "clues": [
+        { "value": 200,  "clue": "In this 1994 Disney film, young Simba must take his place as king", "answer": "The Lion King" },
+        { "value": 400,  "clue": "This green ogre got his first movie in 2001", "answer": "Shrek" },
+        { "value": 600,  "clue": "\"Life is like a box of chocolates\" says Tom Hanks in this film", "answer": "Forrest Gump" },
+        { "value": 800,  "clue": "Keanu Reeves takes the red pill in this 1999 film", "answer": "The Matrix" },
+        { "value": 1000, "clue": "The Pirates of the Caribbean movies were based on one of these", "answer": "A Disney theme park ride" }
+      ]
+    },
+    {
+      "name": "Rock Legends",
+      "clues": [
+        { "value": 200,  "clue": "He's known as the \"King of Rock and Roll\"", "answer": "Elvis Presley" },
+        { "value": 400,  "clue": "The Beatles came from this English city", "answer": "Liverpool" },
+        { "value": 600,  "clue": "\"(I Can't Get No) Satisfaction\" was a hit for this band", "answer": "The Rolling Stones" },
+        { "value": 800,  "clue": "Freddie Mercury fronted this band, famous for \"Bohemian Rhapsody\"", "answer": "Queen" },
+        { "value": 1000, "clue": "This famous 1969 music festival took place on a farm in New York State", "answer": "Woodstock" }
+      ]
+    },
+    {
+      "name": "Before & After",
+      "clues": [
+        { "value": 200,  "clue": "An ice cream sundae with a sliced yellow fruit + a thick green soup", "answer": "Banana split pea soup" },
+        { "value": 400,  "clue": "The boy who never grows up + a breakfast flapjack", "answer": "Peter Pancake" },
+        { "value": 600,  "clue": "The boy wizard + the spinning tool used to shape clay", "answer": "Harry Potter's wheel" },
+        { "value": 800,  "clue": "The lady in New York Harbor + Philadelphia's cracked symbol of freedom", "answer": "Statue of Liberty Bell" },
+        { "value": 1000, "clue": "The 16th president + a classic toy building set", "answer": "Abraham Lincoln Logs" }
+      ]
+    }
+  ],
+  "final": {
+    "category": "Stars",
+    "clue": "This is the closest star to Earth",
+    "answer": "The Sun",
+    "seconds": 30
+  }
+}

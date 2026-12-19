@@ -1,0 +1,71 @@
+{
+  "title": "Jeopardy! Game 2",
+  "categories": [
+    {
+      "name": "State Capitals",
+      "clues": [
+        { "value": 200,  "clue": "The capital of Texas", "answer": "Austin" },
+        { "value": 400,  "clue": "The capital of California", "answer": "Sacramento" },
+        { "value": 600,  "clue": "The capital of New York", "answer": "Albany" },
+        { "value": 800,  "clue": "The capital of Florida", "answer": "Tallahassee" },
+        { "value": 1000, "clue": "The capital of Nevada", "answer": "Carson City" }
+      ]
+    },
+    {
+      "name": "Inventors",
+      "clues": [
+        { "value": 200,  "clue": "He's credited with inventing the practical light bulb", "answer": "Thomas Edison" },
+        { "value": 400,  "clue": "This scientist came up with E = mc²", "answer": "Albert Einstein" },
+        { "value": 600,  "clue": "He made the first telephone call in 1876", "answer": "Alexander Graham Bell" },
+        { "value": 800,  "clue": "These brothers made the first powered airplane flight in 1903", "answer": "The Wright brothers" },
+        { "value": 1000, "clue": "He discovered penicillin in 1928", "answer": "Alexander Fleming" }
+      ]
+    },
+    {
+      "name": "Rhyme Time",
+      "clues": [
+        { "value": 200,  "clue": "A chubby kitty", "answer": "Fat cat" },
+        { "value": 400,  "clue": "A large hog", "answer": "Big pig" },
+        { "value": 600,  "clue": "An insect's cuddle", "answer": "Bug hug" },
+        { "value": 800,  "clue": "Pleasant rodents", "answer": "Nice mice" },
+        { "value": 1000, "clue": "Strange facial hair", "answer": "Weird beard" }
+      ]
+    },
+    {
+      "name": "Ocean Life",
+      "clues": [
+        { "value": 200,  "clue": "This sea creature has eight arms", "answer": "The octopus" },
+        { "value": 400,  "clue": "Nemo is this kind of fish", "answer": "A clownfish" },
+        { "value": 600,  "clue": "This gentle giant is the largest fish in the sea", "answer": "The whale shark" },
+        { "value": 800,  "clue": "An octopus has this many hearts", "answer": "Three" },
+        { "value": 1000, "clue": "The Great Barrier Reef lies off the coast of this country", "answer": "Australia" }
+      ]
+    },
+    {
+      "name": "TV Time",
+      "clues": [
+        { "value": 200,  "clue": "This yellow Nickelodeon character lives in a pineapple under the sea", "answer": "SpongeBob SquarePants" },
+        { "value": 400,  "clue": "Jerry, Elaine, George and Kramer star in this \"show about nothing\"", "answer": "Seinfeld" },
+        { "value": 600,  "clue": "In The Office, Michael Scott manages the Scranton branch of this paper company", "answer": "Dunder Mifflin" },
+        { "value": 800,  "clue": "This British judge was famous for brutally honest critiques on American Idol", "answer": "Simon Cowell" },
+        { "value": 1000, "clue": "He hosted the original U.S. version of Who Wants to Be a Millionaire in 1999", "answer": "Regis Philbin" }
+      ]
+    },
+    {
+      "name": "Football",
+      "clues": [
+        { "value": 200,  "clue": "A touchdown is worth this many points", "answer": "Six" },
+        { "value": 400,  "clue": "The NFL's championship game", "answer": "The Super Bowl" },
+        { "value": 600,  "clue": "A football field is this many yards from goal line to goal line", "answer": "100" },
+        { "value": 800,  "clue": "Tackling the ball carrier in his own end zone scores this two-point play", "answer": "A safety" },
+        { "value": 1000, "clue": "Tom Brady won six Super Bowls with the Patriots and one with this team", "answer": "Tampa Bay Buccaneers" }
+      ]
+    }
+  ],
+  "final": {
+    "category": "World Capitals",
+    "clue": "The Danube River divides this European capital into two historic halves, Buda and Pest",
+    "answer": "Budapest",
+    "seconds": 30
+  }
+}

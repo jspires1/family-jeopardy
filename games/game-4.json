@@ -1,0 +1,71 @@
+{
+  "title": "Jeopardy! Game 4",
+  "categories": [
+    {
+      "name": "Nicknames",
+      "clues": [
+        { "value": 200,  "clue": "The Sunshine State", "answer": "Florida" },
+        { "value": 400,  "clue": "The Lone Star State", "answer": "Texas" },
+        { "value": 600,  "clue": "The Windy City", "answer": "Chicago" },
+        { "value": 800,  "clue": "The Garden State", "answer": "New Jersey" },
+        { "value": 1000, "clue": "The Bluegrass State", "answer": "Kentucky" }
+      ]
+    },
+    {
+      "name": "Sounds Alike",
+      "clues": [
+        { "value": 200,  "clue": "Name both: a grizzly, and a word meaning \"uncovered\"", "answer": "Bear / bare" },
+        { "value": 400,  "clue": "Name both: the number after seven, and what you did to dinner", "answer": "Eight / ate" },
+        { "value": 600,  "clue": "Name both: a female deer, and what bread is before it's baked", "answer": "Doe / dough" },
+        { "value": 800,  "clue": "Name both: a king's rule, and what falls from clouds", "answer": "Reign / rain" },
+        { "value": 1000, "clue": "Name both: a horse's neck hair, and a word meaning \"most important\"", "answer": "Mane / main" }
+      ]
+    },
+    {
+      "name": "Space Exploration",
+      "clues": [
+        { "value": 200,  "clue": "He was the first person to walk on the Moon", "answer": "Neil Armstrong" },
+        { "value": 400,  "clue": "The U.S. space agency, by its 4-letter abbreviation", "answer": "NASA" },
+        { "value": 600,  "clue": "In 1961, this Soviet cosmonaut became the first human in space", "answer": "Yuri Gagarin" },
+        { "value": 800,  "clue": "This famous space telescope was launched in 1990", "answer": "The Hubble Space Telescope" },
+        { "value": 1000, "clue": "Launched in 1957, this was the first artificial satellite", "answer": "Sputnik" }
+      ]
+    },
+    {
+      "name": "Birds",
+      "clues": [
+        { "value": 200,  "clue": "This flightless bird in a \"tuxedo\" lives in Antarctica", "answer": "The penguin" },
+        { "value": 400,  "clue": "This is the national bird of the United States", "answer": "The bald eagle" },
+        { "value": 600,  "clue": "This is the largest bird in the world", "answer": "The ostrich" },
+        { "value": 800,  "clue": "This tiny bird is the only one that can fly backwards", "answer": "The hummingbird" },
+        { "value": 1000, "clue": "Diving at over 200 mph, this is the fastest animal on Earth", "answer": "The peregrine falcon" }
+      ]
+    },
+    {
+      "name": "Movies & TV",
+      "clues": [
+        { "value": 200,  "clue": "In this Disney movie, Queen Elsa sings \"Let It Go\"", "answer": "Frozen" },
+        { "value": 400,  "clue": "The six main characters of this sitcom hang out at Central Perk", "answer": "Friends" },
+        { "value": 600,  "clue": "Jack and Rose fall in love aboard a doomed ship in this 1997 film", "answer": "Titanic" },
+        { "value": 800,  "clue": "In The Wizard of Oz, this is the name of Dorothy's dog", "answer": "Toto" },
+        { "value": 1000, "clue": "This director made Jaws, E.T. and Jurassic Park", "answer": "Steven Spielberg" }
+      ]
+    },
+    {
+      "name": "Basketball",
+      "clues": [
+        { "value": 200,  "clue": "A basket made from behind the arc is worth this many points", "answer": "Three" },
+        { "value": 400,  "clue": "Each team has this many players on the court", "answer": "Five" },
+        { "value": 600,  "clue": "LeBron James started his NBA career with this team", "answer": "The Cleveland Cavaliers" },
+        { "value": 800,  "clue": "This Canadian-born P.E. teacher invented basketball in 1891", "answer": "James Naismith" },
+        { "value": 1000, "clue": "Wilt Chamberlain scored this many points in a single NBA game in 1962", "answer": "100" }
+      ]
+    }
+  ],
+  "final": {
+    "category": "Insect Science",
+    "clue": "Butterfly and moth wings are covered in thousands of these tiny overlapping structures",
+    "answer": "Scales",
+    "seconds": 30
+  }
+}

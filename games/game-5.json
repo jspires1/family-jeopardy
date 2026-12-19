@@ -1,0 +1,71 @@
+{
+  "title": "Jeopardy! Game 5",
+  "categories": [
+    {
+      "name": "U.S. Geography",
+      "clues": [
+        { "value": 200,  "clue": "This is the largest U.S. state by area", "answer": "Alaska" },
+        { "value": 400,  "clue": "This is the smallest U.S. state by area", "answer": "Rhode Island" },
+        { "value": 600,  "clue": "This is the only state made up entirely of islands", "answer": "Hawaii" },
+        { "value": 800,  "clue": "Arizona, Colorado, New Mexico and this state meet at the Four Corners", "answer": "Utah" },
+        { "value": 1000, "clue": "This Alaska peak is the tallest mountain in North America", "answer": "Denali (Mount McKinley)" }
+      ]
+    },
+    {
+      "name": "Books & Authors",
+      "clues": [
+        { "value": 200,  "clue": "This boy wizard attends Hogwarts School of Witchcraft and Wizardry", "answer": "Harry Potter" },
+        { "value": 400,  "clue": "This playwright wrote \"Romeo and Juliet\"", "answer": "William Shakespeare" },
+        { "value": 600,  "clue": "\"Call me Ishmael\" is the famous first line of this novel about a whale", "answer": "Moby-Dick" },
+        { "value": 800,  "clue": "In this George Orwell novel, Big Brother is watching you", "answer": "1984" },
+        { "value": 1000, "clue": "This author created detective Sherlock Holmes", "answer": "Arthur Conan Doyle" }
+      ]
+    },
+    {
+      "name": "Element Symbols",
+      "clues": [
+        { "value": 200,  "clue": "O", "answer": "Oxygen" },
+        { "value": 400,  "clue": "Au", "answer": "Gold" },
+        { "value": 600,  "clue": "Na", "answer": "Sodium" },
+        { "value": 800,  "clue": "The lightest element, symbol H", "answer": "Hydrogen" },
+        { "value": 1000, "clue": "Pb", "answer": "Lead" }
+      ]
+    },
+    {
+      "name": "What Does It Stand For?",
+      "clues": [
+        { "value": 200,  "clue": "ASAP", "answer": "As soon as possible" },
+        { "value": 400,  "clue": "DIY", "answer": "Do it yourself" },
+        { "value": 600,  "clue": "FBI", "answer": "Federal Bureau of Investigation" },
+        { "value": 800,  "clue": "R.S.V.P. (in English, please)", "answer": "Please reply (répondez s'il vous plaît)" },
+        { "value": 1000, "clue": "SCUBA", "answer": "Self-contained underwater breathing apparatus" }
+      ]
+    },
+    {
+      "name": "Villains",
+      "clues": [
+        { "value": 200,  "clue": "This sea witch takes Ariel's voice", "answer": "Ursula" },
+        { "value": 400,  "clue": "Simba's jealous uncle in The Lion King", "answer": "Scar" },
+        { "value": 600,  "clue": "She wants a coat made of 101 Dalmatians", "answer": "Cruella de Vil" },
+        { "value": 800,  "clue": "This villain in Aladdin has a parrot named Iago", "answer": "Jafar" },
+        { "value": 1000, "clue": "This horned fairy curses baby Aurora", "answer": "Maleficent" }
+      ]
+    },
+    {
+      "name": "The '80s",
+      "clues": [
+        { "value": 200,  "clue": "This \"King of Pop\" released Thriller in 1982", "answer": "Michael Jackson" },
+        { "value": 400,  "clue": "She sang \"Material Girl\" and \"Like a Prayer\"", "answer": "Madonna" },
+        { "value": 600,  "clue": "\"Livin' on a Prayer\" was a hit for this New Jersey band", "answer": "Bon Jovi" },
+        { "value": 800,  "clue": "This band told us \"Don't Stop Believin'\" in 1981", "answer": "Journey" },
+        { "value": 1000, "clue": "This artist starred in the movie and album Purple Rain", "answer": "Prince" }
+      ]
+    }
+  ],
+  "final": {
+    "category": "TV Theme Songs",
+    "clue": "\"I'll Be There for You\" by The Rembrandts is the theme song of this sitcom",
+    "answer": "Friends",
+    "seconds": 30
+  }
+}

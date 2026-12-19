@@ -1,0 +1,71 @@
+{
+  "title": "Jeopardy! Game 3",
+  "categories": [
+    {
+      "name": "Landmarks",
+      "clues": [
+        { "value": 200,  "clue": "This gift from France stands in New York Harbor", "answer": "The Statue of Liberty" },
+        { "value": 400,  "clue": "Four presidents' faces are carved into this South Dakota mountain", "answer": "Mount Rushmore" },
+        { "value": 600,  "clue": "The Colorado River carved this Arizona wonder", "answer": "The Grand Canyon" },
+        { "value": 800,  "clue": "This orange-red suspension bridge spans the entrance to San Francisco Bay", "answer": "The Golden Gate Bridge" },
+        { "value": 1000, "clue": "Established in 1872, this was the world's first national park", "answer": "Yellowstone" }
+      ]
+    },
+    {
+      "name": "Presidents",
+      "clues": [
+        { "value": 200,  "clue": "His face is on the $5 bill and the penny", "answer": "Abraham Lincoln" },
+        { "value": 400,  "clue": "The teddy bear is named after this president", "answer": "Theodore Roosevelt" },
+        { "value": 600,  "clue": "He's the only president elected to more than two terms", "answer": "Franklin D. Roosevelt" },
+        { "value": 800,  "clue": "He was the first president to live in the White House", "answer": "John Adams" },
+        { "value": 1000, "clue": "At 43, he was the youngest person ever elected president", "answer": "John F. Kennedy" }
+      ]
+    },
+    {
+      "name": "The Planets",
+      "clues": [
+        { "value": 200,  "clue": "This planet is famous for its beautiful rings", "answer": "Saturn" },
+        { "value": 400,  "clue": "This is the largest planet in our solar system", "answer": "Jupiter" },
+        { "value": 600,  "clue": "This planet is closest to the Sun", "answer": "Mercury" },
+        { "value": 800,  "clue": "In 2006, this former ninth planet was reclassified as a dwarf planet", "answer": "Pluto" },
+        { "value": 1000, "clue": "Thanks to its thick clouds, this is the hottest planet in the solar system", "answer": "Venus" }
+      ]
+    },
+    {
+      "name": "Pixar Movies",
+      "clues": [
+        { "value": 200,  "clue": "Woody and Buzz Lightyear star in this film series", "answer": "Toy Story" },
+        { "value": 400,  "clue": "A clownfish dad crosses the ocean to find his son in this movie", "answer": "Finding Nemo" },
+        { "value": 600,  "clue": "A lonely trash-compacting robot cleans up an abandoned Earth in this movie", "answer": "WALL-E" },
+        { "value": 800,  "clue": "Remy the rat dreams of becoming a chef in Paris in this movie", "answer": "Ratatouille" },
+        { "value": 1000, "clue": "In Monsters, Inc., the city of Monstropolis is powered by this", "answer": "Children's screams (later, laughter)" }
+      ]
+    },
+    {
+      "name": "Animal Anagrams",
+      "clues": [
+        { "value": 200,  "clue": "Unscramble GOD", "answer": "Dog" },
+        { "value": 400,  "clue": "Unscramble FLOW", "answer": "Wolf" },
+        { "value": 600,  "clue": "Unscramble SHORE", "answer": "Horse" },
+        { "value": 800,  "clue": "Unscramble SNEAK", "answer": "Snake" },
+        { "value": 1000, "clue": "Unscramble HEAP LENT", "answer": "Elephant" }
+      ]
+    },
+    {
+      "name": "Hit Songs",
+      "clues": [
+        { "value": 200,  "clue": "She sang \"...Baby One More Time\" in 1998", "answer": "Britney Spears" },
+        { "value": 400,  "clue": "Justin Timberlake got his start in this boy band", "answer": "*NSYNC" },
+        { "value": 600,  "clue": "\"If you wanna be my lover\" comes from \"Wannabe\" by this British girl group", "answer": "The Spice Girls" },
+        { "value": 800,  "clue": "This Colombian singer told us \"Hips Don't Lie\"", "answer": "Shakira" },
+        { "value": 1000, "clue": "\"Smells Like Teen Spirit\" was the breakout hit for this Seattle band", "answer": "Nirvana" }
+      ]
+    }
+  ],
+  "final": {
+    "category": "The Beatles",
+    "clue": "The cover of this 1969 Beatles album shows the band walking across a London crosswalk",
+    "answer": "Abbey Road",
+    "seconds": 30
+  }
+}
