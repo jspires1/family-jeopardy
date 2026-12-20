@@ -1,0 +1,135 @@
+{
+  "title": "Sibling Showdown (the funny one)",
+  "categories": [
+    {
+      "name": "Sibling Rivalry",
+      "clues": [
+        { "value": 200,   "clue": "The first brother in the Bible, he asked, \"Am I my brother's keeper?\"", "answer": "Cain" },
+        { "value": 400,   "clue": "Wilbur won the coin toss to fly first in 1903 and crashed; three days later, this brother made the first real flight", "answer": "Orville Wright" },
+        { "value": 600,   "clue": "Peyton's little brother, who won two Super Bowls, both against Tom Brady", "answer": "Eli Manning" },
+        { "value": 800,   "clue": "Feuding brothers Liam and Noel Gallagher fought their way through this band for years", "answer": "Oasis" },
+        { "value": 1000,  "clue": "Marlon Brando told his brother \"I coulda been a contender\" in this 1954 film", "answer": "On the Waterfront" }
+      ]
+    },
+    {
+      "name": "Weird But True",
+      "clues": [
+        { "value": 200,   "clue": "A group of crows is called this, which sounds like a crime", "answer": "A murder" },
+        { "value": 400,   "clue": "This Australian animal is famous for its cube-shaped poop", "answer": "Wombat" },
+        { "value": 600,   "clue": "Scotland's official national animal is this mythical creature", "answer": "Unicorn" },
+        { "value": 800,   "clue": "In the 1830s, ketchup was sold as this", "answer": "Medicine" },
+        { "value": 1000,  "clue": "Botanically, bananas are these, but strawberries aren't", "answer": "Berries" }
+      ]
+    },
+    {
+      "name": "Dad Jokes",
+      "clues": [
+        { "value": 200,   "clue": "Why did the scarecrow win an award? He was outstanding in his ___", "answer": "Field" },
+        { "value": 400,   "clue": "What do you call a fake noodle? An ___", "answer": "Impasta" },
+        { "value": 600,   "clue": "What do you call a bear with no teeth? A ___ bear", "answer": "Gummy" },
+        { "value": 800,   "clue": "Why don't skeletons fight each other? They don't have the ___", "answer": "Guts" },
+        { "value": 1000,  "clue": "I'm reading a book about anti-gravity. It's impossible to ___", "answer": "Put down" }
+      ]
+    },
+    {
+      "name": "Happy Accidents",
+      "clues": [
+        { "value": 200,   "clue": "In 1905 an 11-year-old left soda with a stir stick outside on a freezing night and invented this", "answer": "The Popsicle" },
+        { "value": 400,   "clue": "Legend says a chef invented these, sliced paper-thin, to annoy a customer who said his fries were too thick", "answer": "Potato chips" },
+        { "value": 600,   "clue": "A melted candy bar in Percy Spencer's pocket led to this kitchen appliance", "answer": "Microwave oven" },
+        { "value": 800,   "clue": "Trying to make a super-strong glue, a 3M scientist made a weak one that became these sticky notes", "answer": "Post-it Notes" },
+        { "value": 1000,  "clue": "Fortune cookies are rarely seen in China; they were popularized in this U.S. state", "answer": "California" }
+      ]
+    },
+    {
+      "name": "Animal Weirdness",
+      "clues": [
+        { "value": 200,   "clue": "This eucalyptus-munching marsupial sleeps up to 20 hours a day", "answer": "Koala" },
+        { "value": 400,   "clue": "This bird can't fly, but it can run about 45 mph", "answer": "Ostrich" },
+        { "value": 600,   "clue": "Sea otters hold these while they sleep so they don't drift apart", "answer": "Hands" },
+        { "value": 800,   "clue": "Flamingos turn pink from eating algae and these little crustaceans", "answer": "Shrimp" },
+        { "value": 1000,  "clue": "This sea creature has three hearts and blue blood", "answer": "Octopus" }
+      ]
+    },
+    {
+      "name": "Worst Gifts Ever",
+      "clues": [
+        { "value": 200,   "clue": "The classic boring Father's Day gift you knot around your neck", "answer": "A tie" },
+        { "value": 400,   "clue": "\"Ch-ch-ch-chia!\" This clay figure grows green \"fur\"", "answer": "Chia Pet" },
+        { "value": 600,   "clue": "This dense, fruit-studded holiday loaf is the most regifted item of all time", "answer": "Fruitcake" },
+        { "value": 800,   "clue": "In \"A Christmas Story,\" the Old Man's \"major award\" is a lamp shaped like this", "answer": "A leg" },
+        { "value": 1000,  "clue": "Ralphie's dream gift, which everyone warns \"you'll shoot your eye out\"", "answer": "A Red Ryder BB gun" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Movie Plots, Explained Badly",
+        "clues": [
+          { "value": 400,   "clue": "A woman refuses to share a floating door", "answer": "Titanic" },
+          { "value": 800,   "clue": "An old man ties balloons to his house to avoid moving to a retirement home", "answer": "Up" },
+          { "value": 1200,  "clue": "A boy left home alone commits several felonies against two burglars", "answer": "Home Alone" },
+          { "value": 1600,  "clue": "A group of friends walks for three movies to drop off a piece of jewelry", "answer": "The Lord of the Rings" },
+          { "value": 2000,  "clue": "After a family tragedy, a lion cub runs away and lives on bugs with a meerkat and a warthog", "answer": "The Lion King" }
+        ]
+      },
+      {
+        "name": "Mom's Greatest Hits",
+        "clues": [
+          { "value": 400,   "clue": "\"Why? Because I said ___!\"", "answer": "So" },
+          { "value": 800,   "clue": "\"Money doesn't grow on ___\"", "answer": "Trees" },
+          { "value": 1200,  "clue": "\"If your friends jumped off a ___, would you?\"", "answer": "Bridge" },
+          { "value": 1600,  "clue": "\"Close the door! Were you born in a ___?\"", "answer": "Barn" },
+          { "value": 2000,  "clue": "\"Don't make me turn this car ___!\"", "answer": "Around" }
+        ]
+      },
+      {
+        "name": "Spoonerisms",
+        "clues": [
+          { "value": 400,   "clue": "Swap the first sounds back: \"belly jeans\"", "answer": "Jelly beans" },
+          { "value": 800,   "clue": "Swap the first sounds back: \"know your blows\"", "answer": "Blow your nose" },
+          { "value": 1200,  "clue": "Swap the first sounds back: \"fighting a liar\"", "answer": "Lighting a fire" },
+          { "value": 1600,  "clue": "Swap the first sounds back: \"tease my ears\"", "answer": "Ease my tears" },
+          { "value": 2000,  "clue": "Swap the first sounds back: \"you hissed my mystery lecture\"", "answer": "You missed my history lecture" }
+        ]
+      },
+      {
+        "name": "Weird Sports",
+        "clues": [
+          { "value": 400,   "clue": "Players sweep the ice with brooms in front of a sliding stone in this Olympic sport", "answer": "Curling" },
+          { "value": 800,   "clue": "College students really play this Harry Potter sport, running with brooms between their legs", "answer": "Quidditch (quadball)" },
+          { "value": 1200,  "clue": "Finland hosts a world championship for carrying this person on your back through an obstacle course", "answer": "Your wife" },
+          { "value": 1600,  "clue": "Every year in England, people throw themselves down Cooper's Hill chasing a wheel of this", "answer": "Cheese" },
+          { "value": 2000,  "clue": "Chessboxing alternates rounds of chess with rounds of this", "answer": "Boxing" }
+        ]
+      },
+      {
+        "name": "Mascot Madness",
+        "clues": [
+          { "value": 400,   "clue": "This insurance company's mascot is a gecko with a British accent", "answer": "Geico" },
+          { "value": 800,   "clue": "The Kool-Aid Man bursts through walls shouting these two words", "answer": "\"Oh yeah!\"" },
+          { "value": 1200,  "clue": "Charlie the Tuna always got told \"Sorry, Charlie\" by this brand", "answer": "StarKist" },
+          { "value": 1600,  "clue": "Mr. Peanut wears a top hat and this one-eyed accessory", "answer": "A monocle" },
+          { "value": 2000,  "clue": "In the '80s, this pizza chain told customers to \"Avoid the Noid\"", "answer": "Domino's" }
+        ]
+      },
+      {
+        "name": "Gross Anatomy",
+        "clues": [
+          { "value": 400,   "clue": "Your \"funny bone\" isn't a bone; it's one of these", "answer": "A nerve" },
+          { "value": 800,   "clue": "Doctors call it \"sphenopalatine ganglioneuralgia\"; you call it this", "answer": "Brain freeze" },
+          { "value": 1200,  "clue": "Belly button lint is mostly made of fibers from this", "answer": "Your clothes" },
+          { "value": 1600,  "clue": "Doctors call this sticky stuff \"cerumen\"", "answer": "Earwax" },
+          { "value": 2000,  "clue": "This clear part of your eye has no blood supply and gets oxygen straight from the air", "answer": "Cornea" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Famous Brothers",
+    "clue": "Groucho, Harpo and Chico were the best-known members of this comedy family act",
+    "answer": "The Marx Brothers",
+    "seconds": 30
+  }
+}
