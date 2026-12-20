@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 4",
+  "categories": [
+    {
+      "name": "MOUNTAINS",
+      "clues": [
+        { "value": 200,   "clue": "The highest mountain in the Alps", "answer": "Mont Blanc" },
+        { "value": 400,   "clue": "North America's highest peak was once called Mount McKinley", "answer": "Denali" },
+        { "value": 600,   "clue": "Japan's tallest mountain is this snow-capped volcano", "answer": "Mount Fuji" },
+        { "value": 800,   "clue": "Africa's highest peak rises from the plains of Tanzania", "answer": "Kilimanjaro" },
+        { "value": 1000,  "clue": "This mountain range is the traditional dividing line between Europe and Asia", "answer": "The Ural Mountains" }
+      ]
+    },
+    {
+      "name": "FILM DIRECTORS",
+      "clues": [
+        { "value": 200,   "clue": "The \"Master of Suspense\" who directed \"Psycho\"", "answer": "Alfred Hitchcock" },
+        { "value": 400,   "clue": "She directed the 2023 smash \"Barbie\"", "answer": "Greta Gerwig" },
+        { "value": 600,   "clue": "He directed \"The Godfather\" and \"Apocalypse Now\"", "answer": "Francis Ford Coppola" },
+        { "value": 800,   "clue": "He directed \"Inception\" and \"Oppenheimer\"", "answer": "Christopher Nolan" },
+        { "value": 1000,  "clue": "He directed \"2001: A Space Odyssey\" and \"The Shining\"", "answer": "Stanley Kubrick" }
+      ]
+    },
+    {
+      "name": "HIDDEN BODY PARTS",
+      "clues": [
+        { "value": 200,   "clue": "Find the body part hidden in ALLEGORY", "answer": "Leg" },
+        { "value": 400,   "clue": "Find the body part hidden in TRIBUNAL", "answer": "Rib" },
+        { "value": 600,   "clue": "Find the body part hidden in BARMAID", "answer": "Arm" },
+        { "value": 800,   "clue": "Find the body part hidden in MACHINERY", "answer": "Chin" },
+        { "value": 1000,  "clue": "Find the body part hidden in SHINTO", "answer": "Shin" }
+      ]
+    },
+    {
+      "name": "THE AMERICAN REVOLUTION",
+      "clues": [
+        { "value": 200,   "clue": "The colonists protested \"No taxation without\" this", "answer": "Representation" },
+        { "value": 400,   "clue": "Washington crossed this icy river on Christmas night, 1776", "answer": "The Delaware" },
+        { "value": 600,   "clue": "This 1777 American victory in New York convinced France to join the war", "answer": "Saratoga" },
+        { "value": 800,   "clue": "This British general surrendered at Yorktown in 1781", "answer": "Charles Cornwallis" },
+        { "value": 1000,  "clue": "He plotted to hand West Point to the British", "answer": "Benedict Arnold" }
+      ]
+    },
+    {
+      "name": "BUSINESS & INDUSTRY",
+      "clues": [
+        { "value": 200,   "clue": "This Seattle coffee giant has a two-tailed mermaid in its logo", "answer": "Starbucks" },
+        { "value": 400,   "clue": "This sportswear brand's logo is a swoosh", "answer": "Nike" },
+        { "value": 600,   "clue": "He founded Amazon in his garage in 1994", "answer": "Jeff Bezos" },
+        { "value": 800,   "clue": "This South Korean company makes the Galaxy line of phones", "answer": "Samsung" },
+        { "value": 1000,  "clue": "It's nicknamed \"the Big Board\"", "answer": "The New York Stock Exchange" }
+      ]
+    },
+    {
+      "name": "CROSSWORD CLUES \"E\"",
+      "clues": [
+        { "value": 200,   "clue": "Opposite of west (4)", "answer": "East" },
+        { "value": 400,   "clue": "Like 2, 4 or 6 (4)", "answer": "Even" },
+        { "value": 600,   "clue": "Sense of self (3)", "answer": "Ego" },
+        { "value": 800,   "clue": "Sea eagle (4)", "answer": "Erne" },
+        { "value": 1000,  "clue": "Sicily's active volcano (4)", "answer": "Etna" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "WORLD RELIGIONS",
+        "clues": [
+          { "value": 400,   "clue": "The holy book of Islam", "answer": "The Quran" },
+          { "value": 800,   "clue": "Siddhartha Gautama founded this religion", "answer": "Buddhism" },
+          { "value": 1200,  "clue": "The Golden Temple, Sikhism's holiest shrine, is in this Indian city", "answer": "Amritsar" },
+          { "value": 1600,  "clue": "The Jewish New Year", "answer": "Rosh Hashanah" },
+          { "value": 2000,  "clue": "This Hindu festival of lights is celebrated with oil lamps and fireworks", "answer": "Diwali" }
+        ]
+      },
+      {
+        "name": "POETS & POETRY",
+        "clues": [
+          { "value": 400,   "clue": "He wrote \"The Road Not Taken\"", "answer": "Robert Frost" },
+          { "value": 800,   "clue": "This Japanese poem has three lines of 5, 7 and 5 syllables", "answer": "Haiku" },
+          { "value": 1200,  "clue": "He wrote \"Leaves of Grass\"", "answer": "Walt Whitman" },
+          { "value": 1600,  "clue": "This \"Belle of Amherst\" published fewer than a dozen poems in her lifetime", "answer": "Emily Dickinson" },
+          { "value": 2000,  "clue": "He wrote \"The Waste Land\" in 1922", "answer": "T.S. Eliot" }
+        ]
+      },
+      {
+        "name": "THAT'S A TRICK QUESTION",
+        "clues": [
+          { "value": 400,   "clue": "The War of 1812 began in this year", "answer": "1812" },
+          { "value": 800,   "clue": "The White House is painted this color", "answer": "White" },
+          { "value": 1200,  "clue": "This Union general and president is buried in Grant's Tomb", "answer": "Ulysses S. Grant (and his wife)" },
+          { "value": 1600,  "clue": "Panama hats are traditionally made in this country", "answer": "Ecuador" },
+          { "value": 2000,  "clue": "The Canary Islands are named after these animals, not birds", "answer": "Dogs" }
+        ]
+      },
+      {
+        "name": "ROYALTY",
+        "clues": [
+          { "value": 400,   "clue": "He became Britain's king in 2022", "answer": "Charles III" },
+          { "value": 800,   "clue": "Henry VIII had this many wives", "answer": "6" },
+          { "value": 1200,  "clue": "He was Russia's last tsar", "answer": "Nicholas II" },
+          { "value": 1600,  "clue": "France's \"Sun King\" built the Palace of Versailles", "answer": "Louis XIV" },
+          { "value": 2000,  "clue": "This Spanish queen paid for Columbus's 1492 voyage", "answer": "Isabella I" }
+        ]
+      },
+      {
+        "name": "SPACE",
+        "clues": [
+          { "value": 400,   "clue": "In 1961 he became the first person in space", "answer": "Yuri Gagarin" },
+          { "value": 800,   "clue": "Our home galaxy", "answer": "The Milky Way" },
+          { "value": 1200,  "clue": "NASA launched this infrared successor to Hubble on Christmas Day 2021", "answer": "The James Webb Space Telescope" },
+          { "value": 1600,  "clue": "It's the closest star to our sun", "answer": "Proxima Centauri" },
+          { "value": 2000,  "clue": "Saturn's largest moon", "answer": "Titan" }
+        ]
+      },
+      {
+        "name": "AMERICAN MUSIC",
+        "clues": [
+          { "value": 400,   "clue": "This trumpeter was nicknamed \"Satchmo\"", "answer": "Louis Armstrong" },
+          { "value": 800,   "clue": "She was crowned the \"Queen of Disco\"", "answer": "Donna Summer" },
+          { "value": 1200,  "clue": "\"The Boss\" sang \"Born to Run\"", "answer": "Bruce Springsteen" },
+          { "value": 1600,  "clue": "\"Take the 'A' Train\" was this bandleader's theme song", "answer": "Duke Ellington" },
+          { "value": 2000,  "clue": "W.C. ___, the \"Father of the Blues\"", "answer": "Handy" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "AMERICAN LANDMARKS",
+    "clue": "Completed in 1884, this 555-foot marble obelisk was briefly the tallest structure on Earth",
+    "answer": "The Washington Monument",
+    "seconds": 30
+  }
+}
