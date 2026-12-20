@@ -23,7 +23,12 @@
   #buzz.early { background:#5a1a1a; color:#ffb0a8; font-size:7vw; }
   #form { display:none; flex:1; flex-direction:column; gap:12px; padding:16px; }
   #form h2 { margin:0; color:var(--gold); text-transform:uppercase; }
-  #fHint, #fSaved { font-size:15px; opacity:.85; } #fSaved { color:#7dffa8; font-weight:700; }
+  #fHint, #fSaved { font-size:15px; opacity:.85; }
+  #fScores { width:100%; max-width:360px; margin-top:6px; background:rgba(255,255,255,.08); border-radius:12px; padding:8px 12px; font-size:16px; }
+  #fScores:empty { display:none; }
+  #fScores .st { font-size:13px; opacity:.7; text-transform:uppercase; letter-spacing:.05em; margin-bottom:4px; }
+  #fScores .r { display:flex; justify-content:space-between; padding:3px 0; }
+  #fScores .me { color:#ffd84d; font-weight:800; } #fSaved { color:#7dffa8; font-weight:700; }
   .quick { display:flex; gap:8px; } .quick button { flex:1; padding:12px; border:0; border-radius:10px; font:inherit; font-weight:700; background:#3b4bd8; color:#fff; }
   [hidden] { display:none !important; }
   #rules { flex:1; overflow:auto; margin:4px 16px 16px; background:#0a1aa8; border-radius:20px; padding:16px 18px; font-size:16px; line-height:1.4; }
@@ -65,7 +70,7 @@
     <input id="fIn" autocomplete="off">
     <div class="quick" id="fQuick"></div>
     <button class="go" id="fGo">Submit</button>
-    <div id="fHint"></div><div id="fSaved"></div>
+    <div id="fHint"></div><div id="fSaved"></div><div id="fScores"></div>
   </div>
 </div>
 <script src="/common.js"></script>
@@ -124,6 +129,15 @@ function showForm(mode, cfg) {
   }
   $('fHint').textContent = cfg.hint || '';
   $('fSaved').textContent = cfg.saved || '';
+  $('fScores').innerHTML = cfg.scores || '';
+}
+// everyone's score (and who has locked a wager), so players can plan their Final Jeopardy bet
+function scoreList(s, myKey) {
+  const rows = [...s.ents].sort((a, b) => b.score - a.score).map(e => {
+    const bet = s.phase === 'fj-cat' && s.fj && s.fj.wagered.includes(e.key) ? ' ✓' : '';
+    return `<div class="r${e.key === myKey ? ' me' : ''}"><span>${esc(e.name)}${e.key === myKey ? ' (you)' : ''}${bet}</span><span>${money(e.score)}</span></div>`;
+  }).join('');
+  return `<div class="st">Scores${s.phase === 'fj-cat' ? ' · ✓ = wager locked' : ''}</div>${rows}`;
 }
 // tap your name to change it (your score and team stay the same)
 $('who').onclick = () => {
@@ -159,6 +173,7 @@ function render(s) {
       value: s.me.fjWager ?? '', hint: max > 0 ? `Wager $0 to ${money(max)}` : `You have ${money(ent ? ent.score : 0)}, so your wager is $0 — but you can still answer!`,
       quick: max > 0 ? [{ v: 0, label: '$0' }, { v: Math.round(max / 2), label: 'Half' }, { v: max, label: 'All in' }] : [{ v: 0, label: '$0' }],
       saved: s.me.fjWager !== null ? `✓ Wager locked: ${money(s.me.fjWager)} (you can change it until the clue appears)` : '',
+      scores: scoreList(s, myKey),
       msg: v => ({ t: 'fjWager', wager: v }) });
   }
   // Final Jeopardy answer
@@ -166,6 +181,7 @@ function render(s) {
     return showForm('fja', { title: 'Final Jeopardy', text: s.fj.clue, placeholder: 'Your answer', button: 'Submit answer',
       value: s.me.fjAnswer ?? '', hint: `Your wager: ${money(s.me.fjWager || 0)}`,
       saved: s.me.fjAnswer !== null ? `✓ Answer saved: "${s.me.fjAnswer}" (you can change it until time's up)` : '',
+      scores: scoreList(s, myKey),
       msg: v => ({ t: 'fjAnswer', answer: v }) });
   }
   hideForm();
