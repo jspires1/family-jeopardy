@@ -4,61 +4,61 @@
     {
       "name": "World Geography",
       "clues": [
-        { "value": 200,  "clue": "This is the largest country in South America", "answer": "Brazil" },
-        { "value": 400,  "clue": "Mount Everest sits on the border of Nepal and this country", "answer": "China (Tibet)" },
-        { "value": 600,  "clue": "The Danube River empties into this sea", "answer": "The Black Sea" },
-        { "value": 800,  "clue": "The ancient trading city of Timbuktu is in this African country", "answer": "Mali" },
-        { "value": 1000, "clue": "This small country is completely surrounded by South Africa", "answer": "Lesotho" }
+        { "value": 200,  "clue": "The Strait of Gibraltar separates Spain from this African country", "answer": "Morocco" },
+        { "value": 400,  "clue": "This river flows through Vienna, Budapest and Belgrade", "answer": "The Danube" },
+        { "value": 600,  "clue": "This Himalayan nation has the only national flag that isn't a rectangle", "answer": "Nepal" },
+        { "value": 800,  "clue": "Victoria Falls lies on the border of Zambia and this country", "answer": "Zimbabwe" },
+        { "value": 1000, "clue": "This capital city was built from scratch as a compromise between Sydney and Melbourne", "answer": "Canberra" }
       ]
     },
     {
       "name": "American History",
       "clues": [
-        { "value": 200,  "clue": "This Founding Father famously flew a kite in a thunderstorm", "answer": "Benjamin Franklin" },
-        { "value": 400,  "clue": "This president sent Lewis and Clark to explore the West", "answer": "Thomas Jefferson" },
-        { "value": 600,  "clue": "An 1848 discovery of this at Sutter's Mill set off a rush to California", "answer": "Gold" },
-        { "value": 800,  "clue": "In 1607, the first permanent English settlement in America was founded here", "answer": "Jamestown" },
-        { "value": 1000, "clue": "This amendment, ratified in 1920, gave women the right to vote", "answer": "The 19th Amendment" }
+        { "value": 200,  "clue": "The Liberty Bell hangs in this city", "answer": "Philadelphia" },
+        { "value": 400,  "clue": "In 1773, colonists dumped 342 chests of tea into this city's harbor", "answer": "Boston" },
+        { "value": 600,  "clue": "Custer's Last Stand at the Little Bighorn took place in this present-day state", "answer": "Montana" },
+        { "value": 800,  "clue": "This 1803 deal with France doubled the size of the United States", "answer": "The Louisiana Purchase" },
+        { "value": 1000, "clue": "This Union general's 1864 \"March to the Sea\" ended at Savannah", "answer": "William Tecumseh Sherman" }
       ]
     },
     {
-      "name": "The Human Body",
+      "name": "Science",
       "clues": [
-        { "value": 200,  "clue": "These two bean-shaped organs filter your blood", "answer": "The kidneys" },
-        { "value": 400,  "clue": "It's the medical name for the kneecap", "answer": "The patella" },
-        { "value": 600,  "clue": "The longest bone in your body, it's in your thigh", "answer": "The femur" },
-        { "value": 800,  "clue": "These blood cells help fight infections", "answer": "White blood cells" },
-        { "value": 1000, "clue": "This butterfly-shaped gland in your neck controls your metabolism", "answer": "The thyroid" }
+        { "value": 200,  "clue": "The chemical symbol Au stands for this metal", "answer": "Gold" },
+        { "value": 400,  "clue": "It's known as the \"powerhouse of the cell\"", "answer": "Mitochondria" },
+        { "value": 600,  "clue": "This gas makes up about 78% of the air we breathe", "answer": "Nitrogen" },
+        { "value": 800,  "clue": "It's the lightest element and the most common in the universe", "answer": "Hydrogen" },
+        { "value": 1000, "clue": "Electrical resistance is measured in this unit, named for a German physicist", "answer": "Ohm" }
       ]
     },
     {
       "name": "At the Movies",
       "clues": [
-        { "value": 200,  "clue": "Dorothy follows the yellow brick road in this 1939 film", "answer": "The Wizard of Oz" },
-        { "value": 400,  "clue": "This 1997 film won 11 Oscars, tying the record set by \"Ben-Hur\"", "answer": "Titanic" },
-        { "value": 600,  "clue": "In \"Back to the Future,\" Marty McFly travels back to this year", "answer": "1955" },
-        { "value": 800,  "clue": "He directed \"Jaws,\" \"E.T.\" and \"Jurassic Park\"", "answer": "Steven Spielberg" },
-        { "value": 1000, "clue": "\"Rosebud\" is the dying word of the title character in this 1941 classic", "answer": "Citizen Kane" }
+        { "value": 200,  "clue": "In this 1994 film, a man on a bench says life is like a box of chocolates", "answer": "Forrest Gump" },
+        { "value": 400,  "clue": "He directed \"Pulp Fiction\" and \"Kill Bill\"", "answer": "Quentin Tarantino" },
+        { "value": 600,  "clue": "In 2020, this South Korean film became the first non-English-language Best Picture winner", "answer": "Parasite" },
+        { "value": 800,  "clue": "\"Rosebud\" turns out to be a sled in this 1941 classic", "answer": "Citizen Kane" },
+        { "value": 1000, "clue": "Quint's shark-hunting boat in \"Jaws\"", "answer": "The Orca" }
       ]
     },
     {
       "name": "Rock Legends",
       "clues": [
-        { "value": 200,  "clue": "This band recorded \"Hey Jude\" and \"Let It Be\"", "answer": "The Beatles" },
-        { "value": 400,  "clue": "This \"Purple Rain\" singer came from Minneapolis", "answer": "Prince" },
-        { "value": 600,  "clue": "Led Zeppelin's most famous song is about a lady who's buying one of these", "answer": "A stairway to heaven" },
-        { "value": 800,  "clue": "Mick Jagger and Keith Richards have led this band since 1962", "answer": "The Rolling Stones" },
-        { "value": 1000, "clue": "This guitarist famously played \"The Star-Spangled Banner\" at Woodstock", "answer": "Jimi Hendrix" }
+        { "value": 200,  "clue": "He played \"Purple Haze\" and set his guitar on fire at Monterey", "answer": "Jimi Hendrix" },
+        { "value": 400,  "clue": "Freddie Mercury fronted this band", "answer": "Queen" },
+        { "value": 600,  "clue": "This band's \"The Dark Side of the Moon\" spent over 900 weeks on the Billboard album chart", "answer": "Pink Floyd" },
+        { "value": 800,  "clue": "Mick Jagger's longtime Rolling Stones songwriting partner", "answer": "Keith Richards" },
+        { "value": 1000, "clue": "Led Zeppelin's lead singer", "answer": "Robert Plant" }
       ]
     },
     {
       "name": "Before & After",
       "clues": [
-        { "value": 200,  "clue": "A classic lunchbox sandwich + an Easter candy", "answer": "Peanut butter and jelly beans" },
-        { "value": 400,  "clue": "A ballpark sausage in a bun + Snoopy's red home", "answer": "Hot doghouse" },
-        { "value": 600,  "clue": "The home of Mount Rushmore + the young star of \"Charlotte's Web\" (2006)", "answer": "South Dakota Fanning" },
-        { "value": 800,  "clue": "A San Francisco landmark + a 1957 WWII movie about building a bridge", "answer": "Golden Gate Bridge on the River Kwai" },
-        { "value": 1000, "clue": "The first president + the author of \"The Legend of Sleepy Hollow\"", "answer": "George Washington Irving" }
+        { "value": 200,  "clue": "A sandwich spread that stings swimmers", "answer": "Peanut butter and jellyfish" },
+        { "value": 400,  "clue": "The 16th president who's also a toy for building cabins", "answer": "Abraham Lincoln Logs" },
+        { "value": 600,  "clue": "A late-night sketch show that's also a Roger Moore Bond film", "answer": "Saturday Night Live and Let Die" },
+        { "value": 800,  "clue": "George Lucas's space saga that turns into a 15th-century English civil conflict", "answer": "Star Wars of the Roses" },
+        { "value": 1000, "clue": "San Francisco's famous span that keeps a diary about her love life", "answer": "Golden Gate Bridget Jones" }
       ]
     }
   ],
@@ -67,69 +67,69 @@
       {
         "name": "World History",
         "clues": [
-          { "value": 400,  "clue": "This Egyptian queen joined forces with Mark Antony", "answer": "Cleopatra" },
-          { "value": 800,  "clue": "The Black Death of the 1300s was spread largely by fleas on these animals", "answer": "Rats" },
-          { "value": 1200, "clue": "This 1066 battle made William the Conqueror king of England", "answer": "The Battle of Hastings" },
-          { "value": 1600, "clue": "This Russian royal family's rule ended with Czar Nicholas II", "answer": "The Romanovs" },
-          { "value": 2000, "clue": "This general from Carthage crossed the Alps with elephants", "answer": "Hannibal" }
+          { "value": 400,  "clue": "Napoleon met his final defeat at this Belgian battle in 1815", "answer": "Waterloo" },
+          { "value": 800,  "clue": "The Rosetta Stone helped scholars finally read these", "answer": "Egyptian hieroglyphs" },
+          { "value": 1200, "clue": "This English king was forced to seal the Magna Carta in 1215", "answer": "King John" },
+          { "value": 1600, "clue": "Tenochtitlan was the capital of this empire", "answer": "The Aztec Empire" },
+          { "value": 2000, "clue": "The Peace of Westphalia in 1648 ended this long European war", "answer": "The Thirty Years' War" }
         ]
       },
       {
         "name": "Literature",
         "clues": [
-          { "value": 400,  "clue": "Holden Caulfield narrates this J.D. Salinger novel", "answer": "The Catcher in the Rye" },
-          { "value": 800,  "clue": "Big Brother is watching in this George Orwell novel", "answer": "1984" },
-          { "value": 1200, "clue": "Captain Ahab hunts this white whale", "answer": "Moby-Dick" },
-          { "value": 1600, "clue": "Elizabeth Bennet and Mr. Darcy are the couple in this Jane Austen novel", "answer": "Pride and Prejudice" },
-          { "value": 2000, "clue": "This Russian author wrote \"War and Peace\"", "answer": "Leo Tolstoy" }
+          { "value": 400,  "clue": "He wrote \"1984\" and \"Animal Farm\"", "answer": "George Orwell" },
+          { "value": 800,  "clue": "Captain Ahab is obsessed with hunting this", "answer": "Moby-Dick" },
+          { "value": 1200, "clue": "He narrates \"The Great Gatsby\"", "answer": "Nick Carraway" },
+          { "value": 1600, "clue": "This Brontë sister wrote \"Wuthering Heights\"", "answer": "Emily Brontë" },
+          { "value": 2000, "clue": "This Russian wrote \"Crime and Punishment\"", "answer": "Fyodor Dostoevsky" }
         ]
       },
       {
         "name": "Rhyme Time",
         "clues": [
-          { "value": 400,  "clue": "A very large hog", "answer": "Big pig" },
-          { "value": 800,  "clue": "A noisy group of people", "answer": "Loud crowd" },
-          { "value": 1200, "clue": "Strange facial hair", "answer": "Weird beard" },
-          { "value": 1600, "clue": "A soaking-wet puppy", "answer": "Soggy doggy" },
-          { "value": 2000, "clue": "A fake piece of lunch meat", "answer": "Phony baloney" }
+          { "value": 400,  "clue": "A flock of geeks", "answer": "Nerd herd" },
+          { "value": 800,  "clue": "A phony serpent", "answer": "Fake snake" },
+          { "value": 1200, "clue": "A lazy Himalayan ox", "answer": "Slack yak" },
+          { "value": 1600, "clue": "A dull-colored crustacean", "answer": "Drab crab" },
+          { "value": 2000, "clue": "A first-rate felony", "answer": "Prime crime" }
         ]
       },
       {
         "name": "Weather",
         "clues": [
-          { "value": 400,  "clue": "It's a mix of rain and snow, or rain that freezes as it falls", "answer": "Sleet" },
-          { "value": 800,  "clue": "This calm center of a hurricane", "answer": "The eye" },
-          { "value": 1200, "clue": "This instrument measures air pressure", "answer": "A barometer" },
-          { "value": 1600, "clue": "This Pacific Ocean warming pattern's name is Spanish for \"the boy\"", "answer": "El Niño" },
-          { "value": 2000, "clue": "Tornadoes are rated on this scale from EF0 to EF5", "answer": "The (Enhanced) Fujita scale" }
+          { "value": 400,  "clue": "The calm center of a hurricane", "answer": "The eye" },
+          { "value": 800,  "clue": "San Francisco's famous fog has this human first name, and its own social media accounts", "answer": "Karl" },
+          { "value": 1200, "clue": "Drought and dust storms in the 1930s turned the Great Plains into this", "answer": "The Dust Bowl" },
+          { "value": 1600, "clue": "Tornadoes are rated from EF0 to EF5 on this scale", "answer": "The (Enhanced) Fujita scale" },
+          { "value": 2000, "clue": "This Pacific warming pattern's Spanish name means \"the little boy\"", "answer": "El Niño" }
         ]
       },
       {
         "name": "Classic TV",
         "clues": [
-          { "value": 400,  "clue": "Andy, Opie and Barney lived in Mayberry on this show", "answer": "The Andy Griffith Show" },
-          { "value": 800,  "clue": "Seven castaways were stranded on this sitcom's island", "answer": "Gilligan's Island" },
-          { "value": 1200, "clue": "Jed Clampett struck oil and moved his family to California on this show", "answer": "The Beverly Hillbillies" },
-          { "value": 1600, "clue": "Archie Bunker was the cranky star of this 1970s sitcom", "answer": "All in the Family" },
-          { "value": 2000, "clue": "Rod Serling hosted this eerie anthology series", "answer": "The Twilight Zone" }
+          { "value": 400,  "clue": "This Boston bar is where \"everybody knows your name\"", "answer": "Cheers" },
+          { "value": 800,  "clue": "Tim \"the Tool Man\" Taylor hosted \"Tool Time\" on this sitcom", "answer": "Home Improvement" },
+          { "value": 1200, "clue": "The Fonz jumped the shark on this show", "answer": "Happy Days" },
+          { "value": 1600, "clue": "Danny Tanner raised three daughters in San Francisco on this sitcom", "answer": "Full House" },
+          { "value": 2000, "clue": "\"Who killed\" her was the big question on \"Twin Peaks\"", "answer": "Laura Palmer" }
         ]
       },
       {
         "name": "Golf & Tennis",
         "clues": [
-          { "value": 400,  "clue": "In tennis, a score of zero is called this", "answer": "Love" },
-          { "value": 800,  "clue": "In golf, it's one stroke under par on a hole", "answer": "A birdie" },
-          { "value": 1200, "clue": "This Swiss star won a record 8 Wimbledon men's singles titles", "answer": "Roger Federer" },
-          { "value": 1600, "clue": "It's Tiger Woods's real first name", "answer": "Eldrick" },
-          { "value": 2000, "clue": "The U.S. Open tennis tournament is played in this New York City borough", "answer": "Queens" }
+          { "value": 400,  "clue": "The winner of the Masters gets a jacket of this color", "answer": "Green" },
+          { "value": 800,  "clue": "This tennis Grand Slam is played on red clay", "answer": "The French Open" },
+          { "value": 1200, "clue": "In tennis, this word means the score is tied at 40-40", "answer": "Deuce" },
+          { "value": 1600, "clue": "Finishing a golf hole one stroke under par", "answer": "Birdie" },
+          { "value": 2000, "clue": "This golfer won a record 18 major championships", "answer": "Jack Nicklaus" }
         ]
       }
     ]
   },
   "final": {
-    "category": "Stars",
-    "clue": "This red supergiant star marks the shoulder of Orion",
-    "answer": "Betelgeuse",
+    "category": "The Elements",
+    "clue": "This element, named for the Greek word for the sun, was discovered in sunlight before it was found on Earth",
+    "answer": "Helium",
     "seconds": 30
   }
 }

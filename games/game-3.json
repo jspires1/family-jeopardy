@@ -4,21 +4,21 @@
     {
       "name": "Landmarks",
       "clues": [
-        { "value": 200,  "clue": "This Paris tower was built for the 1889 World's Fair", "answer": "The Eiffel Tower" },
-        { "value": 400,  "clue": "Gladiators fought in this ancient arena in Rome", "answer": "The Colosseum" },
-        { "value": 600,  "clue": "This temple complex in Cambodia appears on the country's flag", "answer": "Angkor Wat" },
-        { "value": 800,  "clue": "This ancient city in Jordan was carved into rose-colored cliffs", "answer": "Petra" },
-        { "value": 1000, "clue": "Nearly 1,000 giant stone heads called moai stand on this island", "answer": "Easter Island" }
+        { "value": 200,  "clue": "The Great Pyramids stand just outside this city", "answer": "Cairo" },
+        { "value": 400,  "clue": "The Christ the Redeemer statue overlooks this city", "answer": "Rio de Janeiro" },
+        { "value": 600,  "clue": "The temple complex of Angkor Wat is in this country", "answer": "Cambodia" },
+        { "value": 800,  "clue": "The ancient city of Petra was carved into rock cliffs in this country", "answer": "Jordan" },
+        { "value": 1000, "clue": "Antoni Gaudí's still-unfinished basilica in Barcelona", "answer": "Sagrada Família" }
       ]
     },
     {
       "name": "Presidents",
       "clues": [
-        { "value": 200,  "clue": "Before becoming president, he led the Rough Riders", "answer": "Theodore Roosevelt" },
-        { "value": 400,  "clue": "He was the only president elected to more than two terms", "answer": "Franklin D. Roosevelt" },
-        { "value": 600,  "clue": "This president had been a peanut farmer in Georgia", "answer": "Jimmy Carter" },
-        { "value": 800,  "clue": "He's the only president to resign from office", "answer": "Richard Nixon" },
-        { "value": 1000, "clue": "In the 1800s, he became the first president to serve two non-consecutive terms", "answer": "Grover Cleveland" }
+        { "value": 200,  "clue": "He's on the $5 bill", "answer": "Abraham Lincoln" },
+        { "value": 400,  "clue": "He was the first president to serve two non-consecutive terms", "answer": "Grover Cleveland" },
+        { "value": 600,  "clue": "At 42, he became the youngest president ever after McKinley was shot", "answer": "Theodore Roosevelt" },
+        { "value": 800,  "clue": "He's known as the \"Father of the Constitution\"", "answer": "James Madison" },
+        { "value": 1000, "clue": "He died just 31 days after taking office", "answer": "William Henry Harrison" }
       ]
     },
     {
@@ -34,31 +34,31 @@
     {
       "name": "Pixar Movies",
       "clues": [
-        { "value": 200,  "clue": "A rat dreams of becoming a chef in Paris in this film", "answer": "Ratatouille" },
-        { "value": 400,  "clue": "A trash-compacting robot falls in love in this film", "answer": "WALL-E" },
-        { "value": 600,  "clue": "Carl ties thousands of balloons to his house in this film", "answer": "Up" },
-        { "value": 800,  "clue": "Joy, Sadness and Anger live inside a girl's head in this film", "answer": "Inside Out" },
-        { "value": 1000, "clue": "An ant named Flik is the hero of this 1998 film", "answer": "A Bug's Life" }
+        { "value": 200,  "clue": "In this film a rat named Remy becomes a chef in Paris", "answer": "Ratatouille" },
+        { "value": 400,  "clue": "This lonely robot is left behind to clean up a trashed Earth", "answer": "WALL-E" },
+        { "value": 600,  "clue": "Pixar's first feature film, released in 1995", "answer": "Toy Story" },
+        { "value": 800,  "clue": "Joy, Sadness, Anger, Fear and Disgust live inside a girl's head in this film", "answer": "Inside Out" },
+        { "value": 1000, "clue": "Miguel visits the Land of the Dead during Día de Muertos in this film", "answer": "Coco" }
       ]
     },
     {
       "name": "Animal Anagrams",
       "clues": [
-        { "value": 200,  "clue": "Rearrange LOW to get this wise bird", "answer": "Owl" },
-        { "value": 400,  "clue": "Rearrange BRAZE to get this striped animal", "answer": "Zebra" },
-        { "value": 600,  "clue": "Rearrange NAILS to get this slow crawler", "answer": "Snail" },
-        { "value": 800,  "clue": "Rearrange DANGER to get this male goose", "answer": "Gander" },
-        { "value": 1000, "clue": "Rearrange THRONE to get this stinging insect", "answer": "Hornet" }
+        { "value": 200,  "clue": "Unscramble ACT", "answer": "Cat" },
+        { "value": 400,  "clue": "Unscramble LOIN", "answer": "Lion" },
+        { "value": 600,  "clue": "Unscramble NAILS", "answer": "Snail" },
+        { "value": 800,  "clue": "Unscramble STEAK", "answer": "Skate" },
+        { "value": 1000, "clue": "Unscramble DREAD", "answer": "Adder" }
       ]
     },
     {
       "name": "Hit Songs",
       "clues": [
-        { "value": 200,  "clue": "Michael Jackson sang that this girl \"is not my lover\"", "answer": "Billie Jean" },
-        { "value": 400,  "clue": "Pharrell Williams' 2013 song from \"Despicable Me 2\"", "answer": "\"Happy\"" },
-        { "value": 600,  "clue": "Queen's stadium anthem: \"We will, we will\" do this", "answer": "Rock you" },
-        { "value": 800,  "clue": "This group from Sweden had a 1976 hit with \"Dancing Queen\"", "answer": "ABBA" },
-        { "value": 1000, "clue": "This band had a 1982 hit with \"Africa\"", "answer": "Toto" }
+        { "value": 200,  "clue": "Pharrell's 2013 hit from \"Despicable Me 2\"", "answer": "\"Happy\"" },
+        { "value": 400,  "clue": "Mark Ronson and Bruno Mars had a funky 2015 hit with this", "answer": "\"Uptown Funk\"" },
+        { "value": 600,  "clue": "Luis Fonsi and Daddy Yankee's 2017 Spanish-language smash", "answer": "\"Despacito\"" },
+        { "value": 800,  "clue": "Adele's 2015 comeback single was this one-word greeting", "answer": "\"Hello\"" },
+        { "value": 1000, "clue": "Lil Nas X's country-rap hit spent a record 19 weeks at No. 1", "answer": "\"Old Town Road\"" }
       ]
     }
   ],
@@ -67,69 +67,69 @@
       {
         "name": "Islands",
         "clues": [
-          { "value": 400,  "clue": "It's the world's largest island", "answer": "Greenland" },
-          { "value": 800,  "clue": "Honolulu is on this Hawaiian island", "answer": "Oahu" },
-          { "value": 1200, "clue": "Lemurs live in the wild only on this island off Africa", "answer": "Madagascar" },
-          { "value": 1600, "clue": "This is the largest island in the Mediterranean Sea", "answer": "Sicily" },
-          { "value": 2000, "clue": "Napoleon was born on this French island", "answer": "Corsica" }
+          { "value": 400,  "clue": "The world's largest island", "answer": "Greenland" },
+          { "value": 800,  "clue": "This island nation off India was once called Ceylon", "answer": "Sri Lanka" },
+          { "value": 1200, "clue": "Napoleon was born on this Mediterranean island", "answer": "Corsica" },
+          { "value": 1600, "clue": "Giant stone heads called moai stand on this Pacific island", "answer": "Easter Island" },
+          { "value": 2000, "clue": "Haiti and the Dominican Republic share this island", "answer": "Hispaniola" }
         ]
       },
       {
         "name": "Famous Women",
         "clues": [
-          { "value": 400,  "clue": "She refused to give up her bus seat in Montgomery, Alabama in 1955", "answer": "Rosa Parks" },
-          { "value": 800,  "clue": "She was the first woman to win a Nobel Prize", "answer": "Marie Curie" },
-          { "value": 1200, "clue": "This pilot disappeared over the Pacific in 1937", "answer": "Amelia Earhart" },
-          { "value": 1600, "clue": "This nurse was called \"The Lady with the Lamp\"", "answer": "Florence Nightingale" },
-          { "value": 2000, "clue": "Nicknamed \"The Iron Lady,\" she was Britain's first female prime minister", "answer": "Margaret Thatcher" }
+          { "value": 400,  "clue": "She was the first woman to win a Nobel Prize, and the first person to win two", "answer": "Marie Curie" },
+          { "value": 800,  "clue": "In 1932 she became the first woman to fly solo across the Atlantic", "answer": "Amelia Earhart" },
+          { "value": 1200, "clue": "The nurse called \"The Lady with the Lamp\"", "answer": "Florence Nightingale" },
+          { "value": 1600, "clue": "She escaped slavery and led others to freedom on the Underground Railroad", "answer": "Harriet Tubman" },
+          { "value": 2000, "clue": "This mathematician, Lord Byron's daughter, is called the first computer programmer", "answer": "Ada Lovelace" }
         ]
       },
       {
         "name": "Dinosaurs",
         "clues": [
-          { "value": 400,  "clue": "This dinosaur had three horns and a bony frill", "answer": "Triceratops" },
-          { "value": 800,  "clue": "This dinosaur had plates down its back and a spiked tail", "answer": "Stegosaurus" },
-          { "value": 1200, "clue": "Scientists who study fossils are called this", "answer": "Paleontologists" },
-          { "value": 1600, "clue": "Many scientists think one of these hitting Mexico's Yucatán wiped out the dinosaurs", "answer": "An asteroid" },
-          { "value": 2000, "clue": "The Triassic, the Jurassic and this were the three periods of the dinosaurs", "answer": "The Cretaceous" }
+          { "value": 400,  "clue": "Its name means \"tyrant lizard king\"", "answer": "Tyrannosaurus rex" },
+          { "value": 800,  "clue": "This plant-eater had three horns and a bony frill", "answer": "Triceratops" },
+          { "value": 1200, "clue": "The age of dinosaurs ended with an asteroid strike at the end of this period", "answer": "The Cretaceous" },
+          { "value": 1600, "clue": "This dinosaur had plates on its back and a spiked tail", "answer": "Stegosaurus" },
+          { "value": 2000, "clue": "The asteroid crater linked to the dinosaurs' extinction is in Mexico and has this name", "answer": "Chicxulub" }
         ]
       },
       {
         "name": "Crossword Clues \"S\"",
         "clues": [
-          { "value": 400,  "clue": "Wiggly reptile (5)", "answer": "Snake" },
-          { "value": 800,  "clue": "Cold-weather neck wrap (5)", "answer": "Scarf" },
-          { "value": 1200, "clue": "Hermit crab's home (5)", "answer": "Shell" },
-          { "value": 1600, "clue": "Underwater boat (9)", "answer": "Submarine" },
-          { "value": 2000, "clue": "Ruler of the Ottoman Empire (6)", "answer": "Sultan" }
+          { "value": 400,  "clue": "A fish, or the bottom of a shoe (4)", "answer": "Sole" },
+          { "value": 800,  "clue": "A pig's pen (3)", "answer": "Sty" },
+          { "value": 1200, "clue": "Japanese wrestling (4)", "answer": "Sumo" },
+          { "value": 1600, "clue": "Egypt's Anwar, a Nobel Peace Prize winner (5)", "answer": "Sadat" },
+          { "value": 2000, "clue": "Tennis champ Monica (5)", "answer": "Seles" }
         ]
       },
       {
         "name": "Cartoons",
         "clues": [
-          { "value": 400,  "clue": "Bugs Bunny asks, \"What's up,\" this?", "answer": "Doc" },
-          { "value": 800,  "clue": "SpongeBob lives in this underwater town", "answer": "Bikini Bottom" },
-          { "value": 1200, "clue": "He's Scooby-Doo's best buddy", "answer": "Shaggy" },
-          { "value": 1600, "clue": "This bear stole \"pic-a-nic\" baskets in Jellystone Park", "answer": "Yogi Bear" },
-          { "value": 2000, "clue": "This Looney Tunes duo is always chasing each other in the desert", "answer": "Wile E. Coyote and the Road Runner" }
+          { "value": 400,  "clue": "SpongeBob lives in a pineapple in this undersea town", "answer": "Bikini Bottom" },
+          { "value": 800,  "clue": "Mad scientist Rick drags this grandson along on his adventures", "answer": "Morty" },
+          { "value": 1200, "clue": "Hank Hill sells propane and propane accessories on this show", "answer": "King of the Hill" },
+          { "value": 1600, "clue": "On \"Avatar: The Last Airbender,\" Aang is the last of these", "answer": "Air Nomads" },
+          { "value": 2000, "clue": "Scooby-Doo and the gang ride around in this van", "answer": "The Mystery Machine" }
         ]
       },
       {
         "name": "Cars",
         "clues": [
-          { "value": 400,  "clue": "This company makes the Mustang", "answer": "Ford" },
-          { "value": 800,  "clue": "BMW stands for Bayerische Motoren Werke, or this in English", "answer": "Bavarian Motor Works" },
-          { "value": 1200, "clue": "This Italian car company's logo is a prancing horse", "answer": "Ferrari" },
-          { "value": 1600, "clue": "Henry Ford introduced this famous car in 1908", "answer": "The Model T" },
-          { "value": 2000, "clue": "This Swedish car brand, famous for safety, invented the three-point seatbelt", "answer": "Volvo" }
+          { "value": 400,  "clue": "The Italian carmaker with a prancing horse logo", "answer": "Ferrari" },
+          { "value": 800,  "clue": "The Japanese carmaker that builds the Prius", "answer": "Toyota" },
+          { "value": 1200, "clue": "This German carmaker's logo is four interlocking rings", "answer": "Audi" },
+          { "value": 1600, "clue": "The Swedish carmaker known for safety, now owned by China's Geely", "answer": "Volvo" },
+          { "value": 2000, "clue": "This British luxury maker builds the Phantom and the Ghost", "answer": "Rolls-Royce" }
         ]
       }
     ]
   },
   "final": {
-    "category": "The Beatles",
-    "clue": "Ringo Starr replaced this drummer in the Beatles in 1962",
-    "answer": "Pete Best",
+    "category": "Oceans",
+    "clue": "It's the only ocean named after a country",
+    "answer": "The Indian Ocean",
     "seconds": 30
   }
 }

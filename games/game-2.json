@@ -6,59 +6,59 @@
       "clues": [
         { "value": 200,  "clue": "The capital of Texas", "answer": "Austin" },
         { "value": 400,  "clue": "The capital of Florida", "answer": "Tallahassee" },
-        { "value": 600,  "clue": "The capital of New York", "answer": "Albany" },
-        { "value": 800,  "clue": "The capital of Pennsylvania", "answer": "Harrisburg" },
-        { "value": 1000, "clue": "The capital of Vermont, the smallest state capital by population", "answer": "Montpelier" }
+        { "value": 600,  "clue": "The capital of Nevada", "answer": "Carson City" },
+        { "value": 800,  "clue": "The capital of South Dakota", "answer": "Pierre" },
+        { "value": 1000, "clue": "This state capital can only be reached by air or sea, not by road", "answer": "Juneau" }
       ]
     },
     {
       "name": "Inventors",
       "clues": [
-        { "value": 200,  "clue": "He received the first patent for the telephone in 1876", "answer": "Alexander Graham Bell" },
-        { "value": 400,  "clue": "These brothers made the first powered airplane flight at Kitty Hawk", "answer": "The Wright brothers" },
-        { "value": 600,  "clue": "This Serbian-American inventor championed alternating current (AC)", "answer": "Nikola Tesla" },
-        { "value": 800,  "clue": "He invented the cotton gin in 1793", "answer": "Eli Whitney" },
-        { "value": 1000, "clue": "Around 1440, this German invented a printing press with movable type", "answer": "Johannes Gutenberg" }
+        { "value": 200,  "clue": "He flew a kite in a thunderstorm to prove lightning is electricity", "answer": "Benjamin Franklin" },
+        { "value": 400,  "clue": "He made the first telephone call in 1876", "answer": "Alexander Graham Bell" },
+        { "value": 600,  "clue": "His moving assembly line made the Model T affordable", "answer": "Henry Ford" },
+        { "value": 800,  "clue": "The inventor of dynamite left his fortune to fund these annual prizes", "answer": "Alfred Nobel" },
+        { "value": 1000, "clue": "Edison's rival, he championed alternating current", "answer": "Nikola Tesla" }
       ]
     },
     {
-      "name": "Rhyme Time",
+      "name": "Homophones",
       "clues": [
-        { "value": 200,  "clue": "A hilarious rabbit", "answer": "Funny bunny" },
-        { "value": 400,  "clue": "An impolite guy", "answer": "Rude dude" },
-        { "value": 600,  "clue": "A playground for toothy fish", "answer": "Shark park" },
-        { "value": 800,  "clue": "A rubber serpent", "answer": "Fake snake" },
-        { "value": 1000, "clue": "A sketch of a strand of spaghetti", "answer": "Noodle doodle" }
+        { "value": 200,  "clue": "Sounds the same: a grizzly, or naked", "answer": "Bear / bare" },
+        { "value": 400,  "clue": "Sounds the same: a fruit, or two of a kind", "answer": "Pear / pair" },
+        { "value": 600,  "clue": "Sounds the same: a king's rule, or water from the sky", "answer": "Reign / rain" },
+        { "value": 800,  "clue": "Sounds the same: a female deer, or what bread starts as", "answer": "Doe / dough" },
+        { "value": 1000, "clue": "Sounds the same: breakfast flakes, or a story told in episodes", "answer": "Cereal / serial" }
       ]
     },
     {
       "name": "Ocean Life",
       "clues": [
-        { "value": 200,  "clue": "This eight-armed sea creature squirts ink", "answer": "The octopus" },
-        { "value": 400,  "clue": "It's the largest animal that has ever lived", "answer": "The blue whale" },
-        { "value": 600,  "clue": "This fish swims upstream to lay its eggs in the river where it was born", "answer": "Salmon" },
-        { "value": 800,  "clue": "Clownfish live safely among the stinging tentacles of these", "answer": "Sea anemones" },
-        { "value": 1000, "clue": "In seahorses, it's the males that do this", "answer": "Carry the eggs and give birth" }
+        { "value": 200,  "clue": "The largest animal that has ever lived", "answer": "The blue whale" },
+        { "value": 400,  "clue": "In this species, the father carries the babies in a pouch", "answer": "Seahorse" },
+        { "value": 600,  "clue": "Despite its name, this gentle giant is the largest fish in the sea", "answer": "Whale shark" },
+        { "value": 800,  "clue": "This deep-sea fish lures its prey with a glowing growth on its head", "answer": "Anglerfish" },
+        { "value": 1000, "clue": "This sea creature has no brain, no heart, and is 95% water", "answer": "Jellyfish (sea jelly)" }
       ]
     },
     {
       "name": "TV Time",
       "clues": [
-        { "value": 200,  "clue": "This yellow family lives in Springfield", "answer": "The Simpsons" },
-        { "value": 400,  "clue": "Ross, Rachel and friends hang out at Central Perk on this show", "answer": "Friends" },
-        { "value": 600,  "clue": "Dunder Mifflin is the paper company on this show", "answer": "The Office" },
-        { "value": 800,  "clue": "\"Winter is coming\" on this HBO fantasy series", "answer": "Game of Thrones" },
-        { "value": 1000, "clue": "The kids of \"Stranger Things\" live in this fictional Indiana town", "answer": "Hawkins" }
+        { "value": 200,  "clue": "Chemistry teacher Walter White turns criminal on this show", "answer": "Breaking Bad" },
+        { "value": 400,  "clue": "On this Apple TV+ comedy, an American football coach is hired to run an English soccer team", "answer": "Ted Lasso" },
+        { "value": 600,  "clue": "\"We were on a break!\" was a running argument on this sitcom", "answer": "Friends" },
+        { "value": 800,  "clue": "Homer, Marge, Bart, Lisa and Maggie live in Springfield on this show", "answer": "The Simpsons" },
+        { "value": 1000, "clue": "Ad man Don Draper was the star of this '60s-set drama", "answer": "Mad Men" }
       ]
     },
     {
       "name": "Football",
       "clues": [
-        { "value": 200,  "clue": "A touchdown is worth this many points", "answer": "6" },
-        { "value": 400,  "clue": "The Vince Lombardi Trophy goes to the winner of this game", "answer": "The Super Bowl" },
-        { "value": 600,  "clue": "This quarterback won a record 7 Super Bowls", "answer": "Tom Brady" },
-        { "value": 800,  "clue": "The Green Bay Packers play at this stadium", "answer": "Lambeau Field" },
-        { "value": 1000, "clue": "In 1972, this team had the NFL's only perfect season, including the Super Bowl", "answer": "The Miami Dolphins" }
+        { "value": 200,  "clue": "Fans of this team wear foam \"cheesehead\" hats", "answer": "Green Bay Packers" },
+        { "value": 400,  "clue": "A safety is worth this many points", "answer": "Two" },
+        { "value": 600,  "clue": "Tom Brady won his seventh Super Bowl with this team", "answer": "Tampa Bay Buccaneers" },
+        { "value": 800,  "clue": "This Steelers running back made the \"Immaculate Reception\" in 1972", "answer": "Franco Harris" },
+        { "value": 1000, "clue": "This team is the only one to have a perfect season, including the Super Bowl", "answer": "Miami Dolphins" }
       ]
     }
   ],
@@ -67,11 +67,11 @@
       {
         "name": "Mythology",
         "clues": [
-          { "value": 400,  "clue": "He was the king of the Greek gods", "answer": "Zeus" },
-          { "value": 800,  "clue": "This Greek hero's only weak spot was his heel", "answer": "Achilles" },
-          { "value": 1200, "clue": "It's the name of Thor's hammer", "answer": "Mjölnir" },
-          { "value": 1600, "clue": "The Romans called the Greek war god Ares by this name", "answer": "Mars" },
-          { "value": 2000, "clue": "She opened a jar (often called a box) that let evil into the world", "answer": "Pandora" }
+          { "value": 400,  "clue": "The Greek god of the sea", "answer": "Poseidon" },
+          { "value": 800,  "clue": "This Norse god's hammer is named Mjölnir", "answer": "Thor" },
+          { "value": 1200, "clue": "The only weak spot on this Greek hero was his heel", "answer": "Achilles" },
+          { "value": 1600, "clue": "Looking at this Gorgon turned you to stone", "answer": "Medusa" },
+          { "value": 2000, "clue": "The ferryman who carried the dead across the River Styx", "answer": "Charon" }
         ]
       },
       {
@@ -85,51 +85,51 @@
         ]
       },
       {
-        "name": "Fruits & Veggies",
+        "name": "Food & Drink",
         "clues": [
-          { "value": 400,  "clue": "A raisin is a dried one of these", "answer": "A grape" },
-          { "value": 800,  "clue": "Guacamole is made from this fruit", "answer": "Avocado" },
-          { "value": 1200, "clue": "In Britain, this purple vegetable is called an aubergine", "answer": "Eggplant" },
-          { "value": 1600, "clue": "In 1893, the U.S. Supreme Court ruled this fruit was legally a vegetable", "answer": "The tomato" },
-          { "value": 2000, "clue": "This spiky Southeast Asian fruit smells so bad it's banned on some trains", "answer": "Durian" }
+          { "value": 400,  "clue": "Guacamole is mostly made from this", "answer": "Avocado" },
+          { "value": 800,  "clue": "This bright yellow spice gives curry its golden color", "answer": "Turmeric" },
+          { "value": 1200, "clue": "This flat pasta's name means \"little tongues\" in Italian", "answer": "Linguine" },
+          { "value": 1600, "clue": "These Italian cookies' name means \"twice cooked\"", "answer": "Biscotti" },
+          { "value": 2000, "clue": "This powdered Japanese green tea is whisked, not steeped", "answer": "Matcha" }
         ]
       },
       {
         "name": "Before & After",
         "clues": [
-          { "value": 400,  "clue": "A classic baked treat + a blue Sesame Street Muppet", "answer": "Chocolate chip Cookie Monster" },
-          { "value": 800,  "clue": "A Kentucky fast-food chain + a Disney hen who thinks the sky is falling", "answer": "Kentucky Fried Chicken Little" },
-          { "value": 1200, "clue": "The 1773 protest in a harbor + a wild partier", "answer": "Boston Tea Party animal" },
-          { "value": 1600, "clue": "A Founding Father with a kite + the WWII president", "answer": "Benjamin Franklin Delano Roosevelt" },
-          { "value": 2000, "clue": "The Beatles' 1969 album with a famous crosswalk + Wile E. Coyote's speedy rival", "answer": "Abbey Road Runner" }
+          { "value": 400,  "clue": "The Iliad poet who lives in Springfield and loves donuts", "answer": "Homer Simpson" },
+          { "value": 800,  "clue": "A classic American dessert that's an unrealistic dream", "answer": "Apple pie in the sky" },
+          { "value": 1200, "clue": "The \"Top Gun\" star who takes a vacation at sea", "answer": "Tom Cruise ship" },
+          { "value": 1600, "clue": "A Seattle grunge band's informal practice", "answer": "Pearl Jam session" },
+          { "value": 2000, "clue": "A Beatles album that also outruns Wile E. Coyote", "answer": "Abbey Road Runner" }
         ]
       },
       {
         "name": "Broadway",
         "clues": [
-          { "value": 400,  "clue": "This hip-hop musical tells the story of a Founding Father on the $10 bill", "answer": "Hamilton" },
-          { "value": 800,  "clue": "\"Memory\" is the big song in this musical about felines", "answer": "Cats" },
-          { "value": 1200, "clue": "This musical tells the backstory of Elphaba, the Wicked Witch of the West", "answer": "Wicked" },
-          { "value": 1600, "clue": "Jean Valjean is the hero of this musical set in France", "answer": "Les Misérables" },
-          { "value": 2000, "clue": "\"Seasons of Love\" is the anthem of this musical set in New York's East Village", "answer": "Rent" }
+          { "value": 400,  "clue": "This hip-hop musical is about the first U.S. Treasury Secretary", "answer": "Hamilton" },
+          { "value": 800,  "clue": "He composed \"The Phantom of the Opera\" and \"Cats\"", "answer": "Andrew Lloyd Webber" },
+          { "value": 1200, "clue": "Jean Valjean, prisoner 24601, is the hero of this musical", "answer": "Les Misérables" },
+          { "value": 1600, "clue": "The musical \"Rent\" is based on this Puccini opera", "answer": "La Bohème" },
+          { "value": 2000, "clue": "Sondheim's \"demon barber of Fleet Street\"", "answer": "Sweeney Todd" }
         ]
       },
       {
         "name": "Hockey",
         "clues": [
-          { "value": 400,  "clue": "NHL champions win this trophy", "answer": "The Stanley Cup" },
-          { "value": 800,  "clue": "He was nicknamed \"The Great One\"", "answer": "Wayne Gretzky" },
-          { "value": 1200, "clue": "It's three goals by one player in a single game", "answer": "A hat trick" },
-          { "value": 1600, "clue": "This Original Six team plays in Montreal", "answer": "The Canadiens" },
-          { "value": 2000, "clue": "The U.S. Olympic team's upset of the Soviet Union in 1980 got this nickname", "answer": "The Miracle on Ice" }
+          { "value": 400,  "clue": "He was nicknamed \"The Great One\"", "answer": "Wayne Gretzky" },
+          { "value": 800,  "clue": "Scoring three goals in one game", "answer": "A hat trick" },
+          { "value": 1200, "clue": "The U.S. team's 1980 Olympic upset of the Soviet Union", "answer": "The Miracle on Ice" },
+          { "value": 1600, "clue": "This team has won the most Stanley Cups", "answer": "Montreal Canadiens" },
+          { "value": 2000, "clue": "Bobby Orr's famous flying goal won the 1970 Stanley Cup for this team", "answer": "Boston Bruins" }
         ]
       }
     ]
   },
   "final": {
     "category": "World Capitals",
-    "clue": "It's the only national capital that borders two other countries",
-    "answer": "Bratislava (Slovakia)",
+    "clue": "This capital's name means \"good airs\" in Spanish",
+    "answer": "Buenos Aires",
     "seconds": 30
   }
 }
