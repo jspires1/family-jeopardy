@@ -4,7 +4,7 @@
     {
       "name": "Game Shows",
       "clues": [
-        { "value": 200,   "clue": "\"Come on down!\" was the call on this show", "answer": "The Price Is Right" },
+        { "value": 200,   "clue": "Celebrities sat in a giant tic-tac-toe grid on this game show", "answer": "Hollywood Squares" },
         { "value": 400,   "clue": "Monty Hall hosted \"Let's Make a\" this", "answer": "Deal" },
         { "value": 600,   "clue": "Bob ___ hosted \"The Newlywed Game\"", "answer": "Eubanks" },
         { "value": 800,   "clue": "Gene Rayburn hosted this fill-in-the-blank celebrity panel show", "answer": "Match Game" },
@@ -55,10 +55,10 @@
       "name": "Movies the Kids Love",
       "clues": [
         { "value": 200,   "clue": "In \"Mean Girls,\" \"On Wednesdays we wear\" this color", "answer": "Pink" },
-        { "value": 400,   "clue": "He's \"the boy who lived\"", "answer": "Harry Potter" },
-        { "value": 600,   "clue": "This 2013 Disney movie gave us \"Let It Go\"", "answer": "Frozen" },
+        { "value": 400,   "clue": "Jennifer Lawrence played this heroine of \"The Hunger Games\"", "answer": "Katniss Everdeen" },
+        { "value": 600,   "clue": "Dwayne Johnson voiced the demigod Maui in this 2016 Disney film", "answer": "Moana" },
         { "value": 800,   "clue": "He voiced Donkey in \"Shrek\"", "answer": "Eddie Murphy" },
-        { "value": 1000,  "clue": "This 2008 movie starring Robert Downey Jr. launched the Marvel movie universe", "answer": "Iron Man" }
+        { "value": 1000,  "clue": "Chris Pratt leads a band of misfits, including a talking raccoon, in this 2014 Marvel film", "answer": "Guardians of the Galaxy" }
       ]
     }
   ],
@@ -68,10 +68,10 @@
         "name": "Crooners & Divas",
         "clues": [
           { "value": 400,   "clue": "\"Ol' Blue Eyes\"", "answer": "Frank Sinatra" },
-          { "value": 800,   "clue": "He sang \"White Christmas\" in \"Holiday Inn\"", "answer": "Bing Crosby" },
+          { "value": 800,   "clue": "He sang \"Mack the Knife\" and \"Beyond the Sea\"", "answer": "Bobby Darin" },
           { "value": 1200,  "clue": "Sinatra, Dean Martin and Sammy Davis Jr. were part of this gang", "answer": "The Rat Pack" },
           { "value": 1600,  "clue": "She sang \"Que Sera, Sera\"", "answer": "Doris Day" },
-          { "value": 2000,  "clue": "He sang \"Unforgettable\" and was Natalie's father", "answer": "Nat King Cole" }
+          { "value": 2000,  "clue": "He had a 1963 hit with \"Danke Schoen\"", "answer": "Wayne Newton" }
         ]
       },
       {
@@ -81,7 +81,7 @@
           { "value": 800,   "clue": "Gen Z declared these tight jeans \"out\"", "answer": "Skinny jeans" },
           { "value": 1200,  "clue": "These foam clogs with holes came back in style, decorated with Jibbitz charms", "answer": "Crocs" },
           { "value": 1600,  "clue": "Gen Z teases millennials for wearing these short socks that hide in your shoes", "answer": "Ankle socks" },
-          { "value": 2000,  "clue": "Millennials still post on Facebook and Instagram, but Gen Z's go-to app is this one", "answer": "TikTok" }
+          { "value": 2000,  "clue": "Gen Z calls this guys' hairstyle, hair tied in a knot on top, a millennial relic", "answer": "The man bun" }
         ]
       },
       {
@@ -128,8 +128,8 @@
   },
   "final": {
     "category": "Christmas TV",
-    "clue": "This 1964 stop-motion special features Hermey, an elf who wants to be a dentist",
-    "answer": "Rudolph the Red-Nosed Reindeer",
+    "clue": "In this 1965 TV special, Linus explains what Christmas is all about",
+    "answer": "A Charlie Brown Christmas",
     "seconds": 30
   }
 }

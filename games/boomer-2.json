@@ -54,8 +54,8 @@
     {
       "name": "Streaming TV",
       "clues": [
-        { "value": 200,   "clue": "This service asks \"Are you still watching?\"", "answer": "Netflix" },
-        { "value": 400,   "clue": "Eleven and her friends fight monsters from the Upside Down on this show", "answer": "Stranger Things" },
+        { "value": 200,   "clue": "This streaming service is the home of \"The Mandalorian\" and Marvel shows", "answer": "Disney+" },
+        { "value": 400,   "clue": "Anya Taylor-Joy played a chess prodigy in this 2020 miniseries", "answer": "The Queen's Gambit" },
         { "value": 600,   "clue": "Michael Scott ran the Dunder Mifflin office in Scranton on this sitcom", "answer": "The Office" },
         { "value": 800,   "clue": "In this 2021 Korean drama, players risk their lives in deadly children's games", "answer": "Squid Game" },
         { "value": 1000,  "clue": "Dragons and the Iron Throne were the stars of this HBO series", "answer": "Game of Thrones" }
@@ -68,7 +68,7 @@
         "name": "Beatlemania",
         "clues": [
           { "value": 400,   "clue": "Their first U.S. No. 1: \"I Want to Hold Your\" this", "answer": "Hand" },
-          { "value": 800,   "clue": "Color of the Beatles' animated \"Submarine\"", "answer": "Yellow" },
+          { "value": 800,   "clue": "The Beatles' animated movie was named for this \"Yellow\" vessel", "answer": "Submarine" },
           { "value": 1200,  "clue": "The Liverpool record-store manager who managed the Beatles", "answer": "Brian Epstein" },
           { "value": 1600,  "clue": "In 1969 they played their famous rooftop concert atop the London office of this, their own company", "answer": "Apple Corps" },
           { "value": 2000,  "clue": "Finish the 1967 album title: \"Sgt. Pepper's ...\"", "answer": "Lonely Hearts Club Band" }
@@ -91,15 +91,15 @@
           { "value": 800,   "clue": "He said \"Here's looking at you, kid\" in \"Casablanca\"", "answer": "Humphrey Bogart" },
           { "value": 1200,  "clue": "Elizabeth Taylor played this Egyptian queen in 1963", "answer": "Cleopatra" },
           { "value": 1600,  "clue": "Charlton Heston won the famous chariot race in this 1959 epic", "answer": "Ben-Hur" },
-          { "value": 2000,  "clue": "Grace Kelly left Hollywood to become princess of this country", "answer": "Monaco" }
+          { "value": 2000,  "clue": "Gene Kelly splashed through puddles in this 1952 musical", "answer": "Singin' in the Rain" }
         ]
       },
       {
         "name": "Millennial Things",
         "clues": [
-          { "value": 400,   "clue": "The 40-ounce tumbler with a handle that sold out everywhere in 2023", "answer": "Stanley cup" },
+          { "value": 400,   "clue": "Millennials rented movies on Friday nights from this blue-and-yellow store chain", "answer": "Blockbuster" },
           { "value": 800,   "clue": "Millennials love asking which of these four you'd be sorted into: Gryffindor, Slytherin...", "answer": "Hogwarts houses" },
-          { "value": 1200,  "clue": "The coffee shop where Rachel, Ross and the gang hung out on \"Friends\"", "answer": "Central Perk" },
+          { "value": 1200,  "clue": "Millennials chatted after school on AIM, the instant messenger from this company", "answer": "AOL" },
           { "value": 1600,  "clue": "This digital pet on a keychain from the '90s needed feeding, or it died", "answer": "Tamagotchi" },
           { "value": 2000,  "clue": "Millennials call doing grown-up chores, like paying bills, by this \"verb\"", "answer": "Adulting" }
         ]
@@ -110,7 +110,7 @@
           { "value": 400,   "clue": "Doris Day's leading man in \"Pillow Talk\"", "answer": "Rock Hudson" },
           { "value": 800,   "clue": "A child's wooden toy steed on curved runners", "answer": "Rocking horse" },
           { "value": 1200,  "clue": "Sylvester Stallone ran up the art museum steps in this 1976 film", "answer": "Rocky" },
-          { "value": 1600,  "clue": "The family name on the New York center with the famous Christmas tree", "answer": "Rockefeller" },
+          { "value": 1600,  "clue": "These high-kicking dancers star in Radio City's Christmas Spectacular", "answer": "The Rockettes" },
           { "value": 2000,  "clue": "He painted more than 300 Saturday Evening Post covers", "answer": "Norman Rockwell" }
         ]
       },

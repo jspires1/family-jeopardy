@@ -16,7 +16,7 @@
       "clues": [
         { "value": 200,  "clue": "He's on the $5 bill", "answer": "Abraham Lincoln" },
         { "value": 400,  "clue": "He was the first president to serve two non-consecutive terms", "answer": "Grover Cleveland" },
-        { "value": 600,  "clue": "At 42, he became the youngest president ever after McKinley was shot", "answer": "Theodore Roosevelt" },
+        { "value": 600,  "clue": "He was the only president elected to more than two terms", "answer": "Franklin D. Roosevelt" },
         { "value": 800,  "clue": "He's known as the \"Father of the Constitution\"", "answer": "James Madison" },
         { "value": 1000, "clue": "He died just 31 days after taking office", "answer": "William Henry Harrison" }
       ]

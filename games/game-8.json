@@ -5,7 +5,7 @@
       "name": "Famous Foods",
       "clues": [
         { "value": 200,  "clue": "This sandwich of beef and melted cheese is Philadelphia's specialty", "answer": "The cheesesteak" },
-        { "value": 400,  "clue": "This city is famous for deep-dish pizza", "answer": "Chicago" },
+        { "value": 400,  "clue": "Beignets and gumbo are classics of this Louisiana city", "answer": "New Orleans" },
         { "value": 600,  "clue": "Buffalo wings were first made in Buffalo in this state", "answer": "New York" },
         { "value": 800,  "clue": "This Mexican dish's name means \"little donkey\"", "answer": "Burrito" },
         { "value": 1000, "clue": "This famous roast duck dish is named for the old name of China's capital", "answer": "Peking duck" }
@@ -57,7 +57,7 @@
         { "value": 200,  "clue": "It's the only player who can use their hands", "answer": "The goalkeeper" },
         { "value": 400,  "clue": "Lionel Messi plays for this country", "answer": "Argentina" },
         { "value": 600,  "clue": "This kick is taken from 12 yards out", "answer": "A penalty kick" },
-        { "value": 800,  "clue": "This country has won the most World Cups, with 5", "answer": "Brazil" },
+        { "value": 800,  "clue": "This country hosted and won the very first World Cup, in 1930", "answer": "Uruguay" },
         { "value": 1000, "clue": "This English club plays at Old Trafford", "answer": "Manchester United" }
       ]
     }
@@ -110,7 +110,7 @@
           { "value": 400,  "clue": "She ate the three bears' porridge", "answer": "Goldilocks" },
           { "value": 800,  "clue": "This brother and sister find a house made of candy", "answer": "Hansel and Gretel" },
           { "value": 1200, "clue": "This little man spun straw into gold", "answer": "Rumpelstiltskin" },
-          { "value": 1600, "clue": "The Brothers Grimm came from this country", "answer": "Germany" },
+          { "value": 1600, "clue": "\"Pinocchio\" was written by Carlo Collodi of this country", "answer": "Italy" },
           { "value": 2000, "clue": "This Danish author wrote \"The Little Mermaid\"", "answer": "Hans Christian Andersen" }
         ]
       },
@@ -118,7 +118,7 @@
         "name": "Sports Legends",
         "clues": [
           { "value": 400,  "clue": "This boxer said he could \"float like a butterfly, sting like a bee\"", "answer": "Muhammad Ali" },
-          { "value": 800,  "clue": "This Bulls star wore #23 and won 6 NBA titles", "answer": "Michael Jordan" },
+          { "value": 800,  "clue": "This American gymnast has won more world and Olympic medals than any gymnast in history", "answer": "Simone Biles" },
           { "value": 1200, "clue": "This tennis star won 23 Grand Slam singles titles", "answer": "Serena Williams" },
           { "value": 1600, "clue": "In 1976, this gymnast scored the first perfect 10 at the Olympics", "answer": "Nadia Comăneci" },
           { "value": 2000, "clue": "In 1939, this Yankee called himself \"the luckiest man on the face of the earth\"", "answer": "Lou Gehrig" }

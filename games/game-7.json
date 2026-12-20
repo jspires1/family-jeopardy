@@ -5,7 +5,7 @@
       "name": "Food & Drink",
       "clues": [
         { "value": 200,  "clue": "This Italian dish stacks pasta sheets with cheese and sauce", "answer": "Lasagna" },
-        { "value": 400,  "clue": "This country is the home of sushi", "answer": "Japan" },
+        { "value": 400,  "clue": "Paella comes from this country", "answer": "Spain" },
         { "value": 600,  "clue": "It's the main ingredient in hummus", "answer": "Chickpeas" },
         { "value": 800,  "clue": "The world's most expensive spice, it comes from crocus flowers", "answer": "Saffron" },
         { "value": 1000, "clue": "This French beef stew is slow-cooked in red wine", "answer": "Boeuf bourguignon" }

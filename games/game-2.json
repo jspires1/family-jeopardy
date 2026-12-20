@@ -14,7 +14,7 @@
     {
       "name": "Inventors",
       "clues": [
-        { "value": 200,  "clue": "He flew a kite in a thunderstorm to prove lightning is electricity", "answer": "Benjamin Franklin" },
+        { "value": 200,  "clue": "He invented the cotton gin in 1793", "answer": "Eli Whitney" },
         { "value": 400,  "clue": "He made the first telephone call in 1876", "answer": "Alexander Graham Bell" },
         { "value": 600,  "clue": "His moving assembly line made the Model T affordable", "answer": "Henry Ford" },
         { "value": 800,  "clue": "The inventor of dynamite left his fortune to fund these annual prizes", "answer": "Alfred Nobel" },
@@ -45,7 +45,7 @@
       "name": "TV Time",
       "clues": [
         { "value": 200,  "clue": "Chemistry teacher Walter White turns criminal on this show", "answer": "Breaking Bad" },
-        { "value": 400,  "clue": "On this Apple TV+ comedy, an American football coach is hired to run an English soccer team", "answer": "Ted Lasso" },
+        { "value": 400,  "clue": "The Roy family fights over a media empire on this HBO drama", "answer": "Succession" },
         { "value": 600,  "clue": "\"We were on a break!\" was a running argument on this sitcom", "answer": "Friends" },
         { "value": 800,  "clue": "Homer, Marge, Bart, Lisa and Maggie live in Springfield on this show", "answer": "The Simpsons" },
         { "value": 1000, "clue": "Ad man Don Draper was the star of this '60s-set drama", "answer": "Mad Men" }

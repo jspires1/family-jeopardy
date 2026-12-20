@@ -4,9 +4,9 @@
     {
       "name": "Christmas Songs",
       "clues": [
-        { "value": 200,  "clue": "\"I'm dreaming of\" this kind of Christmas", "answer": "A white Christmas" },
-        { "value": 400,  "clue": "In a novelty song, Grandma got run over by one of these", "answer": "A reindeer" },
-        { "value": 600,  "clue": "In Wham!'s \"Last Christmas,\" the singer gave away this, \"but the very next day you gave it away\"", "answer": "My heart" },
+        { "value": 200,  "clue": "In \"The Year Without a Santa Claus,\" this hot-headed brother feuds with Snow Miser", "answer": "Heat Miser" },
+        { "value": 400,  "clue": "In a 1940s novelty song, all he wanted for Christmas was his two front ones", "answer": "Teeth" },
+        { "value": 600,  "clue": "This Wham! singer later had solo hits like \"Faith\"", "answer": "George Michael" },
         { "value": 800,  "clue": "She recorded \"Rockin' Around the Christmas Tree\" when she was just 13", "answer": "Brenda Lee" },
         { "value": 1000, "clue": "This Puerto Rican singer wrote and recorded \"Feliz Navidad\"", "answer": "José Feliciano" }
       ]
@@ -14,7 +14,7 @@
     {
       "name": "Holiday Movies",
       "clues": [
-        { "value": 200,  "clue": "In \"A Christmas Story,\" this boy wants a Red Ryder BB gun", "answer": "Ralphie" },
+        { "value": 200,  "clue": "Tom Hanks voices this train worker in \"The Polar Express\"", "answer": "The Conductor" },
         { "value": 400,  "clue": "In \"Christmas Vacation,\" Clark Griswold covers his house in 25,000 of these", "answer": "Lights" },
         { "value": 600,  "clue": "In \"The Santa Clause,\" Tim Allen becomes Santa after doing this", "answer": "Putting on Santa's suit" },
         { "value": 800,  "clue": "Jack Skellington is the Pumpkin King of this town", "answer": "Halloween Town" },
@@ -44,7 +44,7 @@
     {
       "name": "Characters",
       "clues": [
-        { "value": 200,  "clue": "This green grump's heart grew three sizes one day", "answer": "The Grinch" },
+        { "value": 200,  "clue": "A magic old silk hat brings this snowman to life", "answer": "Frosty the Snowman" },
         { "value": 400,  "clue": "Scrooge's late business partner, he appears in chains", "answer": "Jacob Marley" },
         { "value": 600,  "clue": "Frosty the Snowman came to life when kids put this on his head", "answer": "An old silk hat" },
         { "value": 800,  "clue": "Tiny Tim's father, he works for Scrooge", "answer": "Bob Cratchit" },
@@ -101,15 +101,15 @@
           { "value": 800,  "clue": "Every year, a giant tree goes up over the ice rink at this New York City center", "answer": "Rockefeller Center" },
           { "value": 1200, "clue": "\"O Tannenbaum\" is better known in English as this song", "answer": "\"O Christmas Tree\"" },
           { "value": 1600, "clue": "Douglas, Fraser and noble are all popular types of this tree", "answer": "Fir" },
-          { "value": 2000, "clue": "In 1882, Edward Johnson, a partner of this inventor, lit the first electric Christmas tree", "answer": "Thomas Edison" }
+          { "value": 2000, "clue": "Before electric lights, Christmas trees were lit with these, a real fire hazard", "answer": "Candles" }
         ]
       },
       {
         "name": "Christmas Music Stars",
         "clues": [
           { "value": 400,  "clue": "Her \"All I Want for Christmas Is You\" tops the charts every December", "answer": "Mariah Carey" },
-          { "value": 800,  "clue": "He sang \"White Christmas\" in the 1942 film \"Holiday Inn\"", "answer": "Bing Crosby" },
-          { "value": 1200, "clue": "Nat King Cole sang about these \"roasting on an open fire\"", "answer": "Chestnuts" },
+          { "value": 800,  "clue": "She purred her way through \"Santa Baby\" in 1953", "answer": "Eartha Kitt" },
+          { "value": 1200, "clue": "Street vendors sell these nuts hot-roasted at Christmastime, and Nat King Cole sang about them", "answer": "Chestnuts" },
           { "value": 1600, "clue": "This Canadian singer released the 2011 Christmas album \"Under the Mistletoe\"", "answer": "Justin Bieber" },
           { "value": 2000, "clue": "Run-DMC's 1987 holiday rap is \"Christmas in\" this Queens neighborhood", "answer": "Hollis" }
         ]

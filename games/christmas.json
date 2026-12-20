@@ -26,7 +26,7 @@
       "clues": [
         { "value": 200,  "clue": "At Christmas parties in Mexico, kids break open these candy-filled figures with a stick", "answer": "Piñatas" },
         { "value": 400,  "clue": "Kids in this country leave out shoes for Sinterklaas", "answer": "The Netherlands" },
-        { "value": 600,  "clue": "A Christmas Eve bucket of KFC is a popular tradition in this Asian country", "answer": "Japan" },
+        { "value": 600,  "clue": "Kids in this country set out shoes on December 5th for Sinterklaas to fill", "answer": "The Netherlands" },
         { "value": 800,  "clue": "In Italian folklore, this kindly witch brings gifts on the night of January 5th", "answer": "La Befana" },
         { "value": 1000, "clue": "Every year since 1947, Norway has given a giant Christmas tree to this London square", "answer": "Trafalgar Square" }
       ]

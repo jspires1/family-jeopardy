@@ -14,7 +14,7 @@
     {
       "name": "American History",
       "clues": [
-        { "value": 200,  "clue": "The Liberty Bell hangs in this city", "answer": "Philadelphia" },
+        { "value": 200,  "clue": "The Pilgrims supposedly first stepped ashore on this Massachusetts rock in 1620", "answer": "Plymouth Rock" },
         { "value": 400,  "clue": "In 1773, colonists dumped 342 chests of tea into this city's harbor", "answer": "Boston" },
         { "value": 600,  "clue": "Custer's Last Stand at the Little Bighorn took place in this present-day state", "answer": "Montana" },
         { "value": 800,  "clue": "This 1803 deal with France doubled the size of the United States", "answer": "The Louisiana Purchase" },
@@ -107,7 +107,7 @@
       {
         "name": "Classic TV",
         "clues": [
-          { "value": 400,  "clue": "This Boston bar is where \"everybody knows your name\"", "answer": "Cheers" },
+          { "value": 400,  "clue": "Archie Bunker ruled from his armchair on this 1970s sitcom", "answer": "All in the Family" },
           { "value": 800,  "clue": "Tim \"the Tool Man\" Taylor hosted \"Tool Time\" on this sitcom", "answer": "Home Improvement" },
           { "value": 1200, "clue": "The Fonz jumped the shark on this show", "answer": "Happy Days" },
           { "value": 1600, "clue": "Danny Tanner raised three daughters in San Francisco on this sitcom", "answer": "Full House" },

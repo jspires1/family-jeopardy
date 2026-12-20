@@ -46,7 +46,7 @@
       "clues": [
         { "value": 200,  "clue": "The Olympic flag has this many rings", "answer": "5" },
         { "value": 400,  "clue": "This swimmer has won a record 23 Olympic gold medals", "answer": "Michael Phelps" },
-        { "value": 600,  "clue": "This city hosted the 2024 Summer Olympics", "answer": "Paris" },
+        { "value": 600,  "clue": "Milan shared the 2026 Winter Olympics with this Italian ski town", "answer": "Cortina d'Ampezzo" },
         { "value": 800,  "clue": "The first modern Olympics were held here in 1896", "answer": "Athens" },
         { "value": 1000, "clue": "Jesse Owens won 4 gold medals at the 1936 Olympics in this city", "answer": "Berlin" }
       ]

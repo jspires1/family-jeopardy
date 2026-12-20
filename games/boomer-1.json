@@ -87,19 +87,19 @@
       {
         "name": "The 1960s",
         "clues": [
-          { "value": 400,   "clue": "Woodstock was held on a farm in this state", "answer": "New York" },
+          { "value": 400,   "clue": "About how many people came to Woodstock in 1969: 40,000, 400,000 or 4 million?", "answer": "About 400,000" },
           { "value": 800,   "clue": "Martin Luther King Jr.'s famous 1963 speech", "answer": "\"I Have a Dream\"" },
-          { "value": 1200,  "clue": "The 13-day 1962 standoff over Soviet missiles 90 miles from Florida", "answer": "The Cuban Missile Crisis" },
-          { "value": 1600,  "clue": "This president founded the Peace Corps in 1961", "answer": "John F. Kennedy" },
+          { "value": 1200,  "clue": "In 1967, Dr. Christiaan Barnard performed the first human transplant of this organ", "answer": "The heart" },
+          { "value": 1600,  "clue": "This landmark 1964 law banned discrimination based on race, religion or sex", "answer": "The Civil Rights Act" },
           { "value": 2000,  "clue": "San Francisco's 1967 \"Summer of\" this", "answer": "Love" }
         ]
       },
       {
         "name": "Video Games",
         "clues": [
-          { "value": 400,   "clue": "The block-building game with creepers and diamonds", "answer": "Minecraft" },
+          { "value": 400,   "clue": "This round pink video game hero inhales his enemies to copy their powers", "answer": "Kirby" },
           { "value": 800,   "clue": "The battle royale game known for its victory dances", "answer": "Fortnite" },
-          { "value": 1200,  "clue": "Nintendo's mustached plumber", "answer": "Mario" },
+          { "value": 1200,  "clue": "In this 1980 arcade game, a yellow circle gobbles dots while ghosts chase him", "answer": "Pac-Man" },
           { "value": 1600,  "clue": "In this game, crewmates on a spaceship try to find the \"impostor\"", "answer": "Among Us" },
           { "value": 2000,  "clue": "In 2016, people walked around outside catching creatures on their phones in this game", "answer": "Pokémon Go" }
         ]
