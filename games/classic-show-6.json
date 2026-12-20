@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 6",
+  "categories": [
+    {
+      "name": "ALSO A TREE",
+      "clues": [
+        { "value": 200,   "clue": "The inside of your hand", "answer": "Palm" },
+        { "value": 400,   "clue": "To long for something you've lost", "answer": "Pine" },
+        { "value": 600,   "clue": "What's left in the fireplace after a fire", "answer": "Ash" },
+        { "value": 800,   "clue": "An older, respected member of a tribe or church", "answer": "Elder" },
+        { "value": 1000,  "clue": "To tidy up, as in \"___ up the place\"", "answer": "Spruce" }
+      ]
+    },
+    {
+      "name": "AMERICAN AUTHORS",
+      "clues": [
+        { "value": 200,   "clue": "He wrote \"The Old Man and the Sea\"", "answer": "Ernest Hemingway" },
+        { "value": 400,   "clue": "He wrote \"The Great Gatsby\"", "answer": "F. Scott Fitzgerald" },
+        { "value": 600,   "clue": "He wrote \"Charlotte's Web\"", "answer": "E.B. White" },
+        { "value": 800,   "clue": "She won the Pulitzer Prize for \"Beloved\"", "answer": "Toni Morrison" },
+        { "value": 1000,  "clue": "He wrote \"The Call of the Wild\"", "answer": "Jack London" }
+      ]
+    },
+    {
+      "name": "CHEMISTRY",
+      "clues": [
+        { "value": 200,   "clue": "H2O2 is this bubbly first-aid liquid", "answer": "Hydrogen peroxide" },
+        { "value": 400,   "clue": "A substance with a pH below 7", "answer": "Acid" },
+        { "value": 600,   "clue": "This noble gas glows red-orange in signs", "answer": "Neon" },
+        { "value": 800,   "clue": "He created the first periodic table in 1869", "answer": "Dmitri Mendeleev" },
+        { "value": 1000,  "clue": "This metal has the highest melting point and was used in light bulb filaments", "answer": "Tungsten" }
+      ]
+    },
+    {
+      "name": "MOVIE MUSICALS",
+      "clues": [
+        { "value": 200,   "clue": "Julie Andrews plays Maria in this 1965 film", "answer": "The Sound of Music" },
+        { "value": 400,   "clue": "Danny and Sandy fall in love at Rydell High", "answer": "Grease" },
+        { "value": 600,   "clue": "Liza Minnelli sings in a seedy Berlin nightclub in this 1972 film", "answer": "Cabaret" },
+        { "value": 800,   "clue": "Judy Garland followed the yellow brick road in this 1939 film", "answer": "The Wizard of Oz" },
+        { "value": 1000,  "clue": "Rex Harrison plays Professor Henry Higgins in this 1964 film", "answer": "My Fair Lady" }
+      ]
+    },
+    {
+      "name": "\"C\" IN GEOGRAPHY",
+      "clues": [
+        { "value": 200,   "clue": "The capital of Venezuela", "answer": "Caracas" },
+        { "value": 400,   "clue": "This long, narrow country runs along South America's west coast", "answer": "Chile" },
+        { "value": 600,   "clue": "Bogotá is the capital of this country", "answer": "Colombia" },
+        { "value": 800,   "clue": "This Mediterranean island has been divided since 1974", "answer": "Cyprus" },
+        { "value": 1000,  "clue": "Mount Elbrus is the highest peak in this range between the Black and Caspian seas", "answer": "The Caucasus" }
+      ]
+    },
+    {
+      "name": "VICE PRESIDENTS",
+      "clues": [
+        { "value": 200,   "clue": "She was Joe Biden's vice president", "answer": "Kamala Harris" },
+        { "value": 400,   "clue": "He was Barack Obama's vice president", "answer": "Joe Biden" },
+        { "value": 600,   "clue": "He was Ronald Reagan's vice president for eight years", "answer": "George H.W. Bush" },
+        { "value": 800,   "clue": "He was George W. Bush's vice president", "answer": "Dick Cheney" },
+        { "value": 1000,  "clue": "Nixon's first vice president, he resigned in 1973", "answer": "Spiro Agnew" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "COMPOSERS",
+        "clues": [
+          { "value": 400,   "clue": "He wrote \"Rhapsody in Blue\"", "answer": "George Gershwin" },
+          { "value": 800,   "clue": "He composed the orchestral suite \"The Planets\"", "answer": "Gustav Holst" },
+          { "value": 1200,  "clue": "His \"Messiah\" includes the famous \"Hallelujah\" chorus", "answer": "George Frideric Handel" },
+          { "value": 1600,  "clue": "He composed the piano piece \"Clair de Lune\"", "answer": "Claude Debussy" },
+          { "value": 2000,  "clue": "He wrote \"Peter and the Wolf\" to teach children the instruments", "answer": "Sergei Prokofiev" }
+        ]
+      },
+      {
+        "name": "RIVERS",
+        "clues": [
+          { "value": 400,   "clue": "The world's longest river flows north into the Mediterranean", "answer": "The Nile" },
+          { "value": 800,   "clue": "This river flows through Paris", "answer": "The Seine" },
+          { "value": 1200,  "clue": "Oxford and Windsor Castle sit on this English river", "answer": "The Thames" },
+          { "value": 1600,  "clue": "Europe's longest river, it's called \"Mother\" by Russians", "answer": "The Volga" },
+          { "value": 2000,  "clue": "This river forms much of the border between Russia and China", "answer": "The Amur" }
+        ]
+      },
+      {
+        "name": "GREEK & LATIN ROOTS",
+        "clues": [
+          { "value": 400,   "clue": "\"Bio\" means this", "answer": "Life" },
+          { "value": 800,   "clue": "\"Chrono\" means this", "answer": "Time" },
+          { "value": 1200,  "clue": "\"Ped,\" as in \"pedal,\" means this", "answer": "Foot" },
+          { "value": 1600,  "clue": "\"Graph,\" as in \"autograph,\" means this", "answer": "Write" },
+          { "value": 2000,  "clue": "\"Anthropo\" means this", "answer": "Human" }
+        ]
+      },
+      {
+        "name": "THE 20TH CENTURY",
+        "clues": [
+          { "value": 400,   "clue": "The stock market crash of October 29, 1929, is known as this", "answer": "Black Tuesday" },
+          { "value": 800,   "clue": "Churchill, FDR and Stalin met at this Crimean resort in 1945", "answer": "Yalta" },
+          { "value": 1200,  "clue": "His 1914 assassination in Sarajevo set off World War I", "answer": "Archduke Franz Ferdinand" },
+          { "value": 1600,  "clue": "This \"Great Soul\" led India's nonviolent independence movement", "answer": "Mahatma Gandhi" },
+          { "value": 2000,  "clue": "Soviet tanks crushed a 1956 uprising in this Eastern European capital", "answer": "Budapest" }
+        ]
+      },
+      {
+        "name": "ENDS IN \"-OLOGY\"",
+        "clues": [
+          { "value": 400,   "clue": "The study of weather", "answer": "Meteorology" },
+          { "value": 800,   "clue": "The study of insects", "answer": "Entomology" },
+          { "value": 1200,  "clue": "The study of earthquakes", "answer": "Seismology" },
+          { "value": 1600,  "clue": "The study of birds", "answer": "Ornithology" },
+          { "value": 2000,  "clue": "The study of fungi", "answer": "Mycology" }
+        ]
+      },
+      {
+        "name": "SAINTS",
+        "clues": [
+          { "value": 400,   "clue": "Ireland's patron saint", "answer": "Saint Patrick" },
+          { "value": 800,   "clue": "This saint from Assisi is the patron saint of animals", "answer": "Saint Francis" },
+          { "value": 1200,  "clue": "His feast day is February 14th", "answer": "Saint Valentine" },
+          { "value": 1600,  "clue": "The patron saint of travelers, he carried a child across a river", "answer": "Saint Christopher" },
+          { "value": 2000,  "clue": "This teenage French heroine was burned at the stake in 1431", "answer": "Joan of Arc" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "NUMBERS",
+    "clue": "It's the only number whose name in English has its letters in alphabetical order",
+    "answer": "Forty",
+    "seconds": 30
+  }
+}
