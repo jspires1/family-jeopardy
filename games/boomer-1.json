@@ -12,13 +12,13 @@
       ]
     },
     {
-      "name": "\"OK, Boomer\"",
+      "name": "Boomer Texting 101",
       "clues": [
-        { "value": 200,   "clue": "This 2-word comeback became Gen Z's viral reply to older folks in 2019", "answer": "OK, Boomer" },
-        { "value": 400,   "clue": "Boomers are teased for typing whole texts in these, which reads like SHOUTING", "answer": "All caps" },
-        { "value": 600,   "clue": "Boomers end every text like a letter, signing this, even though your phone already shows who sent it", "answer": "Their name" },
-        { "value": 800,   "clue": "Instead of texting, boomers leave you one of these, which nobody under 40 listens to", "answer": "Voicemail" },
-        { "value": 1000,  "clue": "Boomers love sharing Facebook memes starring these yellow, goggle-wearing \"Despicable Me\" characters", "answer": "Minions" }
+        { "value": 200,   "clue": "Boomers are teased for typing whole texts in these, which reads like SHOUTING", "answer": "All caps" },
+        { "value": 400,   "clue": "Some boomers famously thought \"LOL\" meant this sweet phrase, not \"laugh out loud\"", "answer": "Lots of love" },
+        { "value": 600,   "clue": "Gen Z finds these trailing dots at the end of a boomer's \"Thanks...\" downright ominous", "answer": "Ellipses" },
+        { "value": 800,   "clue": "Boomers end every text like a letter, signing this, even though your phone already shows who sent it", "answer": "Their name" },
+        { "value": 1000,  "clue": "Instead of texting, boomers leave you one of these, which nobody under 40 listens to", "answer": "Voicemail" }
       ]
     },
     {
@@ -35,10 +35,10 @@
       "name": "Gen Z Slang",
       "clues": [
         { "value": 200,   "clue": "To say \"no lie,\" you say \"no\" this", "answer": "Cap" },
-        { "value": 400,   "clue": "Charm or flirting skill, short for \"charisma\"", "answer": "Rizz" },
-        { "value": 600,   "clue": "Something just average or kind of disappointing", "answer": "Mid" },
-        { "value": 800,   "clue": "Short for \"suspicious,\" popularized by the game \"Among Us\"", "answer": "Sus" },
-        { "value": 1000,  "clue": "If the food is really, really good, it's this", "answer": "Bussin'" }
+        { "value": 400,   "clue": "Oxford's 2023 Word of the Year, it's short for \"charisma\"", "answer": "Rizz" },
+        { "value": 600,   "clue": "To totally lose your cool and act reckless is to \"crash\" this", "answer": "Out" },
+        { "value": 800,   "clue": "Dictionary.com's 2025 Word of the Year is this two-number phrase that kids yell and that means... basically nothing", "answer": "6-7" },
+        { "value": 1000,  "clue": "\"Farming\" this means striking a cool pose to look effortlessly impressive", "answer": "Aura" }
       ]
     },
     {
@@ -81,7 +81,7 @@
           { "value": 800,   "clue": "She sang \"Bad Guy\" and writes songs with her brother Finneas", "answer": "Billie Eilish" },
           { "value": 1200,  "clue": "Her first big hit was \"Drivers License\" in 2021", "answer": "Olivia Rodrigo" },
           { "value": 1600,  "clue": "Her 2024 song \"Espresso\" was the summer's big hit", "answer": "Sabrina Carpenter" },
-          { "value": 2000,  "clue": "This Puerto Rican star was the first Spanish-language act to be Spotify's most-streamed artist of the year", "answer": "Bad Bunny" }
+          { "value": 2000,  "clue": "This Puerto Rican star headlined the Super Bowl halftime show in February 2026", "answer": "Bad Bunny" }
         ]
       },
       {
@@ -121,7 +121,7 @@
           { "value": 800,   "clue": "To boomers it means \"OK,\" but younger people often read the thumbs-up as this kind of rude", "answer": "Passive-aggressive" },
           { "value": 1200,  "clue": "The 🐐 emoji means someone is this, an acronym", "answer": "The GOAT (greatest of all time)" },
           { "value": 1600,  "clue": "Gen Z calls this crying-laughing emoji 😂 \"cringe\" because millennials use it so much; give its official name", "answer": "Face with tears of joy" },
-          { "value": 2000,  "clue": "The 💅 nail-painting emoji is used to show you're feeling this, calm and unbothered", "answer": "Sassy / confident" }
+          { "value": 2000,  "clue": "Sending the 🍿 emoji means you're doing this while drama unfolds in the group chat", "answer": "Watching / enjoying the drama" }
         ]
       }
     ]

@@ -75,13 +75,13 @@
         ]
       },
       {
-        "name": "Famous Memes",
+        "name": "Gone Viral",
         "clues": [
-          { "value": 400,   "clue": "The \"Doge\" meme stars a dog of this Japanese breed", "answer": "Shiba Inu" },
+          { "value": 400,   "clue": "\"Rickrolling\" tricks people into watching this singer's 1987 music video", "answer": "Rick Astley" },
           { "value": 800,   "clue": "In the \"This Is Fine\" meme, a cartoon dog sips coffee in a room that's on this", "answer": "Fire" },
-          { "value": 1200,  "clue": "\"Rickrolling\" tricks people into watching this singer's 1987 music video", "answer": "Rick Astley" },
-          { "value": 1600,  "clue": "Kermit sipping this drink says \"But that's none of my business\"", "answer": "Tea" },
-          { "value": 2000,  "clue": "The 2014 Ice Bucket Challenge raised money to fight this disease", "answer": "ALS" }
+          { "value": 1200,  "clue": "In 2025 the internet hotly debated whether 100 men could beat one of these animals in a fight", "answer": "A gorilla" },
+          { "value": 1600,  "clue": "A CEO got caught hugging a coworker on the \"kiss cam\" at this British band's 2025 concert", "answer": "Coldplay" },
+          { "value": 2000,  "clue": "Punch, a baby monkey in Japan, went viral in 2026 clinging to a stuffed orangutan from this store", "answer": "IKEA" }
         ]
       },
       {
@@ -115,13 +115,13 @@
         ]
       },
       {
-        "name": "Tech Talk",
+        "name": "Trending Now",
         "clues": [
-          { "value": 400,   "clue": "Apple's wireless earbuds", "answer": "AirPods" },
-          { "value": 800,   "clue": "The app young people use to pay friends back, with emoji in the memo", "answer": "Venmo" },
-          { "value": 1200,  "clue": "Amazon's voice assistant", "answer": "Alexa" },
-          { "value": 1600,  "clue": "To \"ghost\" someone means to do this", "answer": "Stop replying with no explanation" },
-          { "value": 2000,  "clue": "This AI chatbot from OpenAI launched in November 2022", "answer": "ChatGPT" }
+          { "value": 400,   "clue": "This AI chatbot from OpenAI launched in November 2022 and now writes everyone's homework", "answer": "ChatGPT" },
+          { "value": 800,   "clue": "These toothy little Pop Mart monster dolls dangled from every purse in 2025", "answer": "Labubu" },
+          { "value": 1200,  "clue": "The viral pistachio-filled chocolate bar is named for this Middle Eastern city", "answer": "Dubai" },
+          { "value": 1600,  "clue": "In 2025, millions used AI to turn their photos into the dreamy style of this Japanese animation studio", "answer": "Studio Ghibli" },
+          { "value": 2000,  "clue": "In October 2025, thieves stole crown jewels from this Paris museum in under 8 minutes", "answer": "The Louvre" }
         ]
       }
     ]
