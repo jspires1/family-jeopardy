@@ -1,0 +1,135 @@
+{
+  "title": "Boomers vs. the Kids 1",
+  "categories": [
+    {
+      "name": "Classic TV",
+      "clues": [
+        { "value": 200,   "clue": "Lucy and Ricky Ricardo starred in this sitcom", "answer": "I Love Lucy" },
+        { "value": 400,   "clue": "Sheriff Andy Taylor's jumpy deputy in Mayberry", "answer": "Barney Fife" },
+        { "value": 600,   "clue": "Marshal Matt Dillon kept the peace in Dodge City for 20 seasons on this Western", "answer": "Gunsmoke" },
+        { "value": 800,   "clue": "The Beaver's big brother on \"Leave It to Beaver\"", "answer": "Wally Cleaver" },
+        { "value": 1000,  "clue": "Rod Serling took viewers to \"another dimension\" on this show", "answer": "The Twilight Zone" }
+      ]
+    },
+    {
+      "name": "\"OK, Boomer\"",
+      "clues": [
+        { "value": 200,   "clue": "This 2-word comeback became Gen Z's viral reply to older folks in 2019", "answer": "OK, Boomer" },
+        { "value": 400,   "clue": "Boomers are teased for typing whole texts in these, which reads like SHOUTING", "answer": "All caps" },
+        { "value": 600,   "clue": "Boomers end every text like a letter, signing this, even though your phone already shows who sent it", "answer": "Their name" },
+        { "value": 800,   "clue": "Instead of texting, boomers leave you one of these, which nobody under 40 listens to", "answer": "Voicemail" },
+        { "value": 1000,  "clue": "Boomers love sharing Facebook memes starring these yellow, goggle-wearing \"Despicable Me\" characters", "answer": "Minions" }
+      ]
+    },
+    {
+      "name": "Rock 'n' Roll",
+      "clues": [
+        { "value": 200,   "clue": "The King of Rock 'n' Roll", "answer": "Elvis Presley" },
+        { "value": 400,   "clue": "\"Johnny B. Goode\" was a hit for this duck-walking guitarist", "answer": "Chuck Berry" },
+        { "value": 600,   "clue": "The Beatles made their famous U.S. TV debut in February 1964 on this Sunday night show", "answer": "The Ed Sullivan Show" },
+        { "value": 800,   "clue": "Don McLean called the 1959 plane crash that killed Buddy Holly \"the day\" this happened", "answer": "The music died" },
+        { "value": 1000,  "clue": "Diana Ross led this Motown girl group", "answer": "The Supremes" }
+      ]
+    },
+    {
+      "name": "Gen Z Slang",
+      "clues": [
+        { "value": 200,   "clue": "To say \"no lie,\" you say \"no\" this", "answer": "Cap" },
+        { "value": 400,   "clue": "Charm or flirting skill, short for \"charisma\"", "answer": "Rizz" },
+        { "value": 600,   "clue": "Something just average or kind of disappointing", "answer": "Mid" },
+        { "value": 800,   "clue": "Short for \"suspicious,\" popularized by the game \"Among Us\"", "answer": "Sus" },
+        { "value": 1000,  "clue": "If the food is really, really good, it's this", "answer": "Bussin'" }
+      ]
+    },
+    {
+      "name": "Classic Cars",
+      "clues": [
+        { "value": 200,   "clue": "Ford's 1964 \"pony car\" named for a wild horse", "answer": "Mustang" },
+        { "value": 400,   "clue": "Volkswagen's little car nicknamed for an insect", "answer": "Beetle" },
+        { "value": 600,   "clue": "Ford's famous 1958 flop was named for Henry Ford's son", "answer": "Edsel" },
+        { "value": 800,   "clue": "Chevrolet's sporty fiberglass two-seater, introduced in 1953", "answer": "Corvette" },
+        { "value": 1000,  "clue": "Pontiac's 1964 muscle car, nicknamed \"the Goat\"", "answer": "GTO" }
+      ]
+    },
+    {
+      "name": "Social Media",
+      "clues": [
+        { "value": 200,   "clue": "The short-video app famous for dance trends", "answer": "TikTok" },
+        { "value": 400,   "clue": "The app with a ghost logo, where photos disappear", "answer": "Snapchat" },
+        { "value": 600,   "clue": "In 2023, Twitter was renamed this single letter", "answer": "X" },
+        { "value": 800,   "clue": "To \"slide into\" someone's these is to message them privately", "answer": "DMs" },
+        { "value": 1000,  "clue": "This app makes everyone post a front-and-back camera photo at the same random time each day", "answer": "BeReal" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Movie Stars",
+        "clues": [
+          { "value": 400,   "clue": "He was known as \"The Duke\"", "answer": "John Wayne" },
+          { "value": 800,   "clue": "She sang \"Moon River\" in \"Breakfast at Tiffany's\"", "answer": "Audrey Hepburn" },
+          { "value": 1200,  "clue": "He played Benjamin Braddock in \"The Graduate\"", "answer": "Dustin Hoffman" },
+          { "value": 1600,  "clue": "The \"Rebel Without a Cause\" star who died in 1955 at just 24", "answer": "James Dean" },
+          { "value": 2000,  "clue": "She played Mrs. Robinson in \"The Graduate\"", "answer": "Anne Bancroft" }
+        ]
+      },
+      {
+        "name": "Pop Stars Today",
+        "clues": [
+          { "value": 400,   "clue": "The singer behind the record-breaking \"Eras Tour\"", "answer": "Taylor Swift" },
+          { "value": 800,   "clue": "She sang \"Bad Guy\" and writes songs with her brother Finneas", "answer": "Billie Eilish" },
+          { "value": 1200,  "clue": "Her first big hit was \"Drivers License\" in 2021", "answer": "Olivia Rodrigo" },
+          { "value": 1600,  "clue": "Her 2024 song \"Espresso\" was the summer's big hit", "answer": "Sabrina Carpenter" },
+          { "value": 2000,  "clue": "This Puerto Rican star was the first Spanish-language act to be Spotify's most-streamed artist of the year", "answer": "Bad Bunny" }
+        ]
+      },
+      {
+        "name": "The 1960s",
+        "clues": [
+          { "value": 400,   "clue": "Woodstock was held on a farm in this state", "answer": "New York" },
+          { "value": 800,   "clue": "Martin Luther King Jr.'s famous 1963 speech", "answer": "\"I Have a Dream\"" },
+          { "value": 1200,  "clue": "The 13-day 1962 standoff over Soviet missiles 90 miles from Florida", "answer": "The Cuban Missile Crisis" },
+          { "value": 1600,  "clue": "This president founded the Peace Corps in 1961", "answer": "John F. Kennedy" },
+          { "value": 2000,  "clue": "San Francisco's 1967 \"Summer of\" this", "answer": "Love" }
+        ]
+      },
+      {
+        "name": "Video Games",
+        "clues": [
+          { "value": 400,   "clue": "The block-building game with creepers and diamonds", "answer": "Minecraft" },
+          { "value": 800,   "clue": "The battle royale game known for its victory dances", "answer": "Fortnite" },
+          { "value": 1200,  "clue": "Nintendo's mustached plumber", "answer": "Mario" },
+          { "value": 1600,  "clue": "In this game, crewmates on a spaceship try to find the \"impostor\"", "answer": "Among Us" },
+          { "value": 2000,  "clue": "In 2016, people walked around outside catching creatures on their phones in this game", "answer": "Pokémon Go" }
+        ]
+      },
+      {
+        "name": "Sock Hop Slang",
+        "clues": [
+          { "value": 400,   "clue": "If you were cool, you were this, also a word for part of your pelvis", "answer": "Hip" },
+          { "value": 800,   "clue": "\"See you later,\" this reptile", "answer": "Alligator" },
+          { "value": 1200,  "clue": "This shape described an uncool, uptight person", "answer": "Square" },
+          { "value": 1600,  "clue": "Something terrific was \"the cat's\" these", "answer": "Pajamas" },
+          { "value": 2000,  "clue": "If you were looking for trouble, you were \"cruisin' for a\" this", "answer": "Bruisin'" }
+        ]
+      },
+      {
+        "name": "Emoji Meanings",
+        "clues": [
+          { "value": 400,   "clue": "Gen Z sends the skull emoji to mean they're \"dead\" from doing this", "answer": "Laughing" },
+          { "value": 800,   "clue": "To boomers it means \"OK,\" but younger people often read the thumbs-up as this kind of rude", "answer": "Passive-aggressive" },
+          { "value": 1200,  "clue": "The 🐐 emoji means someone is this, an acronym", "answer": "The GOAT (greatest of all time)" },
+          { "value": 1600,  "clue": "Gen Z calls this crying-laughing emoji 😂 \"cringe\" because millennials use it so much; give its official name", "answer": "Face with tears of joy" },
+          { "value": 2000,  "clue": "The 💅 nail-painting emoji is used to show you're feeling this, calm and unbothered", "answer": "Sassy / confident" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Presidents",
+    "clue": "In a famous 1952 TV speech, this future president said his family would keep their dog Checkers",
+    "answer": "Richard Nixon",
+    "seconds": 30
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "title": "Boomers vs. the Kids 3",
+  "categories": [
+    {
+      "name": "Game Shows",
+      "clues": [
+        { "value": 200,   "clue": "\"Come on down!\" was the call on this show", "answer": "The Price Is Right" },
+        { "value": 400,   "clue": "Monty Hall hosted \"Let's Make a\" this", "answer": "Deal" },
+        { "value": 600,   "clue": "Bob ___ hosted \"The Newlywed Game\"", "answer": "Eubanks" },
+        { "value": 800,   "clue": "Gene Rayburn hosted this fill-in-the-blank celebrity panel show", "answer": "Match Game" },
+        { "value": 1000,  "clue": "He was the original host of \"Jeopardy!\" in 1964", "answer": "Art Fleming" }
+      ]
+    },
+    {
+      "name": "Boomer Tech Struggles",
+      "clues": [
+        { "value": 200,   "clue": "On FaceTime, boomers hold the phone so low you mostly see up this", "answer": "Their nose" },
+        { "value": 400,   "clue": "Boomers are known to print out these, just to read them", "answer": "Emails" },
+        { "value": 600,   "clue": "Boomers reply \"Who is this?\" to their own kids because they never saved these", "answer": "Contacts" },
+        { "value": 800,   "clue": "Some boomers politely end their Google searches with these two words", "answer": "Thank you" },
+        { "value": 1000,  "clue": "Many boomer emails end with \"Sent from my\" this, because they never changed the default", "answer": "iPhone" }
+      ]
+    },
+    {
+      "name": "Saturday Morning Cartoons",
+      "clues": [
+        { "value": 200,   "clue": "He yelled \"Yabba dabba doo!\"", "answer": "Fred Flintstone" },
+        { "value": 400,   "clue": "The space-age cartoon family with a robot maid named Rosie", "answer": "The Jetsons" },
+        { "value": 600,   "clue": "Rocky the Flying Squirrel's moose pal", "answer": "Bullwinkle" },
+        { "value": 800,   "clue": "He was \"smarter than the average bear\"", "answer": "Yogi Bear" },
+        { "value": 1000,  "clue": "Mr. Peabody's boy, who rode in the WABAC machine", "answer": "Sherman" }
+      ]
+    },
+    {
+      "name": "Say It Like Gen Z",
+      "clues": [
+        { "value": 200,   "clue": "\"Slay\" means you did this", "answer": "Did something amazing" },
+        { "value": 400,   "clue": "\"Delulu\" is short for this", "answer": "Delusional" },
+        { "value": 600,   "clue": "\"Touch grass\" is advice to do this", "answer": "Go outside / get off the internet" },
+        { "value": 800,   "clue": "A \"situationship\" is a romance that isn't this yet", "answer": "Official" },
+        { "value": 1000,  "clue": "\"It's giving...\" means it has this, the feel of something", "answer": "A vibe" }
+      ]
+    },
+    {
+      "name": "Fashion Fads",
+      "clues": [
+        { "value": 200,   "clue": "The short skirt of the swinging '60s", "answer": "Miniskirt" },
+        { "value": 400,   "clue": "Pants that flare out wide at the bottom", "answer": "Bell-bottoms" },
+        { "value": 600,   "clue": "A 1950s felt skirt often decorated with a dog", "answer": "Poodle skirt" },
+        { "value": 800,   "clue": "A tall 1960s hairdo named for an insect's home", "answer": "Beehive" },
+        { "value": 1000,  "clue": "This skinny British model was the face of the '60s", "answer": "Twiggy" }
+      ]
+    },
+    {
+      "name": "Movies the Kids Love",
+      "clues": [
+        { "value": 200,   "clue": "In \"Mean Girls,\" \"On Wednesdays we wear\" this color", "answer": "Pink" },
+        { "value": 400,   "clue": "He's \"the boy who lived\"", "answer": "Harry Potter" },
+        { "value": 600,   "clue": "This 2013 Disney movie gave us \"Let It Go\"", "answer": "Frozen" },
+        { "value": 800,   "clue": "He voiced Donkey in \"Shrek\"", "answer": "Eddie Murphy" },
+        { "value": 1000,  "clue": "This 2008 movie starring Robert Downey Jr. launched the Marvel movie universe", "answer": "Iron Man" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Crooners & Divas",
+        "clues": [
+          { "value": 400,   "clue": "\"Ol' Blue Eyes\"", "answer": "Frank Sinatra" },
+          { "value": 800,   "clue": "He sang \"White Christmas\" in \"Holiday Inn\"", "answer": "Bing Crosby" },
+          { "value": 1200,  "clue": "Sinatra, Dean Martin and Sammy Davis Jr. were part of this gang", "answer": "The Rat Pack" },
+          { "value": 1600,  "clue": "She sang \"Que Sera, Sera\"", "answer": "Doris Day" },
+          { "value": 2000,  "clue": "He sang \"Unforgettable\" and was Natalie's father", "answer": "Nat King Cole" }
+        ]
+      },
+      {
+        "name": "Gen Z vs. Millennials",
+        "clues": [
+          { "value": 400,   "clue": "Gen Z mocks millennials' side part; they wear their hair parted this way", "answer": "In the middle" },
+          { "value": 800,   "clue": "Gen Z declared these tight jeans \"out\"", "answer": "Skinny jeans" },
+          { "value": 1200,  "clue": "These foam clogs with holes came back in style, decorated with Jibbitz charms", "answer": "Crocs" },
+          { "value": 1600,  "clue": "Gen Z teases millennials for wearing these short socks that hide in your shoes", "answer": "Ankle socks" },
+          { "value": 2000,  "clue": "Gen Z laughs at the millennial \"pause\" at the start of these short videos", "answer": "TikToks / videos" }
+        ]
+      },
+      {
+        "name": "Finish the Catchphrase",
+        "clues": [
+          { "value": 400,   "clue": "Ralph Kramden: \"To the moon,\" ___!", "answer": "Alice" },
+          { "value": 800,   "clue": "Edward R. Murrow: \"Good night, and good\" ___", "answer": "Luck" },
+          { "value": 1200,  "clue": "The robot on \"Lost in Space\": \"Danger,\" ___!", "answer": "Will Robinson" },
+          { "value": 1600,  "clue": "Detective Joe Friday: \"Just the facts,\" ___", "answer": "Ma'am" },
+          { "value": 2000,  "clue": "Maxwell Smart: \"Sorry about that,\" ___", "answer": "Chief" }
+        ]
+      },
+      {
+        "name": "There's an App for That",
+        "clues": [
+          { "value": 400,   "clue": "Swipe right if you like them on this dating app", "answer": "Tinder" },
+          { "value": 800,   "clue": "The ride-hailing app that replaced calling a taxi", "answer": "Uber" },
+          { "value": 1200,  "clue": "This food delivery app's name sounds like knocking and running", "answer": "DoorDash" },
+          { "value": 1600,  "clue": "Gamers chat on this app, named for a lack of harmony", "answer": "Discord" },
+          { "value": 2000,  "clue": "This Google-owned site is where \"vloggers\" post their videos", "answer": "YouTube" }
+        ]
+      },
+      {
+        "name": "Brands We Grew Up With",
+        "clues": [
+          { "value": 400,   "clue": "\"Snap! Crackle! Pop!\" cereal", "answer": "Rice Krispies" },
+          { "value": 800,   "clue": "Mr. Whipple begged shoppers, \"Please don't squeeze the\" this", "answer": "Charmin" },
+          { "value": 1200,  "clue": "Tony the Tiger said they're \"Grrreat!\"", "answer": "Frosted Flakes" },
+          { "value": 1600,  "clue": "Madge the manicurist said \"You're soaking in it!\" about this dish soap", "answer": "Palmolive" },
+          { "value": 2000,  "clue": "This detergent fought \"ring around the collar\"", "answer": "Wisk" }
+        ]
+      },
+      {
+        "name": "Influencer Culture",
+        "clues": [
+          { "value": 400,   "clue": "This youngest Kardashian-Jenner sister built a makeup empire on lip kits", "answer": "Kylie Jenner" },
+          { "value": 800,   "clue": "YouTube's MrBeast is known for giving away huge sums of this", "answer": "Money" },
+          { "value": 1200,  "clue": "Videos of people opening new products on camera are called this", "answer": "Unboxing" },
+          { "value": 1600,  "clue": "When a reply gets more likes than the original post, the poster got this", "answer": "Ratioed" },
+          { "value": 2000,  "clue": "Influencers say this two-word phrase at the end of videos: \"Like and\" this", "answer": "Subscribe" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Christmas TV",
+    "clue": "This 1964 stop-motion special features Hermey, an elf who wants to be a dentist",
+    "answer": "Rudolph the Red-Nosed Reindeer",
+    "seconds": 30
+  }
+}
