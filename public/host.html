@@ -82,7 +82,12 @@
   </div>
   <div class="card"><h3>Scores</h3><div id="scores"></div>
     <div style="margin-top:8px"><button class="b-n" id="bReset">Reset scores</button></div></div>
-  <div class="card"><h3>Players</h3><div id="players"></div>
+  <div class="card"><h3>Players</h3>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">
+      <select id="teamCount"><option value="2">2 teams</option><option value="3">3 teams</option><option value="4">4 teams</option><option value="5">5 teams</option><option value="6">6 teams</option></select>
+      <button class="b-g" id="bRandTeams">🎲 Random teams</button><button class="b-n" id="bSolo">Everyone solo</button></div>
+    <p style="font-size:13px;opacity:.8;margin:0 0 6px">Custom teams: type a team name next to a player (blank = solo) and press Enter.</p>
+    <datalist id="teamList"></datalist><div id="players"></div>
     <div style="margin-top:8px"><button class="b-no" id="bClear">Remove all players</button></div></div>
   <div class="card"><h3>Game</h3>
     <div style="display:flex;gap:8px"><select id="games" style="flex:1;min-width:0"></select><button class="b-n" id="bLoad">Load / restart</button></div>
@@ -192,10 +197,19 @@ function render(s) {
   $('scores').querySelectorAll('button[data-ctl]').forEach(el => el.onclick = () => send({ t: 'setControl', key: el.dataset.ctl }));
 
   // ---- players
-  $('players').innerHTML = s.host.players.length ? s.host.players.map(p => `<div class="row">
-    <div class="nm ${p.on ? '' : 'off'}">${esc(p.name)} <small>${p.team ? esc(p.team) : 'solo'}${p.on ? '' : ' · offline'}</small></div>
+  $('teamList').innerHTML = s.teams.map(t => `<option value="${esc(t)}">`).join('');
+  const typing = document.activeElement && document.activeElement.classList.contains('tm');
+  if (!typing) $('players').innerHTML = s.host.players.length ? s.host.players.map(p => `<div class="row">
+    <div class="nm ${p.on ? '' : 'off'}">${esc(p.name)}${p.on ? '' : ' <small>offline</small>'}</div>
+    <input class="tm" list="teamList" data-id="${esc(p.id)}" value="${esc(p.team)}" placeholder="solo" maxlength="20" style="width:160px;padding:4px 6px;font-size:14px">
     <button data-id="${esc(p.id)}" style="background:var(--red)">Remove</button></div>`).join('') : '<small>No one has joined yet.</small>';
-  $('players').querySelectorAll('button').forEach(el => el.onclick = () => confirm('Remove this player? Their phone goes back to the join screen.') && send({ t: 'kick', id: el.dataset.id }));
+  $('bRandTeams').disabled = $('bSolo').disabled = !s.host.players.length;
+  if (!typing) $('players').querySelectorAll('input.tm').forEach(el => {
+    const set = () => { if (el.value.trim() !== (S.host.players.find(p => p.id === el.dataset.id) || {}).team) send({ t: 'setTeam', id: el.dataset.id, team: el.value }); };
+    el.onkeydown = e => { if (e.key === 'Enter') { set(); el.blur(); } e.stopPropagation(); };
+    el.onchange = set;
+  });
+  if (!typing) $('players').querySelectorAll('button').forEach(el => el.onclick = () => confirm('Remove this player? Their phone goes back to the join screen.') && send({ t: 'kick', id: el.dataset.id }));
 
   // ---- game picker
   const g = $('games'); if (document.activeElement !== g) g.innerHTML = s.host.games.map(f => `<option value="${esc(f.file)}" ${f.file === s.host.gameFile ? 'selected' : ''}>${esc(f.title)}</option>`).join('');
@@ -229,6 +243,8 @@ $('fjReveal').onclick = () => send({ t: 'fjReveal' });
 $('fjFinish').onclick = () => send({ t: 'fjFinish' });
 $('fjCancel').onclick = () => confirm('Cancel Final Jeopardy and go back to the board? Wagers and answers are discarded.') && send({ t: 'fjCancel' });
 
+$('bRandTeams').onclick = () => confirm(`Shuffle everyone into ${$('teamCount').value} random teams? This resets all scores.`) && send({ t: 'randomTeams', count: +$('teamCount').value });
+$('bSolo').onclick = () => confirm('Take everyone off their teams so they play solo?') && send({ t: 'allSolo' });
 $('bClear').onclick = () => confirm('Remove ALL players and clear scores? Everyone will need to join again.') && send({ t: 'clearPlayers' });
 $('bOpen').onclick = () => send({ t: 'open' });
 $('bOk').onclick = () => send({ t: 'correct' });

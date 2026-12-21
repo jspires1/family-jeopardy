@@ -224,6 +224,21 @@ function restore(s) {
 // ---------- actions ----------
 function closeClue() { phase = 'board'; cur = null; buzzKey = buzzName = null; ddWager = null; locked = new Set(); }
 
+const TEAM_NAMES = ['Team Tinsel', 'Team Eggnog', 'Team Mistletoe', 'Team Fruitcake', 'Team Jingle', 'Team Snowball', 'Team Krampus', 'Team Grinch'];
+function assignTeam(p, team) {
+  team = String(team || '').trim().slice(0, 20);
+  if (team) { const l = team.toLowerCase(); if (!teamNames.has(l)) teamNames.set(l, team); team = teamNames.get(l); }
+  if (team === p.team) { p.hostSet = true; return; }
+  if (!p.team) scores.delete(entKey(p));       // a solo score doesn't follow you onto a team
+  p.team = team; p.hostSet = true;
+  if (buzzKey && !entities().some(e => e.key === buzzKey)) { buzzKey = buzzName = null; if (phase === 'answering') phase = 'open'; }
+  if (control && !entities().some(e => e.key === control)) control = null;
+}
+function tidyTeams() { // forget team names nobody is on anymore (phones show these as suggestions)
+  const used = new Set([...players.values()].map(p => p.team.toLowerCase()).filter(Boolean));
+  for (const l of [...teamNames.keys()]) if (!used.has(l)) teamNames.delete(l);
+}
+
 function removePlayer(id) {
   const p = players.get(id); if (!p) return;
   players.delete(id); kicked.add(id);
@@ -318,6 +333,17 @@ const hostActions = {
   undo: { run: () => { const s = undoStack.pop(); if (s) restore(s); } },
   toggleJoin: { run: () => { showJoin = !showJoin; } },
   kick: { run: m => removePlayer(String(m.id)) },
+  // teams set by the host (random or by hand); these win over what the phone typed
+  setTeam: { run: m => { const p = players.get(String(m.id)); if (p) assignTeam(p, m.team); tidyTeams(); } },
+  randomTeams: { run: m => {
+    const n = Math.max(2, Math.min(6, Math.round(Number(m.count) || 2)));
+    const list = [...players.values()].filter(p => p.on);
+    for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
+    const names = TEAM_NAMES.slice().sort(() => Math.random() - 0.5).slice(0, n);
+    scores.clear(); control = null;
+    list.forEach((p, i) => assignTeam(p, names[i % n])); tidyTeams();
+  } },
+  allSolo: { run: () => { for (const p of players.values()) assignTeam(p, ''); tidyTeams(); } },
   clearPlayers: { run: () => { for (const id of [...players.keys()]) removePlayer(id); scores.clear(); teamNames.clear(); control = null; showJoin = true; undoStack = []; } },
 };
 
@@ -358,7 +384,9 @@ function join(client, m) {
   const name = String(m.name || '').trim().slice(0, 20) || 'Player';
   let team = String(m.team || '').trim().slice(0, 20);
   if (team) { const l = team.toLowerCase(); if (!teamNames.has(l)) teamNames.set(l, team); team = teamNames.get(l); }
-  players.set(id, { id, name, team, on: true });
+  const old = players.get(id);
+  if (old && old.hostSet) team = old.team; // the host put them on a team: keep it when the phone reconnects
+  players.set(id, { id, name, team, on: true, hostSet: !!(old && old.hostSet) });
   client.id = id;
   return true;
 }

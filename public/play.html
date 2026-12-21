@@ -156,6 +156,7 @@ function render(s) {
   }
   S = s;
   const myKey = s.me && s.me.key, ent = s.ents.find(e => e.key === myKey);
+  if (s.me && s.me.team !== me.team) { me.team = s.me.team; localStorage.me = JSON.stringify(me); } // the host may move you
   $('who').textContent = me.team ? `${me.name} · ${me.team}` : me.name;
   $('sc').textContent = ent ? money(ent.score) : '$0';
   const mine = myKey && s.buzz === myKey;
