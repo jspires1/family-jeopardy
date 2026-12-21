@@ -1,0 +1,135 @@
+{
+  "title": "After Dark (raunchy meme edition, 18+)",
+  "categories": [
+    {
+      "name": "Sounds Dirty, But Isn't",
+      "clues": [
+        { "value": 200,   "clue": "A male donkey is called this, which is also a very common guy's name", "answer": "Jack" },
+        { "value": 400,   "clue": "A titmouse is a type of this", "answer": "Bird" },
+        { "value": 600,   "clue": "The blue-footed ___ is a seabird whose name gets snickers at every zoo", "answer": "Booby" },
+        { "value": 800,   "clue": "This British steamed pudding full of currants has a name that makes Americans giggle", "answer": "Spotted dick" },
+        { "value": 1000,  "clue": "In 2021 this Austrian village renamed itself \"Fugging\" because tourists kept stealing its signs", "answer": "Fucking" }
+      ]
+    },
+    {
+      "name": "Meme Lords",
+      "clues": [
+        { "value": 200,   "clue": "In this stock-photo meme, a guy turns to check out another woman while his girlfriend glares at him", "answer": "Distracted Boyfriend" },
+        { "value": 400,   "clue": "This Shiba Inu meme became a cryptocurrency (\"much wow, such coin\")", "answer": "Doge" },
+        { "value": 600,   "clue": "In this 2019 meme, a screaming woman is paired with a confused white cat at a dinner table", "answer": "Woman Yelling at a Cat" },
+        { "value": 800,   "clue": "This grinning rage-comic face asks \"Problem?\"", "answer": "Trollface" },
+        { "value": 1000,  "clue": "This gorilla, shot at a zoo in 2016, became one of the internet's biggest memes", "answer": "Harambe" }
+      ]
+    },
+    {
+      "name": "Drunk History",
+      "clues": [
+        { "value": 200,   "clue": "A \"boilermaker\" is a shot of whiskey dropped into a glass of this", "answer": "Beer" },
+        { "value": 400,   "clue": "Despite its name, this Munich beer festival starts in September", "answer": "Oktoberfest" },
+        { "value": 600,   "clue": "Worldwide drinking of this Irish stout roughly doubles on St. Patrick's Day", "answer": "Guinness" },
+        { "value": 800,   "clue": "Prohibition ended in 1933 with this numbered amendment", "answer": "The 21st" },
+        { "value": 1000,  "clue": "Legend says Dom Perignon shouted \"I am drinking the stars!\" the first time he tasted this", "answer": "Champagne" }
+      ]
+    },
+    {
+      "name": "Gross Anatomy",
+      "clues": [
+        { "value": 200,   "clue": "The average person does this 14 to 23 times a day, whether they admit it or not", "answer": "Fart" },
+        { "value": 400,   "clue": "Doctors call it borborygmus; you call it this, when you skip lunch", "answer": "Stomach growling" },
+        { "value": 600,   "clue": "This British scale ranks your poop from Type 1 to Type 7", "answer": "Bristol Stool Chart" },
+        { "value": 800,   "clue": "\"Sternutation\" is the medical word for this", "answer": "Sneezing" },
+        { "value": 1000,  "clue": "Farts smell like rotten eggs mostly because of this sulfur gas", "answer": "Hydrogen sulfide" }
+      ]
+    },
+    {
+      "name": "Swipe Right",
+      "clues": [
+        { "value": 200,   "clue": "This dating app says it is \"designed to be deleted\"", "answer": "Hinge" },
+        { "value": 400,   "clue": "Cutting off all contact without explanation, like you died", "answer": "Ghosting" },
+        { "value": 600,   "clue": "This dating site's slogan: \"City folks just don't get it\"", "answer": "FarmersOnly" },
+        { "value": 800,   "clue": "Sending just enough flirty texts to keep someone hanging, like leaving crumbs on a trail", "answer": "Breadcrumbing" },
+        { "value": 1000,  "clue": "Launched in 1995, this was one of the first big online dating sites", "answer": "Match.com" }
+      ]
+    },
+    {
+      "name": "Euphemisms",
+      "clues": [
+        { "value": 200,   "clue": "\"Netflix and ___\"", "answer": "Chill" },
+        { "value": 400,   "clue": "To kick this is to die", "answer": "The bucket" },
+        { "value": 600,   "clue": "The talk parents dread: \"the birds and the ___\"", "answer": "Bees" },
+        { "value": 800,   "clue": "The walk of ___: heading home the next morning in last night's clothes", "answer": "Shame" },
+        { "value": 1000,  "clue": "Eddie Cantor's 1928 song made \"making\" this mean getting frisky; later it became a joke cushion", "answer": "Whoopee" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Celebrity Scandals",
+        "clues": [
+          { "value": 400,   "clue": "At the 2022 Oscars, Will Smith slapped this comedian", "answer": "Chris Rock" },
+          { "value": 800,   "clue": "Janet Jackson's 2004 Super Bowl halftime moment gave us this two-word phrase", "answer": "Wardrobe malfunction" },
+          { "value": 1200,  "clue": "Hugh Grant was arrested in 1995 with a sex worker on this famous Hollywood street", "answer": "Sunset Boulevard" },
+          { "value": 1600,  "clue": "This rocker bit the head off a bat onstage in 1982, saying he thought it was rubber", "answer": "Ozzy Osbourne" },
+          { "value": 2000,  "clue": "At the 2016 Olympics, this swimmer claimed he was robbed at gunpoint; he had actually trashed a gas station bathroom", "answer": "Ryan Lochte" }
+        ]
+      },
+      {
+        "name": "Innuendo Kitchen",
+        "clues": [
+          { "value": 400,   "clue": "This purple vegetable's emoji is almost never used to talk about cooking", "answer": "Eggplant" },
+          { "value": 800,   "clue": "The peach emoji usually stands for this body part", "answer": "The butt" },
+          { "value": 1200,  "clue": "\"Deez ___\": the punchline of a 2015 Vine that wouldn't die", "answer": "Nuts" },
+          { "value": 1600,  "clue": "This coffee-soaked Italian dessert's name means \"pick me up\"", "answer": "Tiramisu" },
+          { "value": 2000,  "clue": "Peach schnapps, OJ and cranberry make this cocktail named for doing it somewhere sandy", "answer": "Sex on the Beach" }
+        ]
+      },
+      {
+        "name": "Internet Famous",
+        "clues": [
+          { "value": 400,   "clue": "Haliey Welch went viral in 2024 for this spit-sound phrase in a street interview", "answer": "Hawk Tuah" },
+          { "value": 800,   "clue": "This singer's \"Gangnam Style\" was the first YouTube video to hit a billion views", "answer": "Psy" },
+          { "value": 1200,  "clue": "This Turkish chef became a meme by sprinkling salt down his forearm onto steak", "answer": "Salt Bae" },
+          { "value": 1600,  "clue": "Grumpy Cat's real name was this, which sounds like a condiment", "answer": "Tardar Sauce" },
+          { "value": 2000,  "clue": "In the \"Ermahgerd\" meme, the girl is holding books from this kids' horror series", "answer": "Goosebumps" }
+        ]
+      },
+      {
+        "name": "Sin City",
+        "clues": [
+          { "value": 400,   "clue": "Britney Spears' 2004 Sin City wedding to a childhood friend lasted about this long", "answer": "55 hours" },
+          { "value": 800,   "clue": "Most of the famous Strip isn't technically inside city limits but in this ironically named town", "answer": "Paradise" },
+          { "value": 1200,  "clue": "This casino, home of the dancing fountains, is named for an Italian lake", "answer": "Bellagio" },
+          { "value": 1600,  "clue": "Mike Tyson's pet tiger appeared in this 2009 movie about a lost groom", "answer": "The Hangover" },
+          { "value": 2000,  "clue": "Blackjack strategy says always split these two pairs, which are also the \"dead man's hand\"", "answer": "Aces and eights" }
+        ]
+      },
+      {
+        "name": "Pickup Lines",
+        "clues": [
+          { "value": 400,   "clue": "\"Are you a parking ticket? Because you've got ___ written all over you\"", "answer": "Fine" },
+          { "value": 800,   "clue": "\"Do you have a map? I keep getting ___ in your eyes\"", "answer": "Lost" },
+          { "value": 1200,  "clue": "\"Is your name Google? Because you have everything I've been ___\"", "answer": "Searching for" },
+          { "value": 1600,  "clue": "\"Are you made of copper and tellurium? Because you're ___\" (use the element symbols)", "answer": "Cu-Te" },
+          { "value": 2000,  "clue": "\"Are you a 90-degree angle? Because you're looking ___\"", "answer": "Right" }
+        ]
+      },
+      {
+        "name": "Ask Your Kids",
+        "clues": [
+          { "value": 400,   "clue": "When one tiny habit suddenly kills all attraction, you've caught this", "answer": "The ick" },
+          { "value": 800,   "clue": "A guy who does way too much for someone who isn't interested", "answer": "Simp" },
+          { "value": 1200,  "clue": "A spicy selfie posted just to collect likes", "answer": "Thirst trap" },
+          { "value": 1600,  "clue": "If something is \"mid,\" it's this", "answer": "Mediocre" },
+          { "value": 2000,  "clue": "Twitch streamer Kai Cenat popularized this exclamation for a big backside", "answer": "Gyatt" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Magazines",
+    "clue": "The first issue of his magazine, December 1953, had no date on the cover because he wasn't sure there would be a second one",
+    "answer": "Hugh Hefner",
+    "seconds": 30
+  }
+}
