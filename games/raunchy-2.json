@@ -1,0 +1,135 @@
+{
+  "title": "After Dark 2 (raunchy edition, 18+)",
+  "categories": [
+    {
+      "name": "Hot & Bothered",
+      "clues": [
+        { "value": 200,   "clue": "February's biggest day for lingerie and chocolate sales", "answer": "Valentine's Day" },
+        { "value": 400,   "clue": "Lingerie brand Victoria's ___", "answer": "Secret" },
+        { "value": 600,   "clue": "These \"little blue pills\" were discovered by accident while testing a heart drug", "answer": "Viagra" },
+        { "value": 800,   "clue": "Oysters, chocolate and figs all have a reputation as this kind of food", "answer": "Aphrodisiac" },
+        { "value": 1000,  "clue": "This \"spot\" is named for German gynecologist Ernst Grafenberg", "answer": "The G-spot" }
+      ]
+    },
+    {
+      "name": "Bar Lingo",
+      "clues": [
+        { "value": 200,   "clue": "Ordering whiskey \"neat\" means you want it without this", "answer": "Ice" },
+        { "value": 400,   "clue": "When a bartender says \"86 him,\" they mean do this", "answer": "Cut him off" },
+        { "value": 600,   "clue": "Despite its name, a Long Island Iced Tea has none of this", "answer": "Tea" },
+        { "value": 800,   "clue": "A \"nightcap\" is the last drink before you do this", "answer": "Go to bed" },
+        { "value": 1000,  "clue": "Drinking a beer the morning after to feel better is called \"the hair of\" this", "answer": "The dog" }
+      ]
+    },
+    {
+      "name": "Wild Kingdom After Dark",
+      "clues": [
+        { "value": 200,   "clue": "The male of this bird fans out his tail feathers to get a date", "answer": "Peacock" },
+        { "value": 400,   "clue": "These apes are famous for settling arguments with sex instead of fighting", "answer": "Bonobos" },
+        { "value": 600,   "clue": "During mating, a female praying mantis sometimes does this to the male", "answer": "Bites his head off" },
+        { "value": 800,   "clue": "Zoos in China once showed pandas videos of other pandas mating, nicknamed this", "answer": "Panda porn" },
+        { "value": 1000,  "clue": "Male bedbugs stab females through the belly; scientists call it \"traumatic\" this", "answer": "Insemination" }
+      ]
+    },
+    {
+      "name": "Celebrity Exes",
+      "clues": [
+        { "value": 200,   "clue": "Brad Pitt's two ex-wives are Jennifer Aniston and this actress", "answer": "Angelina Jolie" },
+        { "value": 400,   "clue": "Kim Kardashian's 72-day marriage in 2011 was to this NBA player", "answer": "Kris Humphries" },
+        { "value": 600,   "clue": "Pete Davidson was engaged to this pop singer for a few months in 2018", "answer": "Ariana Grande" },
+        { "value": 800,   "clue": "Taylor Swift's song \"Dear John\" is widely believed to be about this guitarist", "answer": "John Mayer" },
+        { "value": 1000,  "clue": "Elizabeth Taylor married this Welsh actor twice", "answer": "Richard Burton" }
+      ]
+    },
+    {
+      "name": "Office Party Disasters",
+      "clues": [
+        { "value": 200,   "clue": "Getting called to this department on Monday is never good", "answer": "HR" },
+        { "value": 400,   "clue": "The classic office-party move: sitting on this machine and making copies", "answer": "Photocopier" },
+        { "value": 600,   "clue": "The bowl of this at the party has definitely been spiked", "answer": "Punch" },
+        { "value": 800,   "clue": "The email button that has ended careers: \"Reply ___\"", "answer": "All" },
+        { "value": 1000,  "clue": "Jason Bateman and Jennifer Aniston starred in this 2016 movie about a work bash gone wrong", "answer": "Office Christmas Party" }
+      ]
+    },
+    {
+      "name": "Dating Profile Red Flags",
+      "clues": [
+        { "value": 200,   "clue": "Guys on dating apps lie about this measurement more than any other", "answer": "Height" },
+        { "value": 400,   "clue": "\"Looking for my partner in ___\"", "answer": "Crime" },
+        { "value": 600,   "clue": "A guy holding this up on a boat is the most famous dating-profile cliché", "answer": "A fish" },
+        { "value": 800,   "clue": "\"No ___ please\": a bio line that usually means they bring plenty of it", "answer": "Drama" },
+        { "value": 1000,  "clue": "The 2023 TikTok \"theory\" asking if your partner would peel you this fruit", "answer": "Orange" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Famous Butts",
+        "clues": [
+          { "value": 400,   "clue": "Sir Mix-a-Lot's 1992 hit admitted that he likes these", "answer": "Big butts" },
+          { "value": 800,   "clue": "This is the largest muscle in the human body", "answer": "Gluteus maximus" },
+          { "value": 1200,  "clue": "Pippa Middleton's backside stole the show at this 2011 event", "answer": "The royal wedding" },
+          { "value": 1600,  "clue": "Kim Kardashian tried to \"break the internet\" with a 2014 cover of this magazine", "answer": "Paper" },
+          { "value": 2000,  "clue": "A \"Brazilian butt lift\" moves this from your belly to your behind", "answer": "Fat" }
+        ]
+      },
+      {
+        "name": "Strip Tease",
+        "clues": [
+          { "value": 400,   "clue": "Channing Tatum stripped his way through this 2012 movie", "answer": "Magic Mike" },
+          { "value": 800,   "clue": "This Paris cabaret with a red windmill made the cancan famous", "answer": "Moulin Rouge" },
+          { "value": 1200,  "clue": "Gypsy Rose Lee was the queen of this tease-and-tassels stage show", "answer": "Burlesque" },
+          { "value": 1600,  "clue": "This 1995 NC-17 movie about a Vegas dancer flopped, then became a cult classic", "answer": "Showgirls" },
+          { "value": 2000,  "clue": "At some clubs, dollar bills get tucked into this tiny garment", "answer": "G-string" }
+        ]
+      },
+      {
+        "name": "Cheaters",
+        "clues": [
+          { "value": 400,   "clue": "Bill Clinton's scandal involved this White House intern", "answer": "Monica Lewinsky" },
+          { "value": 800,   "clue": "The cheating website Ashley Madison's slogan: \"Life is short. Have an ___\"", "answer": "Affair" },
+          { "value": 1200,  "clue": "Tiger Woods' 2009 scandal began when his SUV hit this outside his house", "answer": "A fire hydrant" },
+          { "value": 1600,  "clue": "In the Bible, a king spied this woman bathing on a rooftop", "answer": "Bathsheba" },
+          { "value": 2000,  "clue": "Kristen Stewart was caught with her director from this 2012 fairy-tale movie", "answer": "Snow White and the Huntsman" }
+        ]
+      },
+      {
+        "name": "Drinking Games",
+        "clues": [
+          { "value": 400,   "clue": "Race to drink, then flip a plastic one of these onto the table", "answer": "Cup" },
+          { "value": 800,   "clue": "\"Never have I ___\"", "answer": "Ever" },
+          { "value": 1200,  "clue": "In this game, you bounce a coin off the table into a glass", "answer": "Quarters" },
+          { "value": 1600,  "clue": "In \"Power Hour\" you take a shot of beer every minute for this many minutes", "answer": "60" },
+          { "value": 2000,  "clue": "Cards go in a ring around a big cup; whoever draws the fourth king drinks it in this game", "answer": "Kings" }
+        ]
+      },
+      {
+        "name": "The Morning After",
+        "clues": [
+          { "value": 400,   "clue": "This \"Plan\" is the morning-after pill", "answer": "Plan B" },
+          { "value": 800,   "clue": "Leaving the party without telling anyone is called the \"Irish\" this", "answer": "Goodbye" },
+          { "value": 1200,  "clue": "Find this on his collar and he has some explaining to do", "answer": "Lipstick" },
+          { "value": 1600,  "clue": "At 2 a.m. everyone looks hotter thanks to these", "answer": "Beer goggles" },
+          { "value": 2000,  "clue": "Waking up next to someone you regret? This 2000 bar movie's title is slang for it", "answer": "Coyote Ugly" }
+        ]
+      },
+      {
+        "name": "Naughty Words, Clean Origins",
+        "clues": [
+          { "value": 400,   "clue": "This word for a slow kiss with tongue came from a country, not a person", "answer": "French kiss" },
+          { "value": 800,   "clue": "\"Bimbo\" comes from the Italian word for this, and once described men", "answer": "Baby" },
+          { "value": 1200,  "clue": "Prostitutes followed General Joseph Hooker's Civil War camps, but this word for them is older", "answer": "Hooker" },
+          { "value": 1600,  "clue": "\"Pornography\" comes from Greek words meaning writing about these people", "answer": "Prostitutes" },
+          { "value": 2000,  "clue": "\"Vanilla\" comes from a Spanish word for a little one of these, the same Latin root as \"vagina\"", "answer": "Sheath (pod)" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Famous Lovers",
+    "clue": "His memoir brags of 122 lovers, a stint as a spy, and a daring escape from a prison in Venice",
+    "answer": "Casanova",
+    "seconds": 30
+  }
+}

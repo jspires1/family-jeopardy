@@ -1,0 +1,135 @@
+{
+  "title": "Late Night Celebrity Edition 2 (even dumber)",
+  "categories": [
+    {
+      "name": "Things That Are Blue",
+      "clues": [
+        { "value": 200,   "clue": "Look up on a sunny day: this is blue", "answer": "The sky" },
+        { "value": 400,   "clue": "Big salty water that covers most of the Earth and is blue", "answer": "The ocean" },
+        { "value": 600,   "clue": "Small blue berries, and the name is a hint", "answer": "Blueberries" },
+        { "value": 800,   "clue": "This blue \"Sesame Street\" monster loves cookies", "answer": "Cookie Monster" },
+        { "value": 1000,  "clue": "Tiny blue cartoon people who live in mushroom houses", "answer": "The Smurfs" }
+      ]
+    },
+    {
+      "name": "Fill in the Number",
+      "clues": [
+        { "value": 200,   "clue": "1, 2, ___, 4", "answer": "3" },
+        { "value": 400,   "clue": "5, 6, 7, ___", "answer": "8" },
+        { "value": 600,   "clue": "10, 20, 30, ___", "answer": "40" },
+        { "value": 800,   "clue": "2, 4, 6, ___ , who do we appreciate", "answer": "8" },
+        { "value": 1000,  "clue": "3, 2, 1, ___ (what a rocket does)", "answer": "Blast off" }
+      ]
+    },
+    {
+      "name": "Shapes",
+      "clues": [
+        { "value": 200,   "clue": "A ball is this shape", "answer": "A circle" },
+        { "value": 400,   "clue": "A slice of pizza is this shape", "answer": "A triangle" },
+        { "value": 600,   "clue": "A box is this shape, which is also what your uncle calls you", "answer": "A square" },
+        { "value": 800,   "clue": "A stop sign has this many sides... wait, we asked for a shape. The shape, please", "answer": "Octagon" },
+        { "value": 1000,  "clue": "This shape is on Valentine's cards and is not what your heart actually looks like", "answer": "A heart" }
+      ]
+    },
+    {
+      "name": "Yes or No",
+      "clues": [
+        { "value": 200,   "clue": "Is water wet?", "answer": "Yes" },
+        { "value": 400,   "clue": "Is the sun hot?", "answer": "Yes" },
+        { "value": 600,   "clue": "Is the moon made of cheese?", "answer": "No" },
+        { "value": 800,   "clue": "Do fish ride bicycles?", "answer": "No" },
+        { "value": 1000,  "clue": "Are you on a game show right now?", "answer": "Yes" }
+      ]
+    },
+    {
+      "name": "The Alphabet",
+      "clues": [
+        { "value": 200,   "clue": "The letter after A", "answer": "B" },
+        { "value": 400,   "clue": "The letter before Z", "answer": "Y" },
+        { "value": 600,   "clue": "\"Elephant\" starts with this letter", "answer": "E" },
+        { "value": 800,   "clue": "The vowels are A, E, I, O and this one", "answer": "U" },
+        { "value": 1000,  "clue": "The number of letters in the alphabet. Sing the song if you need to", "answer": "26" }
+      ]
+    },
+    {
+      "name": "Body Parts",
+      "clues": [
+        { "value": 200,   "clue": "You see with these", "answer": "Eyes" },
+        { "value": 400,   "clue": "You hear with these", "answer": "Ears" },
+        { "value": 600,   "clue": "You smell with this, and it's in the middle of your face", "answer": "Nose" },
+        { "value": 800,   "clue": "Your leg bends here", "answer": "Knee" },
+        { "value": 1000,  "clue": "You can't lick this; go ahead, try it right now", "answer": "Your elbow" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Weather",
+        "clues": [
+          { "value": 400,   "clue": "Water falling from the clouds", "answer": "Rain" },
+          { "value": 800,   "clue": "Frozen white rain that makes snowmen possible", "answer": "Snow" },
+          { "value": 1200,  "clue": "The big hot ball in the sky that makes it daytime", "answer": "The sun" },
+          { "value": 1600,  "clue": "Seven colors in an arch after the rain", "answer": "A rainbow" },
+          { "value": 2000,  "clue": "Moving air; it blows your hat off", "answer": "Wind" }
+        ]
+      },
+      {
+        "name": "Things That Beep",
+        "clues": [
+          { "value": 400,   "clue": "You honk this in traffic", "answer": "A car horn" },
+          { "value": 800,   "clue": "It beeps when your popcorn is done", "answer": "A microwave" },
+          { "value": 1200,  "clue": "It beeps when you burn the popcorn", "answer": "A smoke detector" },
+          { "value": 1600,  "clue": "\"Meep meep!\" said this cartoon bird to Wile E. Coyote", "answer": "The Road Runner" },
+          { "value": 2000,  "clue": "It beeps every morning, and you hit snooze", "answer": "An alarm clock" }
+        ]
+      },
+      {
+        "name": "Sports With Balls",
+        "clues": [
+          { "value": 400,   "clue": "You dribble this ball and shoot it into a hoop", "answer": "Basketball" },
+          { "value": 800,   "clue": "Kick the ball into the net; the rest of the world calls it football", "answer": "Soccer" },
+          { "value": 1200,  "clue": "Hit a tiny ball into a tiny hole with a stick", "answer": "Golf" },
+          { "value": 1600,  "clue": "Hit the ball over a high net with your hands, often on a beach", "answer": "Volleyball" },
+          { "value": 2000,  "clue": "Hit a fuzzy yellow ball over a net with a racket", "answer": "Tennis" }
+        ]
+      },
+      {
+        "name": "Things in Your Kitchen",
+        "clues": [
+          { "value": 400,   "clue": "The cold box where the milk lives", "answer": "The fridge" },
+          { "value": 800,   "clue": "You wash dishes in this", "answer": "The sink" },
+          { "value": 1200,  "clue": "You cook soup in this; it rhymes with \"hot\"", "answer": "A pot" },
+          { "value": 1600,  "clue": "You eat cereal with this", "answer": "A spoon" },
+          { "value": 2000,  "clue": "Use this to cut a steak. Carefully. Away from your hand", "answer": "A knife" }
+        ]
+      },
+      {
+        "name": "Let Me Think...",
+        "clues": [
+          { "value": 400,   "clue": "What is 2 + 2?", "answer": "4" },
+          { "value": 800,   "clue": "What color is a banana?", "answer": "Yellow" },
+          { "value": 1200,  "clue": "How many letters are in the word \"cat\"?", "answer": "3" },
+          { "value": 1600,  "clue": "Which weighs more, a pound of feathers or a pound of bricks?", "answer": "They weigh the same" },
+          { "value": 2000,  "clue": "What is your name? (Contestants, this is the easiest $2,000 in TV history)", "answer": "Your name" }
+        ]
+      },
+      {
+        "name": "Sounds Like Fruit",
+        "clues": [
+          { "value": 400,   "clue": "A yellow fruit; also a \"split\"", "answer": "Banana" },
+          { "value": 800,   "clue": "Squeeze this sour yellow fruit to make lemonade. The name is in the word", "answer": "Lemon" },
+          { "value": 1200,  "clue": "Green outside, red inside, and you spit out the seeds", "answer": "Watermelon" },
+          { "value": 1600,  "clue": "A small red fruit on top of an ice cream sundae", "answer": "Cherry" },
+          { "value": 2000,  "clue": "Purple fruit that grows in bunches and becomes wine", "answer": "Grapes" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Spelling",
+    "clue": "Spell the name of this game show. It is written on the screen behind me",
+    "answer": "J-E-O-P-A-R-D-Y",
+    "seconds": 30
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "title": "Late Night Celebrity Edition (the dumb one)",
+  "categories": [
+    {
+      "name": "Things That Are Red",
+      "clues": [
+        { "value": 200,   "clue": "This color is red", "answer": "Red" },
+        { "value": 400,   "clue": "Fire trucks are usually this color", "answer": "Red" },
+        { "value": 600,   "clue": "A stop sign is this color. Hint: see the category", "answer": "Red" },
+        { "value": 800,   "clue": "Ketchup, Santa's suit and the title of this category are all this color", "answer": "Red" },
+        { "value": 1000,  "clue": "For $1,000: please, we are begging you, say the name of the color red", "answer": "Red" }
+      ]
+    },
+    {
+      "name": "The Number After",
+      "clues": [
+        { "value": 200,   "clue": "The number after 1", "answer": "2" },
+        { "value": 400,   "clue": "The number after 4. You can use your fingers", "answer": "5" },
+        { "value": 600,   "clue": "The number after 9. You may need a second hand", "answer": "10" },
+        { "value": 800,   "clue": "The number after 99", "answer": "100" },
+        { "value": 1000,  "clue": "The number after 999. That's three nines, take your time", "answer": "1,000" }
+      ]
+    },
+    {
+      "name": "Animal Noises",
+      "clues": [
+        { "value": 200,   "clue": "A cow says this", "answer": "Moo" },
+        { "value": 400,   "clue": "A dog says this", "answer": "Woof" },
+        { "value": 600,   "clue": "A cat says this. Not \"woof.\" We just did woof", "answer": "Meow" },
+        { "value": 800,   "clue": "A duck says this, and it rhymes with \"back\"", "answer": "Quack" },
+        { "value": 1000,  "clue": "A 2013 viral song asked what this animal says; to this day, nobody knows", "answer": "The fox" }
+      ]
+    },
+    {
+      "name": "Is It a Hat?",
+      "clues": [
+        { "value": 200,   "clue": "A baseball cap", "answer": "Yes" },
+        { "value": 400,   "clue": "A cowboy hat. It's in the name", "answer": "Yes, obviously" },
+        { "value": 600,   "clue": "A shoe", "answer": "No" },
+        { "value": 800,   "clue": "A sock. Please do not put a sock on your head", "answer": "Still no" },
+        { "value": 1000,  "clue": "A hat", "answer": "Yes. It is a hat" }
+      ]
+    },
+    {
+      "name": "Days of the Week",
+      "clues": [
+        { "value": 200,   "clue": "The day after Monday", "answer": "Tuesday" },
+        { "value": 400,   "clue": "\"TGIF\" means \"Thank God It's\" this day", "answer": "Friday" },
+        { "value": 600,   "clue": "The day before Sunday", "answer": "Saturday" },
+        { "value": 800,   "clue": "A lasagna-loving cartoon cat famously hates this day", "answer": "Monday" },
+        { "value": 1000,  "clue": "This hump day is the hardest to spell", "answer": "Wednesday" }
+      ]
+    },
+    {
+      "name": "Fill in the Last Letter",
+      "clues": [
+        { "value": 200,   "clue": "CA_ : a pet that meows", "answer": "T" },
+        { "value": 400,   "clue": "DO_ : a pet that barks", "answer": "G" },
+        { "value": 600,   "clue": "SU_ : it comes up every morning", "answer": "N" },
+        { "value": 800,   "clue": "PIZZ_ : you ordered three of them before the show", "answer": "A" },
+        { "value": 1000,  "clue": "JEOPARD_ : the show you are currently losing", "answer": "Y" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Words That Rhyme With \"Cat\"",
+        "clues": [
+          { "value": 400,   "clue": "You wear this on your head; it rhymes with \"cat\"", "answer": "Hat" },
+          { "value": 800,   "clue": "You wipe your feet on this; it rhymes with \"cat\"", "answer": "Mat" },
+          { "value": 1200,  "clue": "A big subway rodent that rhymes with \"cat\"", "answer": "Rat" },
+          { "value": 1600,  "clue": "What you do with a friend on the phone, rhymes with \"cat\"", "answer": "Chat" },
+          { "value": 2000,  "clue": "Spelled F-L-A-T, this word for a pancake-level surface rhymes with \"cat\"", "answer": "Flat" }
+        ]
+      },
+      {
+        "name": "Things That Are Sticky",
+        "clues": [
+          { "value": 400,   "clue": "Kids eat this paste in kindergarten, then use it to stick paper", "answer": "Glue" },
+          { "value": 800,   "clue": "Bees make this sticky gold stuff", "answer": "Honey" },
+          { "value": 1200,  "clue": "You wrap presents with paper and this", "answer": "Tape" },
+          { "value": 1600,  "clue": "Vermont is famous for this sticky pancake topping", "answer": "Maple syrup" },
+          { "value": 2000,  "clue": "You chew it and then, apparently, put it under the desk", "answer": "Gum" }
+        ]
+      },
+      {
+        "name": "How Many?",
+        "clues": [
+          { "value": 400,   "clue": "Legs on a dog", "answer": "4" },
+          { "value": 800,   "clue": "Wheels on a bicycle. The \"bi\" is a hint", "answer": "2" },
+          { "value": 1200,  "clue": "Sides on a triangle. The \"tri\" is a hint", "answer": "3" },
+          { "value": 1600,  "clue": "Fingers on one hand, counting the thumb, which you have been using to buzz in", "answer": "5" },
+          { "value": 2000,  "clue": "Days in a week. You did this category earlier", "answer": "7" }
+        ]
+      },
+      {
+        "name": "Opposites",
+        "clues": [
+          { "value": 400,   "clue": "The opposite of up", "answer": "Down" },
+          { "value": 800,   "clue": "The opposite of hot", "answer": "Cold" },
+          { "value": 1200,  "clue": "The opposite of big", "answer": "Small" },
+          { "value": 1600,  "clue": "The opposite of night", "answer": "Day" },
+          { "value": 2000,  "clue": "The opposite of \"opposite\"", "answer": "The same" }
+        ]
+      },
+      {
+        "name": "Famous Last Names",
+        "clues": [
+          { "value": 400,   "clue": "Tom Hanks's last name", "answer": "Hanks" },
+          { "value": 800,   "clue": "Dwayne \"The Rock\" ___", "answer": "Johnson" },
+          { "value": 1200,  "clue": "Mr. T's last name is this letter", "answer": "T" },
+          { "value": 1600,  "clue": "Martin Luther King Jr.'s last name. Not \"Junior\"", "answer": "King" },
+          { "value": 2000,  "clue": "Your last name. Just write your own last name", "answer": "Your last name" }
+        ]
+      },
+      {
+        "name": "Breakfast",
+        "clues": [
+          { "value": 400,   "clue": "Tony the Tiger says Frosted Flakes, a type of this, are \"grrreat\"", "answer": "Cereal" },
+          { "value": 800,   "clue": "You stack them and pour syrup on them", "answer": "Pancakes" },
+          { "value": 1200,  "clue": "It comes from a pig and sizzles in a pan", "answer": "Bacon" },
+          { "value": 1600,  "clue": "Bread that has been put in a toaster", "answer": "Toast" },
+          { "value": 2000,  "clue": "Pancakes, but with little squares in them", "answer": "Waffles" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Write Something",
+    "clue": "Write anything. Honestly, anything. Any word at all. Please just write something down",
+    "answer": "Anything counts (host decides)",
+    "seconds": 30
+  }
+}
