@@ -1,135 +1,135 @@
 {
-  "title": "Late Night Celebrity Edition 2 (even dumber)",
+  "title": "Late Night Edition 2",
   "categories": [
     {
-      "name": "Things That Are Blue",
+      "name": "Movie Plots, Badly Explained",
       "clues": [
-        { "value": 200,   "clue": "Look up on a sunny day: this is blue", "answer": "The sky" },
-        { "value": 400,   "clue": "Big salty water that covers most of the Earth and is blue", "answer": "The ocean" },
-        { "value": 600,   "clue": "Small blue berries, and the name is a hint", "answer": "Blueberries" },
-        { "value": 800,   "clue": "This blue \"Sesame Street\" monster loves cookies", "answer": "Cookie Monster" },
-        { "value": 1000,  "clue": "Tiny blue cartoon people who live in mushroom houses", "answer": "The Smurfs" }
+        { "value": 200,   "clue": "A bus can't slow down below 50 mph or it blows up", "answer": "Speed" },
+        { "value": 400,   "clue": "Two guys in black suits handle immigration paperwork for aliens", "answer": "Men in Black" },
+        { "value": 600,   "clue": "A sorority girl gets into Harvard Law just to win back her ex", "answer": "Legally Blonde" },
+        { "value": 800,   "clue": "A kid helps a killer whale escape from an amusement park", "answer": "Free Willy" },
+        { "value": 1000,  "clue": "Two guys pretend their dead boss is still alive so they can keep partying at his beach house", "answer": "Weekend at Bernie's" }
       ]
     },
     {
-      "name": "Fill in the Number",
+      "name": "Pasta or Italian Sports Car?",
       "clues": [
-        { "value": 200,   "clue": "1, 2, ___, 4", "answer": "3" },
-        { "value": 400,   "clue": "5, 6, 7, ___", "answer": "8" },
-        { "value": 600,   "clue": "10, 20, 30, ___", "answer": "40" },
-        { "value": 800,   "clue": "2, 4, 6, ___ , who do we appreciate", "answer": "8" },
-        { "value": 1000,  "clue": "3, 2, 1, ___ (what a rocket does)", "answer": "Blast off" }
+        { "value": 200,   "clue": "Rigatoni", "answer": "Pasta" },
+        { "value": 400,   "clue": "Pagani", "answer": "Sports car" },
+        { "value": 600,   "clue": "Cavatappi", "answer": "Pasta" },
+        { "value": 800,   "clue": "Maserati", "answer": "Sports car" },
+        { "value": 1000,  "clue": "Bucatini", "answer": "Pasta" }
       ]
     },
     {
-      "name": "Shapes",
+      "name": "Signs You're Getting Old",
       "clues": [
-        { "value": 200,   "clue": "A ball is this shape", "answer": "A circle" },
-        { "value": 400,   "clue": "A slice of pizza is this shape", "answer": "A triangle" },
-        { "value": 600,   "clue": "A box is this shape, which is also what your uncle calls you", "answer": "A square" },
-        { "value": 800,   "clue": "A stop sign has this many sides... wait, we asked for a shape. The shape, please", "answer": "Octagon" },
-        { "value": 1000,  "clue": "This shape is on Valentine's cards and is not what your heart actually looks like", "answer": "A heart" }
+        { "value": 200,   "clue": "You make a noise every time you do this from a chair", "answer": "Stand up" },
+        { "value": 400,   "clue": "You set your alarm to catch the ___ report", "answer": "Weather" },
+        { "value": 600,   "clue": "Your favorite thing about a restaurant is that it's not too ___", "answer": "Loud" },
+        { "value": 800,   "clue": "You pulled a muscle doing this, in bed, unconscious", "answer": "Sleeping wrong" },
+        { "value": 1000,  "clue": "You still call the refrigerator this, like it's 1940", "answer": "The icebox" }
       ]
     },
     {
-      "name": "Yes or No",
+      "name": "Overheard at the Gym",
       "clues": [
-        { "value": 200,   "clue": "Is water wet?", "answer": "Yes" },
-        { "value": 400,   "clue": "Is the sun hot?", "answer": "Yes" },
-        { "value": 600,   "clue": "Is the moon made of cheese?", "answer": "No" },
-        { "value": 800,   "clue": "Do fish ride bicycles?", "answer": "No" },
-        { "value": 1000,  "clue": "Are you on a game show right now?", "answer": "Yes" }
+        { "value": 200,   "clue": "\"Never skip leg ___\"", "answer": "Day" },
+        { "value": 400,   "clue": "\"Do you even ___, bro?\"", "answer": "Lift" },
+        { "value": 600,   "clue": "Most of the people by the mirror are busy taking these", "answer": "Selfies" },
+        { "value": 800,   "clue": "The New Year's resolution crowd is usually gone by this month", "answer": "February" },
+        { "value": 1000,  "clue": "\"Gotta drink my protein ___ within 30 minutes\"", "answer": "Shake" }
       ]
     },
     {
-      "name": "The Alphabet",
+      "name": "Famous Sidekicks",
       "clues": [
-        { "value": 200,   "clue": "The letter after A", "answer": "B" },
-        { "value": 400,   "clue": "The letter before Z", "answer": "Y" },
-        { "value": 600,   "clue": "\"Elephant\" starts with this letter", "answer": "E" },
-        { "value": 800,   "clue": "The vowels are A, E, I, O and this one", "answer": "U" },
-        { "value": 1000,  "clue": "The number of letters in the alphabet. Sing the song if you need to", "answer": "26" }
+        { "value": 200,   "clue": "Batman's Boy Wonder", "answer": "Robin" },
+        { "value": 400,   "clue": "Han Solo's hairy co-pilot", "answer": "Chewbacca" },
+        { "value": 600,   "clue": "Fred Flintstone's best buddy next door", "answer": "Barney Rubble" },
+        { "value": 800,   "clue": "Scooby-Doo's always-hungry best friend", "answer": "Shaggy" },
+        { "value": 1000,  "clue": "Maverick's wingman in \"Top Gun\"", "answer": "Goose" }
       ]
     },
     {
-      "name": "Body Parts",
+      "name": "Real Newspaper Headlines",
       "clues": [
-        { "value": 200,   "clue": "You see with these", "answer": "Eyes" },
-        { "value": 400,   "clue": "You hear with these", "answer": "Ears" },
-        { "value": 600,   "clue": "You smell with this, and it's in the middle of your face", "answer": "Nose" },
-        { "value": 800,   "clue": "Your leg bends here", "answer": "Knee" },
-        { "value": 1000,  "clue": "You can't lick this; go ahead, try it right now", "answer": "Your elbow" }
+        { "value": 200,   "clue": "\"Kids Make Nutritious ___\"", "answer": "Snacks" },
+        { "value": 400,   "clue": "\"Iraqi Head Seeks ___\"", "answer": "Arms" },
+        { "value": 600,   "clue": "\"Include Your Children When Baking ___\"", "answer": "Cookies" },
+        { "value": 800,   "clue": "\"Squad Helps Dog Bite ___\"", "answer": "Victim" },
+        { "value": 1000,  "clue": "\"Miners Refuse to Work After ___\"", "answer": "Death" }
       ]
     }
   ],
   "double": {
     "categories": [
       {
-        "name": "Weather",
+        "name": "Prescription Drug or Greek God?",
         "clues": [
-          { "value": 400,   "clue": "Water falling from the clouds", "answer": "Rain" },
-          { "value": 800,   "clue": "Frozen white rain that makes snowmen possible", "answer": "Snow" },
-          { "value": 1200,  "clue": "The big hot ball in the sky that makes it daytime", "answer": "The sun" },
-          { "value": 1600,  "clue": "Seven colors in an arch after the rain", "answer": "A rainbow" },
-          { "value": 2000,  "clue": "Moving air; it blows your hat off", "answer": "Wind" }
+          { "value": 400,   "clue": "Ozempic", "answer": "Drug" },
+          { "value": 800,   "clue": "Hephaestus", "answer": "Greek god" },
+          { "value": 1200,  "clue": "Xeljanz", "answer": "Drug" },
+          { "value": 1600,  "clue": "Dionysus", "answer": "Greek god" },
+          { "value": 2000,  "clue": "Vyvanse", "answer": "Drug" }
         ]
       },
       {
-        "name": "Things That Beep",
+        "name": "Translate the Text",
         "clues": [
-          { "value": 400,   "clue": "You honk this in traffic", "answer": "A car horn" },
-          { "value": 800,   "clue": "It beeps when your popcorn is done", "answer": "A microwave" },
-          { "value": 1200,  "clue": "It beeps when you burn the popcorn", "answer": "A smoke detector" },
-          { "value": 1600,  "clue": "\"Meep meep!\" said this cartoon bird to Wile E. Coyote", "answer": "The Road Runner" },
-          { "value": 2000,  "clue": "It beeps every morning, and you hit snooze", "answer": "An alarm clock" }
+          { "value": 400,   "clue": "\"K.\"", "answer": "I'm mad at you" },
+          { "value": 800,   "clue": "\"We need to talk\"", "answer": "You're in trouble" },
+          { "value": 1200,  "clue": "\"I'm fine\"", "answer": "I am not fine" },
+          { "value": 1600,  "clue": "\"Wyd?\" at 2 a.m.", "answer": "Wanna hook up?" },
+          { "value": 2000,  "clue": "\"New phone, who dis?\"", "answer": "I deleted your number" }
         ]
       },
       {
-        "name": "Sports With Balls",
+        "name": "2 A.M. Snacks",
         "clues": [
-          { "value": 400,   "clue": "You dribble this ball and shoot it into a hoop", "answer": "Basketball" },
-          { "value": 800,   "clue": "Kick the ball into the net; the rest of the world calls it football", "answer": "Soccer" },
-          { "value": 1200,  "clue": "Hit a tiny ball into a tiny hole with a stick", "answer": "Golf" },
-          { "value": 1600,  "clue": "Hit the ball over a high net with your hands, often on a beach", "answer": "Volleyball" },
-          { "value": 2000,  "clue": "Hit a fuzzy yellow ball over a net with a racket", "answer": "Tennis" }
+          { "value": 400,   "clue": "\"Jack in the ___\"", "answer": "Box" },
+          { "value": 800,   "clue": "White Castle's tiny square burgers", "answer": "Sliders" },
+          { "value": 1200,  "clue": "Taco Bell's name for the meal between dinner and breakfast", "answer": "Fourthmeal" },
+          { "value": 1600,  "clue": "This brand's bite-size \"Rolls\" are a freezer-aisle classic", "answer": "Totino's" },
+          { "value": 2000,  "clue": "This Japanese noodle brand's Cup Noodles have fed every college kid", "answer": "Nissin" }
         ]
       },
       {
-        "name": "Things in Your Kitchen",
+        "name": "Wedding Reception Bingo",
         "clues": [
-          { "value": 400,   "clue": "The cold box where the milk lives", "answer": "The fridge" },
-          { "value": 800,   "clue": "You wash dishes in this", "answer": "The sink" },
-          { "value": 1200,  "clue": "You cook soup in this; it rhymes with \"hot\"", "answer": "A pot" },
-          { "value": 1600,  "clue": "You eat cereal with this", "answer": "A spoon" },
-          { "value": 2000,  "clue": "Use this to cut a steak. Carefully. Away from your hand", "answer": "A knife" }
+          { "value": 400,   "clue": "The ___ toss, where single women fight over flowers", "answer": "Bouquet" },
+          { "value": 800,   "clue": "\"The Cha Cha ___\"", "answer": "Slide" },
+          { "value": 1200,  "clue": "A drunk uncle grabs the mic for an unplanned one of these", "answer": "Toast" },
+          { "value": 1600,  "clue": "Two words on the invitation that matter most: \"open ___\"", "answer": "Bar" },
+          { "value": 2000,  "clue": "\"Speak now or forever hold your ___\"", "answer": "Peace" }
         ]
       },
       {
-        "name": "Let Me Think...",
+        "name": "Rhyme Time",
         "clues": [
-          { "value": 400,   "clue": "What is 2 + 2?", "answer": "4" },
-          { "value": 800,   "clue": "What color is a banana?", "answer": "Yellow" },
-          { "value": 1200,  "clue": "How many letters are in the word \"cat\"?", "answer": "3" },
-          { "value": 1600,  "clue": "Which weighs more, a pound of feathers or a pound of bricks?", "answer": "They weigh the same" },
-          { "value": 2000,  "clue": "What is your name? (Contestants, this is the easiest $2,000 in TV history)", "answer": "Your name" }
+          { "value": 400,   "clue": "A rich, chubby feline", "answer": "Fat cat" },
+          { "value": 800,   "clue": "A happy father", "answer": "Glad dad" },
+          { "value": 1200,  "clue": "A large hog", "answer": "Big pig" },
+          { "value": 1600,  "clue": "A gloomy boy", "answer": "Sad lad" },
+          { "value": 2000,  "clue": "A noisy bunch of people", "answer": "Loud crowd" }
         ]
       },
       {
-        "name": "Sounds Like Fruit",
+        "name": "Office Small Talk",
         "clues": [
-          { "value": 400,   "clue": "A yellow fruit; also a \"split\"", "answer": "Banana" },
-          { "value": 800,   "clue": "Squeeze this sour yellow fruit to make lemonade. The name is in the word", "answer": "Lemon" },
-          { "value": 1200,  "clue": "Green outside, red inside, and you spit out the seeds", "answer": "Watermelon" },
-          { "value": 1600,  "clue": "A small red fruit on top of an ice cream sundae", "answer": "Cherry" },
-          { "value": 2000,  "clue": "Purple fruit that grows in bunches and becomes wine", "answer": "Grapes" }
+          { "value": 400,   "clue": "\"Somebody's got a case of the ___s\"", "answer": "Monday" },
+          { "value": 800,   "clue": "\"Living the ___!\"", "answer": "Dream" },
+          { "value": 1200,  "clue": "\"Happy hump ___!\"", "answer": "Day (Wednesday)" },
+          { "value": 1600,  "clue": "\"Working hard, or hardly ___?\"", "answer": "Working" },
+          { "value": 2000,  "clue": "\"Another day, another ___\"", "answer": "Dollar" }
         ]
       }
     ]
   },
   "final": {
-    "category": "Spelling",
-    "clue": "Spell the name of this game show. It is written on the screen behind me",
-    "answer": "J-E-O-P-A-R-D-Y",
+    "category": "Late Night TV",
+    "clue": "In 1960 this \"Tonight Show\" host walked off live on air after NBC censored one of his bathroom jokes",
+    "answer": "Jack Paar",
     "seconds": 30
   }
 }

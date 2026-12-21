@@ -1,0 +1,135 @@
+{
+  "title": "Late Night Edition 3",
+  "categories": [
+    {
+      "name": "Movie Plots, Badly Explained",
+      "clues": [
+        { "value": 200,   "clue": "A hacker finds out life is a computer program, all because he took the wrong pill", "answer": "The Matrix" },
+        { "value": 400,   "clue": "A city kid moves to a small town where dancing is basically illegal", "answer": "Footloose" },
+        { "value": 600,   "clue": "Two long-lost brothers take a road trip and get banned from a Vegas blackjack table", "answer": "Rain Man" },
+        { "value": 800,   "clue": "A golden retriever joins the basketball team and somehow no rule says he can't", "answer": "Air Bud" },
+        { "value": 1000,  "clue": "Scientists drive toward tornadoes on purpose, and a cow flies by", "answer": "Twister" }
+      ]
+    },
+    {
+      "name": "Dog Breed or Cheese?",
+      "clues": [
+        { "value": 200,   "clue": "Brie", "answer": "Cheese" },
+        { "value": 400,   "clue": "Schipperke", "answer": "Dog breed" },
+        { "value": 600,   "clue": "Havarti", "answer": "Cheese" },
+        { "value": 800,   "clue": "Basenji", "answer": "Dog breed" },
+        { "value": 1000,  "clue": "Comté", "answer": "Cheese" }
+      ]
+    },
+    {
+      "name": "Airplane People",
+      "clues": [
+        { "value": 200,   "clue": "Nobody wants this seat, between two strangers", "answer": "The middle seat" },
+        { "value": 400,   "clue": "This person does this with their hands when the plane lands", "answer": "Claps" },
+        { "value": 600,   "clue": "The unwritten rule: the middle seat gets both of these", "answer": "Armrests" },
+        { "value": 800,   "clue": "Little bags of these twisty snacks used to be free", "answer": "Pretzels" },
+        { "value": 1000,  "clue": "The worst passenger takes these off and puts bare feet everywhere", "answer": "Shoes" }
+      ]
+    },
+    {
+      "name": "Say It Right",
+      "clues": [
+        { "value": 200,   "clue": "This German sports car has two syllables: \"POR-shuh\"", "answer": "Porsche" },
+        { "value": 400,   "clue": "Its inventor insists this image-file name is said with a soft G, like the peanut butter", "answer": "GIF" },
+        { "value": 600,   "clue": "Americans drop the H in this word for basil or thyme, but the British say it", "answer": "Herb" },
+        { "value": 800,   "clue": "This spicy pepper's J sounds like an H", "answer": "Jalapeño" },
+        { "value": 1000,  "clue": "This Vietnamese soup is said \"fuh,\" not \"foe\"", "answer": "Pho" }
+      ]
+    },
+    {
+      "name": "Pets Behaving Badly",
+      "clues": [
+        { "value": 200,   "clue": "Cats love to knock these off the table while looking you in the eye", "answer": "Cups" },
+        { "value": 400,   "clue": "Dogs steal these from the laundry and run", "answer": "Socks" },
+        { "value": 600,   "clue": "Hamsters run on this all night while you try to sleep", "answer": "Their wheel" },
+        { "value": 800,   "clue": "Parrots tend to learn these words first, usually in front of company", "answer": "Swear words" },
+        { "value": 1000,  "clue": "Goldfish supposedly have 3-second memories; studies say it's really this long", "answer": "Months" }
+      ]
+    },
+    {
+      "name": "Fast Food Facts",
+      "clues": [
+        { "value": 200,   "clue": "McDonald's red-haired clown", "answer": "Ronald McDonald" },
+        { "value": 400,   "clue": "Wendy's says its burgers are square because it doesn't cut these", "answer": "Corners" },
+        { "value": 600,   "clue": "In-N-Out's not-so-secret menu has fries and burgers done this \"Style\"", "answer": "Animal" },
+        { "value": 800,   "clue": "KFC's secret recipe has this many herbs and spices", "answer": "11" },
+        { "value": 1000,  "clue": "A talking chihuahua sold tacos for this chain in the late '90s", "answer": "Taco Bell" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Drug or Magic Spell?",
+        "clues": [
+          { "value": 400,   "clue": "Lunesta", "answer": "Drug" },
+          { "value": 800,   "clue": "Alohomora", "answer": "Spell" },
+          { "value": 1200,  "clue": "Abilify", "answer": "Drug" },
+          { "value": 1600,  "clue": "Obliviate", "answer": "Spell" },
+          { "value": 2000,  "clue": "Xarelto", "answer": "Drug" }
+        ]
+      },
+      {
+        "name": "As Seen on TV",
+        "clues": [
+          { "value": 400,   "clue": "\"Set it and ___ it!\"", "answer": "Forget" },
+          { "value": 800,   "clue": "\"But wait, there's ___!\"", "answer": "More" },
+          { "value": 1200,  "clue": "\"Clap on! Clap off!\" This gadget did the rest", "answer": "The Clapper" },
+          { "value": 1600,  "clue": "The Snuggie is basically a blanket with these", "answer": "Sleeves" },
+          { "value": 2000,  "clue": "Pitchman Billy Mays yelled about this \"Oxi\" stain remover", "answer": "OxiClean" }
+        ]
+      },
+      {
+        "name": "Toddler Translator",
+        "clues": [
+          { "value": 400,   "clue": "\"Pasketti\"", "answer": "Spaghetti" },
+          { "value": 800,   "clue": "\"Aminal\"", "answer": "Animal" },
+          { "value": 1200,  "clue": "\"Hangaberger\"", "answer": "Hamburger" },
+          { "value": 1600,  "clue": "\"Brefkist\"", "answer": "Breakfast" },
+          { "value": 2000,  "clue": "\"Ambliance\"", "answer": "Ambulance" }
+        ]
+      },
+      {
+        "name": "Superhero Day Jobs",
+        "clues": [
+          { "value": 400,   "clue": "Clark Kent writes for a newspaper as one of these", "answer": "A reporter" },
+          { "value": 800,   "clue": "Peter Parker sells photos to the Daily Bugle as this", "answer": "A photographer" },
+          { "value": 1200,  "clue": "Bruce Wayne's day job is mostly being this", "answer": "A billionaire" },
+          { "value": 1600,  "clue": "Doctor Strange was this kind of doctor before the magic", "answer": "A surgeon" },
+          { "value": 2000,  "clue": "Tony Stark's company Stark Industries made these before he became a hero", "answer": "Weapons" }
+        ]
+      },
+      {
+        "name": "Tech Support",
+        "clues": [
+          { "value": 400,   "clue": "\"Have you tried turning it off and ___ again?\"", "answer": "On" },
+          { "value": 800,   "clue": "The Wi-Fi ___ is on a sticker on the back of the router", "answer": "Password" },
+          { "value": 1200,  "clue": "Your computer is slow because you have 47 of these open", "answer": "Tabs" },
+          { "value": 1600,  "clue": "Ctrl+Z does this", "answer": "Undo" },
+          { "value": 2000,  "clue": "The printer error that confused everyone in \"Office Space\": \"PC LOAD ___\"", "answer": "Letter" }
+        ]
+      },
+      {
+        "name": "Celebrity Baby Names",
+        "clues": [
+          { "value": 400,   "clue": "Kim and Kanye's first child is named for this direction", "answer": "North" },
+          { "value": 800,   "clue": "Beyoncé and Jay-Z's daughter: ___ Ivy", "answer": "Blue" },
+          { "value": 1200,  "clue": "Frank Zappa's daughter: ___ Unit", "answer": "Moon" },
+          { "value": 1600,  "clue": "Magician Penn Jillette named his daughter Moxie ___", "answer": "CrimeFighter" },
+          { "value": 2000,  "clue": "Gwen Stefani named her son Zuma Nesta ___", "answer": "Rock" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Late Night TV",
+    "clue": "Doc Severinsen, the loud-jacketed \"Tonight Show\" bandleader, played this instrument",
+    "answer": "Trumpet",
+    "seconds": 30
+  }
+}
