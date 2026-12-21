@@ -1,0 +1,135 @@
+{
+  "title": "After Dark 3 (raunchy edition, 18+)",
+  "categories": [
+    {
+      "name": "Body Parts in Disguise",
+      "clues": [
+        { "value": 200,   "clue": "A man's \"family ___\"", "answer": "Jewels" },
+        { "value": 400,   "clue": "\"Junk in the ___\"", "answer": "Trunk" },
+        { "value": 600,   "clue": "The extra bits over your hips are \"love ___\"", "answer": "Handles" },
+        { "value": 800,   "clue": "\"Knockers,\" \"melons\" and \"jugs\" are all slang for these", "answer": "Breasts" },
+        { "value": 1000,  "clue": "A \"moose knuckle\" is the men's version of this", "answer": "Camel toe" }
+      ]
+    },
+    {
+      "name": "Hooking Up History",
+      "clues": [
+        { "value": 200,   "clue": "The 1960s \"sexual\" one of these was helped along by the Pill", "answer": "Revolution" },
+        { "value": 400,   "clue": "The ancient Indian guide to love, the \"Kama ___\"", "answer": "Sutra" },
+        { "value": 600,   "clue": "The first birth control pill, approved in 1960, had this brand name", "answer": "Enovid" },
+        { "value": 800,   "clue": "This Indiana professor's 1948 report on male sexual behavior shocked America", "answer": "Alfred Kinsey" },
+        { "value": 1000,  "clue": "William Masters' research partner, and later his wife", "answer": "Virginia Johnson" }
+      ]
+    },
+    {
+      "name": "Wrap It Up",
+      "clues": [
+        { "value": 200,   "clue": "This condom brand is named after ancient warriors who famously got snuck up on", "answer": "Trojan" },
+        { "value": 400,   "clue": "Trojan's large size shares a name with a big champagne bottle", "answer": "Magnum" },
+        { "value": 600,   "clue": "Most condoms today are made of this rubber", "answer": "Latex" },
+        { "value": 800,   "clue": "Before rubber, Europeans made condoms from this part of a sheep", "answer": "Intestines" },
+        { "value": 1000,  "clue": "18th-century Frenchmen called condoms \"English\" these, a type of overcoat", "answer": "Riding coats" }
+      ]
+    },
+    {
+      "name": "Bachelorette Party",
+      "clues": [
+        { "value": 200,   "clue": "The straws at a bachelorette party are usually shaped like this", "answer": "Penis" },
+        { "value": 400,   "clue": "Male dancers famously show up dressed as cops or in this uniform", "answer": "Firefighter" },
+        { "value": 600,   "clue": "The guest of honor wears a sash that says this, three words", "answer": "Bride to Be" },
+        { "value": 800,   "clue": "This 2011 movie's dress-shop food-poisoning scene ruined Brazilian food for everyone", "answer": "Bridesmaids" },
+        { "value": 1000,  "clue": "A 1984 Tom Hanks comedy: \"Bachelor ___\"", "answer": "Party" }
+      ]
+    },
+    {
+      "name": "In the Nude",
+      "clues": [
+        { "value": 200,   "clue": "Running naked through a public event, a big fad in 1974", "answer": "Streaking" },
+        { "value": 400,   "clue": "A nude beach is officially this, two words", "answer": "Clothing-optional" },
+        { "value": 600,   "clue": "Lady Godiva rode naked through this English city", "answer": "Coventry" },
+        { "value": 800,   "clue": "The tailor who peeked at Godiva gave us this term", "answer": "Peeping Tom" },
+        { "value": 1000,  "clue": "This 1968 \"tribal love-rock musical\" ended Act One with the cast naked", "answer": "Hair" }
+      ]
+    },
+    {
+      "name": "Breakup Lines",
+      "clues": [
+        { "value": 200,   "clue": "\"It's not you, it's ___\"", "answer": "Me" },
+        { "value": 400,   "clue": "\"I just need some ___\"", "answer": "Space" },
+        { "value": 600,   "clue": "\"I think we should see other ___\"", "answer": "People" },
+        { "value": 800,   "clue": "\"I'm not looking for anything ___\"", "answer": "Serious" },
+        { "value": 1000,  "clue": "The coward's way to break up: by this", "answer": "Text" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Sex Ed",
+        "clues": [
+          { "value": 400,   "clue": "Kegels strengthen this \"floor\"", "answer": "Pelvic floor" },
+          { "value": 800,   "clue": "This walnut-size male gland gets checked by a doctor's finger", "answer": "Prostate" },
+          { "value": 1200,  "clue": "The \"pull-out method\" is officially called this", "answer": "Withdrawal" },
+          { "value": 1600,  "clue": "Sperm can survive inside the body up to this many days", "answer": "5" },
+          { "value": 2000,  "clue": "\"Morning wood\" is technically \"nocturnal penile\" this", "answer": "Tumescence" }
+        ]
+      },
+      {
+        "name": "Steamy Scenes",
+        "clues": [
+          { "value": 400,   "clue": "In \"American Pie,\" Jim gets intimate with this dessert", "answer": "Apple pie" },
+          { "value": 800,   "clue": "Patrick Swayze and Demi Moore get sensual at this spinning machine in \"Ghost\"", "answer": "Pottery wheel" },
+          { "value": 1200,  "clue": "She uncrossed her legs in \"Basic Instinct\"", "answer": "Sharon Stone" },
+          { "value": 1600,  "clue": "Tom Cruise slid across the floor in his underwear in this 1983 movie", "answer": "Risky Business" },
+          { "value": 2000,  "clue": "In \"9½ Weeks,\" Mickey Rourke feeds Kim Basinger by the light of this open appliance", "answer": "Refrigerator" }
+        ]
+      },
+      {
+        "name": "Lingerie Drawer",
+        "clues": [
+          { "value": 400,   "clue": "A \"push-up\" one of these", "answer": "Bra" },
+          { "value": 800,   "clue": "Frederick's of ___, the original sexy-lingerie store", "answer": "Hollywood" },
+          { "value": 1200,  "clue": "Stockings clip onto this belt", "answer": "Garter" },
+          { "value": 1600,  "clue": "\"Lingerie\" comes from the French word for this fabric", "answer": "Linen" },
+          { "value": 2000,  "clue": "A lady's private bedroom, from the French for \"to sulk\"", "answer": "Boudoir" }
+        ]
+      },
+      {
+        "name": "Spring Break",
+        "clues": [
+          { "value": 400,   "clue": "\"Girls Gone ___\"", "answer": "Wild" },
+          { "value": 800,   "clue": "A wet ___ contest", "answer": "T-shirt" },
+          { "value": 1200,  "clue": "\"Body ___\" are drinks slurped off another person", "answer": "Shots" },
+          { "value": 1600,  "clue": "The 1960 movie \"Where the Boys Are\" made this Florida city spring break central", "answer": "Fort Lauderdale" },
+          { "value": 2000,  "clue": "Cancún is in this Mexican state", "answer": "Quintana Roo" }
+        ]
+      },
+      {
+        "name": "Word Origins After Dark",
+        "clues": [
+          { "value": 400,   "clue": "\"Erotic\" comes from this Greek god of love", "answer": "Eros" },
+          { "value": 800,   "clue": "\"Priapism\" is named for this Greek fertility god who was always, um, ready", "answer": "Priapus" },
+          { "value": 1200,  "clue": "\"Sadism\" is named for this French nobleman", "answer": "The Marquis de Sade" },
+          { "value": 1600,  "clue": "\"Masochism\" comes from Austrian author Leopold von ___", "answer": "Sacher-Masoch" },
+          { "value": 2000,  "clue": "\"Hymen\" was originally the Greek god of this", "answer": "Marriage" }
+        ]
+      },
+      {
+        "name": "Dirty Song Titles",
+        "clues": [
+          { "value": 400,   "clue": "Salt-N-Pepa's 1991 hit: \"Let's Talk About ___\"", "answer": "Sex" },
+          { "value": 800,   "clue": "Def Leppard: \"Pour Some ___ on Me\"", "answer": "Sugar" },
+          { "value": 1200,  "clue": "Rod Stewart's 1978 question: \"Da Ya Think I'm ___?\"", "answer": "Sexy" },
+          { "value": 1600,  "clue": "Marvin Gaye's 1982 hit: \"Sexual ___\"", "answer": "Healing" },
+          { "value": 2000,  "clue": "Nelly's 2002 summer anthem: \"Hot in ___\"", "answer": "Herre" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Bestsellers",
+    "clue": "This steamy 2011 bestseller started out as \"Twilight\" fan fiction",
+    "answer": "Fifty Shades of Grey",
+    "seconds": 30
+  }
+}

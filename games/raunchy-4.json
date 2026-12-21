@@ -1,0 +1,135 @@
+{
+  "title": "After Dark 4 (raunchy edition, 18+)",
+  "categories": [
+    {
+      "name": "Spicy Science",
+      "clues": [
+        { "value": 200,   "clue": "This \"feel-good\" brain chemical spikes when you fall in love", "answer": "Dopamine" },
+        { "value": 400,   "clue": "The \"cuddle hormone\"", "answer": "Oxytocin" },
+        { "value": 600,   "clue": "A typical kiss uses up to this many facial muscles", "answer": "34" },
+        { "value": 800,   "clue": "An Ohio State study found men think about sex about this many times a day, not every 7 seconds", "answer": "19" },
+        { "value": 1000,  "clue": "The scientific study of kissing", "answer": "Philematology" }
+      ]
+    },
+    {
+      "name": "Number Two",
+      "clues": [
+        { "value": 200,   "clue": "Toilet paper should hang \"over,\" not this", "answer": "Under" },
+        { "value": 400,   "clue": "Mexican vacation diarrhea: \"Montezuma's ___\"", "answer": "Revenge" },
+        { "value": 600,   "clue": "\"Boss makes a dollar, I make a dime, that's why I poop on company ___\"", "answer": "Time" },
+        { "value": 800,   "clue": "This Japanese company's fancy toilets wash and dry your behind", "answer": "Toto" },
+        { "value": 1000,  "clue": "Plumber Thomas Crapper didn't invent it, but he popularized this", "answer": "The flush toilet" }
+      ]
+    },
+    {
+      "name": "Party Games",
+      "clues": [
+        { "value": 200,   "clue": "\"Spin the ___\"", "answer": "Bottle" },
+        { "value": 400,   "clue": "\"Seven Minutes in ___\"", "answer": "Heaven" },
+        { "value": 600,   "clue": "\"Truth or ___\"", "answer": "Dare" },
+        { "value": 800,   "clue": "The card game where losers lose clothing", "answer": "Strip poker" },
+        { "value": 1000,  "clue": "Pass a card mouth-to-mouth with your lips in \"Suck and ___\"", "answer": "Blow" }
+      ]
+    },
+    {
+      "name": "Dance Floor Sins",
+      "clues": [
+        { "value": 200,   "clue": "\"Twerk\" entered dictionaries in 2013 after this singer's VMA performance", "answer": "Miley Cyrus" },
+        { "value": 400,   "clue": "TV cameras once filmed Elvis only from the waist up because of these", "answer": "His hips" },
+        { "value": 600,   "clue": "This Latin dance's name means \"sauce\"", "answer": "Salsa" },
+        { "value": 800,   "clue": "A ___ dance, done while you sit very still", "answer": "Lap" },
+        { "value": 1000,  "clue": "This \"forbidden dance\" from Brazil was a 1990 craze", "answer": "Lambada" }
+      ]
+    },
+    {
+      "name": "Get a Room",
+      "clues": [
+        { "value": 200,   "clue": "\"Do Not ___\"", "answer": "Disturb" },
+        { "value": 400,   "clue": "Members of the \"Mile High Club\" usually earn it here", "answer": "An airplane bathroom" },
+        { "value": 600,   "clue": "The 1950s outdoor movie spot where nobody watched the movie", "answer": "The drive-in" },
+        { "value": 800,   "clue": "Teens park at \"Lovers' ___\"", "answer": "Lane" },
+        { "value": 1000,  "clue": "A place rented by the hour, no questions asked: the \"no-tell\" one of these", "answer": "Motel" }
+      ]
+    },
+    {
+      "name": "Party Booze",
+      "clues": [
+        { "value": 200,   "clue": "\"Captain ___,\" the rum with a pirate on it", "answer": "Morgan" },
+        { "value": 400,   "clue": "Fireball whisky tastes like this spice", "answer": "Cinnamon" },
+        { "value": 600,   "clue": "Jägermeister's label shows this animal with a cross between its antlers", "answer": "A stag" },
+        { "value": 800,   "clue": "\"White ___,\" the hard seltzer of 2019", "answer": "Claw" },
+        { "value": 1000,  "clue": "\"Mike's Hard ___\"", "answer": "Lemonade" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Hookups in History",
+        "clues": [
+          { "value": 400,   "clue": "After her first famous Roman lover was stabbed, Egypt's queen took up with this one", "answer": "Mark Antony" },
+          { "value": 800,   "clue": "This Russian monk was rumored to have seduced the czarina", "answer": "Rasputin" },
+          { "value": 1200,  "clue": "Wicked rumors about this empress and a horse are 100% false", "answer": "Catherine the Great" },
+          { "value": 1600,  "clue": "King Charles II's famous mistress was this orange-selling actress, Nell ___", "answer": "Gwyn" },
+          { "value": 2000,  "clue": "Louis XV's chief mistress, Madame de ___", "answer": "Pompadour" }
+        ]
+      },
+      {
+        "name": "Naughty Menu",
+        "clues": [
+          { "value": 400,   "clue": "\"Rocky Mountain ___\" are really bull testicles", "answer": "Oysters" },
+          { "value": 800,   "clue": "Tomatoes were once called \"love apples\" and blamed for this", "answer": "Lust" },
+          { "value": 1200,  "clue": "This vegetable makes your pee smell funny", "answer": "Asparagus" },
+          { "value": 1600,  "clue": "A \"Screaming ___\" is a creamy Baileys shot", "answer": "Orgasm" },
+          { "value": 2000,  "clue": "A shot with whipped cream you drink with no hands is called a \"Blow ___\"", "answer": "Job" }
+        ]
+      },
+      {
+        "name": "Rated X",
+        "clues": [
+          { "value": 400,   "clue": "\"Midnight Cowboy\" is the only X-rated movie to win this Oscar", "answer": "Best Picture" },
+          { "value": 800,   "clue": "Linda Lovelace starred in this 1972 porn hit that everyday people lined up to see", "answer": "Deep Throat" },
+          { "value": 1200,  "clue": "In 1990 the X rating was replaced by this one", "answer": "NC-17" },
+          { "value": 1600,  "clue": "This 1974 French soft-core film featured a woman in a big wicker chair", "answer": "Emmanuelle" },
+          { "value": 2000,  "clue": "Mark Wahlberg played porn star Dirk ___ in \"Boogie Nights\"", "answer": "Diggler" }
+        ]
+      },
+      {
+        "name": "Divorce Court",
+        "clues": [
+          { "value": 400,   "clue": "The \"seven-year ___\"", "answer": "Itch" },
+          { "value": 800,   "clue": "\"Irreconcilable ___\"", "answer": "Differences" },
+          { "value": 1200,  "clue": "This Nevada city was the quickie-divorce capital of America", "answer": "Reno" },
+          { "value": 1600,  "clue": "Johnny Depp's 2022 defamation trial against Amber Heard was in this state", "answer": "Virginia" },
+          { "value": 2000,  "clue": "\"Palimony\" was coined during a 1970s case against this \"Cat Ballou\" actor", "answer": "Lee Marvin" }
+        ]
+      },
+      {
+        "name": "Spicy Books",
+        "clues": [
+          { "value": 400,   "clue": "Fabio's flowing hair sold millions of these paperbacks", "answer": "Romance novels" },
+          { "value": 800,   "clue": "A steamy historical romance is called a \"bodice-___\"", "answer": "Ripper" },
+          { "value": 1200,  "clue": "D.H. Lawrence's banned book \"Lady Chatterley's ___\"", "answer": "Lover" },
+          { "value": 1600,  "clue": "Henry Miller's \"Tropic of ___\" was banned in the U.S. for decades", "answer": "Cancer" },
+          { "value": 2000,  "clue": "This diarist wrote the erotic stories \"Delta of Venus\"", "answer": "Anaïs Nin" }
+        ]
+      },
+      {
+        "name": "Bases",
+        "clues": [
+          { "value": 400,   "clue": "First base", "answer": "Kissing" },
+          { "value": 800,   "clue": "Second base", "answer": "Above the waist" },
+          { "value": 1200,  "clue": "Third base", "answer": "Below the waist" },
+          { "value": 1600,  "clue": "A home run", "answer": "All the way" },
+          { "value": 2000,  "clue": "Not getting any of the bases", "answer": "Striking out" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Sex Experts",
+    "clue": "This tiny German-born sex therapist was a sniper in her youth before her 1980s radio show \"Sexually Speaking\"",
+    "answer": "Dr. Ruth Westheimer",
+    "seconds": 30
+  }
+}

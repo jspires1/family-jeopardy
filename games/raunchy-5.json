@@ -1,0 +1,135 @@
+{
+  "title": "After Dark 5 (raunchy edition, 18+)",
+  "categories": [
+    {
+      "name": "Naked Truth",
+      "clues": [
+        { "value": 200,   "clue": "\"Naked and ___,\" Discovery's nude survival show", "answer": "Afraid" },
+        { "value": 400,   "clue": "In \"The Full ___,\" laid-off British steelworkers become strippers", "answer": "Monty" },
+        { "value": 600,   "clue": "The \"World Naked ___ Ride\" is pedaled in cities around the world", "answer": "Bike" },
+        { "value": 800,   "clue": "In Japan, people soak nude in these hot-spring baths", "answer": "Onsen" },
+        { "value": 1000,  "clue": "Germans call public nudism \"FKK,\" short for \"Free ___ Culture\"", "answer": "Body" }
+      ]
+    },
+    {
+      "name": "Sexiest Man Alive",
+      "clues": [
+        { "value": 200,   "clue": "People's very first Sexiest Man Alive, in 1985, was this \"Mad Max\" star", "answer": "Mel Gibson" },
+        { "value": 400,   "clue": "The 2008 pick played Wolverine", "answer": "Hugh Jackman" },
+        { "value": 600,   "clue": "This wrestler-turned-actor was the 2016 pick", "answer": "Dwayne Johnson" },
+        { "value": 800,   "clue": "\"Dr. McDreamy\" got the title in 2023", "answer": "Patrick Dempsey" },
+        { "value": 1000,  "clue": "He won it in 1997 and 2006, then settled down with a human-rights lawyer", "answer": "George Clooney" }
+      ]
+    },
+    {
+      "name": "Assets",
+      "clues": [
+        { "value": 200,   "clue": "Pamela Anderson ran in slow motion in a red swimsuit on this show", "answer": "Baywatch" },
+        { "value": 400,   "clue": "This restaurant chain's owl mascot has very big eyes, wink wink", "answer": "Hooters" },
+        { "value": 600,   "clue": "\"Free the ___\" protests Instagram's rules on women's chests", "answer": "Nipple" },
+        { "value": 800,   "clue": "The first patented modern bra, in 1914, was made from two of these", "answer": "Handkerchiefs" },
+        { "value": 1000,  "clue": "Most modern breast implants are filled with this or saline", "answer": "Silicone" }
+      ]
+    },
+    {
+      "name": "Adult Toy Box",
+      "clues": [
+        { "value": 200,   "clue": "The Hitachi Magic ___", "answer": "Wand" },
+        { "value": 400,   "clue": "Victorian doctors supposedly \"treated\" this now-discredited female diagnosis by hand", "answer": "Hysteria" },
+        { "value": 600,   "clue": "The vibrator was one of the first electric home appliances, about a decade before the vacuum and this wrinkle-remover", "answer": "The electric iron" },
+        { "value": 800,   "clue": "The Fleshlight's case is designed to look like this", "answer": "A flashlight" },
+        { "value": 1000,  "clue": "Fuzzy pink ones are a classic bedroom gag: \"furry ___\"", "answer": "Handcuffs" }
+      ]
+    },
+    {
+      "name": "Sexy Halloween",
+      "clues": [
+        { "value": 200,   "clue": "The classic \"sexy\" costume: a ___ in a tiny white uniform", "answer": "Nurse" },
+        { "value": 400,   "clue": "The French one of these comes with a feather duster", "answer": "Maid" },
+        { "value": 600,   "clue": "This costume company sells a \"sexy\" version of everything, even Big Bird", "answer": "Yandy" },
+        { "value": 800,   "clue": "Horns, a tail and a pitchfork make you this", "answer": "A devil" },
+        { "value": 1000,  "clue": "The fairy-tale girl in a red cape who gets a \"sexy\" makeover", "answer": "Little Red Riding Hood" }
+      ]
+    },
+    {
+      "name": "Positions, Please",
+      "clues": [
+        { "value": 200,   "clue": "\"Doggy ___\"", "answer": "Style" },
+        { "value": 400,   "clue": "This position is a number that reads the same upside down", "answer": "69" },
+        { "value": 600,   "clue": "This basic position is named for religious workers abroad", "answer": "Missionary" },
+        { "value": 800,   "clue": "The small one in a cuddle", "answer": "Little spoon" },
+        { "value": 1000,  "clue": "\"Reverse ___\"", "answer": "Cowgirl" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Raunchy Comedies",
+        "clues": [
+          { "value": 400,   "clue": "\"The 40-Year-Old ___\"", "answer": "Virgin" },
+          { "value": 800,   "clue": "The fake-ID name in \"Superbad\"", "answer": "McLovin" },
+          { "value": 1200,  "clue": "Borat's neon-green swimsuit", "answer": "Mankini" },
+          { "value": 1600,  "clue": "She wore \"hair gel\" in \"There's Something About Mary\"", "answer": "Cameron Diaz" },
+          { "value": 2000,  "clue": "Vince Vaughn's partner in \"Wedding Crashers\"", "answer": "Owen Wilson" }
+        ]
+      },
+      {
+        "name": "Royal Scandals",
+        "clues": [
+          { "value": 400,   "clue": "Napoleon supposedly wrote Josephine: \"Home in three days, don't ___\"", "answer": "Wash" },
+          { "value": 800,   "clue": "Edward VIII gave up the throne for this twice-divorced American", "answer": "Wallis Simpson" },
+          { "value": 1200,  "clue": "In a leaked 1989 phone call, Prince Charles told Camilla he wished he were this", "answer": "Her tampon" },
+          { "value": 1600,  "clue": "In 1992, Fergie was photographed having these sucked by a Texas financial adviser", "answer": "Her toes" },
+          { "value": 2000,  "clue": "Britain's 1963 Profumo affair involved a cabinet minister and this model, Christine ___", "answer": "Keeler" }
+        ]
+      },
+      {
+        "name": "Romance Lingo",
+        "clues": [
+          { "value": 400,   "clue": "Words of ___", "answer": "Affirmation" },
+          { "value": 800,   "clue": "Acts of ___", "answer": "Service" },
+          { "value": 1200,  "clue": "Physical ___", "answer": "Touch" },
+          { "value": 1600,  "clue": "Pastor Gary Chapman came up with the \"5 Love\" these", "answer": "Languages" },
+          { "value": 2000,  "clue": "The \"honeymoon phase\" is said to fade after about this long", "answer": "Two years" }
+        ]
+      },
+      {
+        "name": "Strip Club Economics",
+        "clues": [
+          { "value": 400,   "clue": "Dancers get tipped in these, usually singles", "answer": "Dollar bills" },
+          { "value": 800,   "clue": "Making it rain: throwing cash this way", "answer": "In the air" },
+          { "value": 1200,  "clue": "Big spenders get a private dance in the \"VIP\" one of these", "answer": "Room" },
+          { "value": 1600,  "clue": "This rapper's 2006 hit \"Make It Rain\" featured Lil Wayne", "answer": "Fat Joe" },
+          { "value": 2000,  "clue": "Club fees dancers pay just to work a shift are called this", "answer": "House fees" }
+        ]
+      },
+      {
+        "name": "After-Hours Animals",
+        "clues": [
+          { "value": 400,   "clue": "Like many marsupials, this American \"play dead\" animal has a two-pronged member", "answer": "Opossum" },
+          { "value": 800,   "clue": "This animal's mating can last up to 24 hours", "answer": "Snake" },
+          { "value": 1200,  "clue": "A pig's orgasm can last about this long", "answer": "30 minutes" },
+          { "value": 1600,  "clue": "Female ducks have corkscrew-shaped parts to fight off unwanted these", "answer": "Males (drakes)" },
+          { "value": 2000,  "clue": "Male anglerfish fuse permanently to the female, becoming basically this", "answer": "A sperm sack" }
+        ]
+      },
+      {
+        "name": "Acronyms After Dark",
+        "clues": [
+          { "value": 400,   "clue": "\"NSFW\": Not Safe For ___", "answer": "Work" },
+          { "value": 800,   "clue": "\"TMI\": Too Much ___", "answer": "Information" },
+          { "value": 1200,  "clue": "\"FWB\": Friends With ___", "answer": "Benefits" },
+          { "value": 1600,  "clue": "\"ONS\": a one-night ___", "answer": "Stand" },
+          { "value": 2000,  "clue": "\"WYD\" at midnight means \"What You ___?\"", "answer": "Doing" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Famous Thinkers",
+    "clue": "This Austrian's 1905 essays claimed kids go through oral, anal and genital stages",
+    "answer": "Sigmund Freud",
+    "seconds": 30
+  }
+}
