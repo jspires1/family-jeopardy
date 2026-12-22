@@ -13,6 +13,10 @@ const IMAGES_DIR = path.join(GAMES_DIR, 'images');
 const PUBLIC = path.join(__dirname, 'public');
 const HOST_ANYWHERE = process.env.HOST_ANYWHERE === '1';
 const EARLY_MS = 250;           // buzzing before the buzzers open locks you out this long (like the real show)
+// Fair buzzing: each phone times the player's reaction (from the moment red appeared on THAT phone to the tap).
+// After the first buzz arrives, wait this long for other buzzes, then the fastest reaction wins, so a phone
+// with slower Wi-Fi isn't punished for its lag.
+const BUZZ_WINDOW_MS = 250;
 
 // ---------- network ----------
 function lanIp() {
@@ -44,14 +48,20 @@ let showJoin = true;            // big join/QR screen on the TV
 let fj = null;                  // Final Jeopardy state
 let fx = { n: 0, type: null };  // last sound effect for the TV to play
 let undoStack = [];             // snapshots before each host action
+let openId = 0, openAt = 0;     // each time buzzers open: a new id (phones restart their reaction timer) and the time
+let pending = null;             // buzzes collected during the fairness window: [{key, name, rt}]
+let buzzTimes = [];             // the last decided buzz race, fastest first (shown to host, TV and phones)
+let fjSaved = null;             // Final Jeopardy that was cancelled, so Undo can bring back its wagers/answers
+let gamesCache = null;          // game list (reading 30+ files on every update would slow buzzers down)
 
 function readGame(file) {
   return JSON.parse(fs.readFileSync(path.join(GAMES_DIR, path.basename(file)), 'utf8').replace(/^\uFEFF/, ''));
 }
+const games = () => gamesCache || (gamesCache = listGames());
 function listGames() {
   return fs.readdirSync(GAMES_DIR).filter(f => f.endsWith('.json')).sort().map(file => {
-    let title = file; try { title = readGame(file).title || file; } catch { title = file + ' (has an error)'; }
-    return { file, title };
+    let title = file, adult = false; try { const g = readGame(file); title = g.title || file; adult = !!g.adult; } catch { title = file + ' (has an error)'; }
+    return { file, title, adult };
   });
 }
 
@@ -93,7 +103,7 @@ function loadGame(file) {
       final: f ? { category: String(f.category || 'Final Jeopardy'), clue: String(f.clue || ''), answer: String(f.answer), image: f.image ? String(f.image) : null, seconds: Number(f.seconds) || 30 } : null,
     };
     gameFile = path.basename(file); gameError = null;
-    scores.clear(); closeClue(); control = null; fj = null; showJoin = true; undoStack = [];
+    scores.clear(); closeClue(); control = null; fj = null; fjSaved = null; showJoin = true; undoStack = [];
     phase = 'board';
   } catch (e) {
     gameError = `Could not load ${file}: ${e.message}`;
@@ -157,19 +167,19 @@ function publicState() {
     cur: x ? { c: cur.c, i: cur.i, cat: board()[cur.c].name, value: x.value, clue: hidden ? '' : x.clue, image: hidden ? null : imgUrl(x.image) } : null,
     answer: x && phase === 'reveal' ? x.answer : null,
     dd: !!x && x.dd, wager: ddWager, ddMax: phase === 'ddwager' && buzzKey ? ddMaxFor(buzzKey) : null,
-    ents, buzz: buzzKey, buzzName, locked: [...locked], control,
+    ents, buzz: buzzKey, buzzName, locked: [...locked], control, openId, buzzTimes,
     teams: [...teamNames.values()],
     fj: finalState(ents),
   };
 }
 
-function viewFor(client) {
-  const s = publicState();
+function viewFor(client, base) {
+  const s = { ...base };
   if (client.role === 'host') {
     const x = curClue();
     s.host = {
       answer: x ? x.answer : null, clue: x ? x.clue : null, image: x ? imgUrl(x.image) : null,
-      games: listGames(), gameFile, error: gameError, maxWager: maxValue(),
+      games: games(), gameFile, error: gameError, maxWager: maxValue(),
       ddCells: board().flatMap((c, ci) => c.clues.map((q, i) => (q.dd ? `${ci}-${i}` : null)).filter(Boolean)),
       players: [...players.values()],
       hasFinal: !!(game && game.final), hasDouble: !!(game && game.rounds.length > 1 && game.round === 0),
@@ -195,7 +205,12 @@ const clients = new Set();
 let queued = false;
 function broadcast() {
   if (queued) return; queued = true;
-  setImmediate(() => { queued = false; for (const c of clients) if (c.ws.readyState === 1) c.ws.send(viewFor(c)); });
+  setImmediate(() => {
+    queued = false; const base = publicState();
+    // phones first (they're racing to buzz), then the TV and host
+    const order = [...clients].sort((a, b) => (a.role === 'player' ? 0 : 1) - (b.role === 'player' ? 0 : 1));
+    for (const c of order) if (c.ws.readyState === 1) c.ws.send(viewFor(c, base));
+  });
 }
 
 // ---------- undo ----------
@@ -215,14 +230,31 @@ function restore(s) {
   locked = new Set(s.locked); scores.clear(); for (const [k, v] of s.scores) scores.set(k, v);
   if (game && s.used) { game.round = s.round; game.rounds.forEach((r, ri) => r.categories.forEach((c, ci) => c.clues.forEach((q, i) => { q.used = s.used[ri][ci][i]; }))); }
   if (s.fj) {
-    const keep = fj || { wagers: new Map(), answers: new Map() };
+    const keep = fj || fjSaved || { wagers: new Map(), answers: new Map() };
     fj = { wagers: keep.wagers, answers: keep.answers, judged: new Map(s.fj.judged), shown: new Set(s.fj.shown), spot: s.fj.spot, ends: s.fj.ends, start: new Map(s.fj.start) };
   } else fj = null;
+  const keys = new Set(entities().map(e => e.key));
+  if (buzzKey && !keys.has(buzzKey)) { buzzKey = buzzName = null; ddWager = null; if (['answering', 'ddwager'].includes(phase)) phase = cur && curClue().dd ? 'dd' : 'open'; }
+  if (control && !keys.has(control)) control = null;
+  pending = null; if (phase === 'open') openBuzzers();
   sfx('stop');
 }
 
 // ---------- actions ----------
-function closeClue() { phase = 'board'; cur = null; buzzKey = buzzName = null; ddWager = null; locked = new Set(); }
+function closeClue() { phase = 'board'; cur = null; buzzKey = buzzName = null; ddWager = null; locked = new Set(); pending = null; buzzTimes = []; }
+function openBuzzers() { phase = 'open'; openId++; openAt = Date.now(); pending = null; }
+// An entity counts as "still able to buzz" only if someone on it is online and it hasn't tried yet.
+const canStillBuzz = e => !locked.has(e.key) && e.members.some(m => m.on);
+function decideBuzz() {
+  const list = pending; pending = null;
+  if (!list || phase !== 'open') return;
+  const keys = new Set(entities().map(e => e.key));
+  const ok = list.filter(b => keys.has(b.key) && !locked.has(b.key)).sort((a, b) => a.rt - b.rt);
+  if (!ok.length) return;
+  buzzTimes = ok.map(b => ({ key: b.key, name: b.name, rt: Math.round(b.rt) }));
+  buzzKey = ok[0].key; buzzName = ok[0].name; phase = 'answering'; sfx('buzz');
+  broadcast();
+}
 
 const TEAM_NAMES = ['Team Tinsel', 'Team Eggnog', 'Team Mistletoe', 'Team Fruitcake', 'Team Jingle', 'Team Snowball', 'Team Krampus', 'Team Grinch'];
 function assignTeam(p, team) {
@@ -234,7 +266,12 @@ function assignTeam(p, team) {
   if (buzzKey && !entities().some(e => e.key === buzzKey)) { buzzKey = buzzName = null; if (phase === 'answering') phase = 'open'; }
   if (control && !entities().some(e => e.key === control)) control = null;
 }
+function pruneScores() { // a team (or solo player) that no longer exists shouldn't leave a score for a newcomer to inherit
+  const keys = new Set([...players.values()].map(entKey));
+  for (const k of [...scores.keys()]) if (!keys.has(k)) scores.delete(k);
+}
 function tidyTeams() { // forget team names nobody is on anymore (phones show these as suggestions)
+  pruneScores();
   const used = new Set([...players.values()].map(p => p.team.toLowerCase()).filter(Boolean));
   for (const l of [...teamNames.keys()]) if (!used.has(l)) teamNames.delete(l);
 }
@@ -242,12 +279,12 @@ function tidyTeams() { // forget team names nobody is on anymore (phones show th
 function removePlayer(id) {
   const p = players.get(id); if (!p) return;
   players.delete(id); kicked.add(id);
-  if (!p.team) scores.delete(entKey(p));
+  pruneScores();
   for (const c of clients) if (c.role === 'player' && c.id === id) { c.ws.send('{"kicked":1}'); clients.delete(c); }
   // if whoever was answering is gone, give the clue back
   if (buzzKey && !entities().some(e => e.key === buzzKey)) {
     buzzKey = buzzName = null;
-    if (ddWager !== null || phase === 'ddwager') { ddWager = null; phase = 'dd'; } else if (phase === 'answering') phase = 'open';
+    if (ddWager !== null || phase === 'ddwager') { ddWager = null; phase = 'dd'; } else if (phase === 'answering') openBuzzers();
   }
   if (control && !entities().some(e => e.key === control)) control = null;
 }
@@ -257,13 +294,13 @@ const amt = () => { const x = curClue(); return x ? (ddWager ?? x.value) : 0; };
 
 // Host actions. `label` (if present) makes the action undoable and describes it on the Undo button.
 const hostActions = {
-  load: { run: m => { loadGame(m.file); } },
+  load: { run: m => { gamesCache = null; loadGame(m.file); } },
   select: { label: m => `pick ${board()[m.c]?.name} $${board()[m.c]?.clues[m.i]?.value}`, run: m => {
     if (phase !== 'board' || !game) return;
     const q = board()[m.c]?.clues[m.i];
     if (!q || q.used) return;
     showJoin = false;
-    q.used = true; cur = { c: m.c, i: m.i }; locked = new Set(); buzzKey = buzzName = null; ddWager = null;
+    q.used = true; cur = { c: m.c, i: m.i }; locked = new Set(); buzzKey = buzzName = null; ddWager = null; buzzTimes = []; pending = null;
     phase = q.dd ? 'dd' : 'clue';
     if (q.dd) sfx('dd');
   } },
@@ -279,7 +316,12 @@ const hostActions = {
     ddWager = clamp(m.wager, ddMaxFor(e.key));
     buzzKey = e.key; buzzName = e.name; phase = 'answering';
   } },
-  open: { label: () => 'open buzzers', run: () => { if (phase === 'clue') { phase = 'open'; sfx('open'); } } },
+  open: { label: () => 'open buzzers', run: () => { if (phase === 'clue') { openBuzzers(); sfx('open'); } } },
+  // throw out a buzz with no penalty (someone hit it by accident) and reopen the buzzers
+  clearBuzz: { label: () => `throw out ${buzzName}'s buzz`, run: () => {
+    if (phase !== 'answering' || ddWager !== null) return;
+    buzzKey = buzzName = null; openBuzzers();
+  } },
   correct: { label: () => `${buzzName} correct (+$${amt()})`, run: () => {
     const x = curClue(); if (phase !== 'answering' || !x) return;
     scores.set(buzzKey, (scores.get(buzzKey) || 0) + amt());
@@ -291,7 +333,7 @@ const hostActions = {
     sfx('wrong');
     if (ddWager !== null) { phase = 'reveal'; return; } // only the Daily Double player gets a shot
     locked.add(buzzKey); buzzKey = buzzName = null;
-    phase = entities().every(e => locked.has(e.key)) ? 'reveal' : 'open';
+    if (entities().some(canStillBuzz)) openBuzzers(); else phase = 'reveal'; // offline players don't hold things up
   } },
   reveal: { label: () => 'show answer', run: () => {
     if (!['dd', 'ddwager', 'clue', 'open', 'answering'].includes(phase)) return;
@@ -329,7 +371,7 @@ const hostActions = {
     sfx(m.correct ? 'correct' : 'wrong');
   } },
   fjFinish: { label: () => 'finish game', run: () => { if (phase === 'fj-reveal') { phase = 'final'; sfx('win'); } } },
-  fjCancel: { label: () => 'cancel Final Jeopardy', run: () => { if (inFinal()) { fj = null; phase = 'board'; sfx('stop'); } } },
+  fjCancel: { label: () => 'cancel Final Jeopardy', run: () => { if (inFinal()) { fjSaved = fj; fj = null; phase = 'board'; sfx('stop'); } } },
   undo: { run: () => { const s = undoStack.pop(); if (s) restore(s); } },
   toggleJoin: { run: () => { showJoin = !showJoin; } },
   kick: { run: m => removePlayer(String(m.id)) },
@@ -337,7 +379,7 @@ const hostActions = {
   setTeam: { run: m => { const p = players.get(String(m.id)); if (p) assignTeam(p, m.team); tidyTeams(); } },
   randomTeams: { run: m => {
     const n = Math.max(2, Math.min(6, Math.round(Number(m.count) || 2)));
-    const list = [...players.values()].filter(p => p.on);
+    const list = [...players.values()];
     for (let i = list.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [list[i], list[j]] = [list[j], list[i]]; }
     const names = TEAM_NAMES.slice().sort(() => Math.random() - 0.5).slice(0, n);
     scores.clear(); control = null;
@@ -363,7 +405,14 @@ function playerMsg(client, m) {
   if (m.t === 'buzz') {
     if (phase === 'clue') { earlyUntil.set(p.id, Date.now() + EARLY_MS); return; } // too early: short lockout
     if (phase !== 'open' || locked.has(k) || (earlyUntil.get(p.id) || 0) > Date.now()) return;
-    buzzKey = k; buzzName = p.name; phase = 'answering'; sfx('buzz');
+    if (m.openId !== undefined && m.openId !== openId) return;      // a stale tap from an earlier opening
+    const since = Date.now() - openAt;
+    let rt = Number(m.rt); if (!(rt >= 0) || rt > since) rt = since; // no timer from the phone: use arrival time
+    if (!pending) { pending = []; setTimeout(decideBuzz, BUZZ_WINDOW_MS); }
+    const mine = pending.find(b => b.key === k);                     // teammates: the team's fastest tap counts
+    if (!mine) pending.push({ key: k, name: p.name, rt });
+    else if (rt < mine.rt) { mine.rt = rt; mine.name = p.name; }
+    return;
   } else if (m.t === 'rename') { // score and team stay the same
     const name = String(m.name || '').trim().slice(0, 20); if (!name) return;
     if (buzzKey === k && buzzName === p.name) buzzName = name;
@@ -410,6 +459,10 @@ function sendFile(req, res, full) {
 }
 
 const server = http.createServer(async (req, res) => {
+  try { await handleHttp(req, res); }
+  catch (e) { console.error('Request error (game keeps running):', e.message); try { res.writeHead(500); res.end('Error'); } catch {} }
+});
+async function handleHttp(req, res) {
   const url = new URL(req.url, 'http://x');
   let file = url.pathname;
   if (file === '/qr.svg') {
@@ -432,15 +485,19 @@ const server = http.createServer(async (req, res) => {
   const full = path.join(PUBLIC, path.normalize(file));
   if (!full.startsWith(PUBLIC) || !fs.existsSync(full) || fs.statSync(full).isDirectory()) { res.writeHead(404); return res.end('Not found'); }
   sendFile(req, res, full);
-});
+}
 
 const wss = new WebSocketServer({ server, perMessageDeflate: false });
 wss.on('connection', (ws, req) => {
   const client = { ws, role: null, id: null };
-  ws.on('message', data => {
+  ws.isAlive = true; ws.on('pong', () => { ws.isAlive = true; });
+  ws.on('error', () => {});
+  ws.on('message', data => { ws.isAlive = true; try { onMessage(data); } catch (e) { console.error('Message error (game keeps running):', e.message); } });
+  function onMessage(data) {
     let m; try { m = JSON.parse(data); } catch { return; }
+    if (!m || typeof m !== 'object') return;
     if (m.t === 'hello') {
-      if (m.role === 'host') { if (!isLocal(req)) return ws.close(); client.role = 'host'; }
+      if (m.role === 'host') { if (!isLocal(req)) return ws.close(); client.role = 'host'; gamesCache = null; }
       else if (m.role === 'tv') client.role = 'tv';
       else { client.role = 'player'; if (!join(client, m)) return; }
       clients.add(client); broadcast(); return;
@@ -449,7 +506,7 @@ wss.on('connection', (ws, req) => {
     if (client.role === 'host') { runHost(m); broadcast(); }
     else if (client.role === 'tv' && m.t === 'tvSound') { client.sound = !!m.on; broadcast(); }
     else if (client.role === 'player' && players.has(client.id)) { playerMsg(client, m); broadcast(); }
-  });
+  }
   ws.on('close', () => {
     clients.delete(client);
     if (client.role === 'tv') broadcast();
@@ -460,6 +517,13 @@ wss.on('connection', (ws, req) => {
     }
   });
 });
+
+// Heartbeat: a phone that went to sleep can leave a dead connection that looks open. Ping every 10 s and
+// drop connections that don't answer, so the host sees them as offline and the phone reconnects.
+setInterval(() => { for (const ws of wss.clients) { if (!ws.isAlive) { ws.terminate(); continue; } ws.isAlive = false; try { ws.ping(); } catch {} } }, 10000);
+// Never let one bad message or bug end the game night (nothing is saved to disk, so a crash would lose the scores).
+process.on('uncaughtException', e => console.error('Unexpected error (game keeps running):', e));
+process.on('unhandledRejection', e => console.error('Unexpected error (game keeps running):', e));
 
 const first = listGames()[0];
 if (first) loadGame(process.argv[2] ? path.basename(process.argv[2]) : (fs.existsSync(path.join(GAMES_DIR, 'christmas.json')) ? 'christmas.json' : first.file));

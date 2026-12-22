@@ -70,14 +70,15 @@
     <input id="fIn" autocomplete="off">
     <div class="quick" id="fQuick"></div>
     <button class="go" id="fGo">Submit</button>
-    <div id="fHint"></div><div id="fSaved"></div><div id="fScores"></div>
+    <div id="fTime" style="font-weight:900;color:var(--gold);font-size:20px"></div><div id="fHint"></div><div id="fSaved"></div><div id="fScores"></div>
   </div>
 </div>
 <script src="/common.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const id = localStorage.jid || (localStorage.jid = Math.random().toString(36).slice(2) + Date.now().toString(36));
-let me = JSON.parse(localStorage.me || 'null'), S = null, api, formMode = null;
+let me = JSON.parse(localStorage.me || 'null'), S = null, api, formMode = null, pre = null;
+let seenOpen = -1, tOpen = 0, buzzedFor = -1, lastBuzzKey = null;  // reaction timing for fair buzzing
 $('name').value = me ? me.name : ''; $('team').value = me ? me.team : '';
 if (location.search.includes('removed')) { $('removed').style.display = 'block'; history.replaceState(null, '', '/'); }
 
@@ -85,6 +86,7 @@ function start() {
   me = { name: $('name').value.trim(), team: $('team').value.trim() };
   if (!me.name) return $('name').focus();
   localStorage.me = JSON.stringify(me);
+  if (pre) { pre.close(); pre = null; } // the join screen's team-name listener isn't needed anymore
   $('join').style.display = 'none'; $('play').style.display = 'flex';
   api = connect(() => ({ t: 'hello', role: 'player', id, ...me }), render, ok => $('conn').style.display = ok ? 'none' : 'block');
   keepAwake();
@@ -103,7 +105,7 @@ $('go').onclick = start;
 if (me && me.name) start();
 else {
   // show existing team names before joining
-  connect({ t: 'hello', role: 'tv' }, s => {
+  pre = connect({ t: 'hello', role: 'tv' }, s => {
     $('chips').innerHTML = s.teams.map(x => `<span class="chip">${esc(x)}</span>`).join('');
     document.querySelectorAll('.chip').forEach(c => c.onclick = () => $('team').value = c.textContent);
   });
@@ -125,8 +127,11 @@ function showForm(mode, cfg) {
       if (inp.value.trim() === '') return inp.focus();
       api.send(cfg.msg(cfg.number ? +inp.value : inp.value)); inp.blur();
     };
+    let draft = null;
+    inp.oninput = cfg.autosave ? () => { clearTimeout(draft); draft = setTimeout(() => inp.value.trim() && api.send(cfg.msg(inp.value)), 400); } : null;
     setTimeout(() => inp.focus(), 50);
   }
+  if (mode !== 'fja') $('fTime').textContent = '';
   $('fHint').textContent = cfg.hint || '';
   $('fSaved').textContent = cfg.saved || '';
   $('fScores').innerHTML = cfg.scores || '';
@@ -179,13 +184,22 @@ function render(s) {
   }
   // Final Jeopardy answer
   if (s.phase === 'fj-clue' && s.me) {
-    return showForm('fja', { title: 'Final Jeopardy', text: s.fj.clue, placeholder: 'Your answer', button: 'Submit answer',
+    fjEnds = Date.now() + (s.fj.ends - s.fj.now); fjTick();
+    return showForm('fja', { title: 'Final Jeopardy', text: s.fj.clue, placeholder: 'Your answer', button: 'Submit answer', autosave: true,
       value: s.me.fjAnswer ?? '', hint: `Your wager: ${money(s.me.fjWager || 0)}`,
-      saved: s.me.fjAnswer !== null ? `✓ Answer saved: "${s.me.fjAnswer}" (you can change it until time's up)` : '',
+      saved: s.me.fjAnswer !== null ? `✓ Answer saved: "${s.me.fjAnswer}" (it saves as you type; you can change it until time's up)` : 'Your answer saves as you type.',
       scores: scoreList(s, myKey),
       msg: v => ({ t: 'fjAnswer', answer: v }) });
   }
   hideForm();
+
+  // fair buzzing: start the reaction timer the moment this phone learns the buzzers are open
+  if (s.phase === 'open' && s.openId !== seenOpen) { seenOpen = s.openId; tOpen = s._t || performance.now(); }
+  // a buzz race was decided: buzz pattern for winning, short tap for losing
+  if (s.phase === 'answering' && s.buzz !== lastBuzzKey && s.wager === null && navigator.vibrate) {
+    if (mine) navigator.vibrate([90, 50, 90]); else if (buzzedFor === s.openId) navigator.vibrate(25);
+  }
+  lastBuzzKey = s.phase === 'answering' ? s.buzz : null;
 
   // Before the first clue: show how to play instead of the buzzer
   const notStarted = s.phase === 'board' && s.round === 0 && s.cats.every(c => c.cells.every(x => !x.used));
@@ -194,7 +208,8 @@ function render(s) {
   if (notStarted) return;
 
   const b = $('buzz'), locked = myKey && s.locked.includes(myKey);
-  if (s.phase === 'open' && !locked) { b.className = 'open'; b.textContent = 'BUZZ!'; }
+  if (s.phase === 'open' && !locked && buzzedFor === s.openId) { b.className = 'other'; b.textContent = 'Buzzed!'; }
+  else if (s.phase === 'open' && !locked) { b.className = 'open'; b.textContent = 'BUZZ!'; }
   else if (s.phase === 'dd') { b.className = 'wait'; b.textContent = 'Daily Double!'; }
   else if (s.phase === 'ddwager') { b.className = 'other'; b.textContent = `${s.buzzName} is wagering…`; }
   else if (s.phase === 'answering' && s.wager !== null) {
@@ -203,7 +218,11 @@ function render(s) {
   }
   else if (s.phase === 'answering') {
     if (mine) { b.className = 'you'; b.textContent = s.buzzName === me.name ? "You're up!" : `${s.buzzName} (your team) is up`; }
-    else { b.className = 'other'; b.textContent = `${s.buzzName} is answering`; }
+    else {
+      const t = s.buzzTimes || [], me1 = t.find(x => x.key === myKey);
+      b.className = 'other';
+      b.textContent = me1 && t[0] ? `${s.buzzName} beat you by ${((me1.rt - t[0].rt) / 1000).toFixed(2)}s` : `${s.buzzName} is answering`;
+    }
   }
   else if (s.phase === 'open' && locked) { b.className = 'wait'; b.textContent = 'You already tried'; }
   else if (s.phase === 'clue' && Date.now() < earlyFlash) { b.className = 'early'; b.textContent = 'Too early! Wait for red'; }
@@ -220,11 +239,23 @@ function render(s) {
 
 // Fire on touch-down, not release, for the lowest latency.
 // Buzzing while the clue is still being read counts as early: the server locks you out for a quarter second.
-let earlyFlash = 0;
+let earlyFlash = 0, fjEnds = 0, fjTimer = null;
+// Final Jeopardy countdown on the phone
+function fjTick() {
+  clearTimeout(fjTimer);
+  if (!S || S.phase !== 'fj-clue') return;
+  const left = Math.max(0, Math.ceil((fjEnds - Date.now()) / 1000));
+  $('fTime').textContent = left ? `⏱ ${left}s left` : "⏱ Time's up!";
+  if (left) fjTimer = setTimeout(fjTick, 250);
+}
 $('buzz').addEventListener('pointerdown', e => {
   e.preventDefault();
   const cls = $('buzz').className;
-  if (cls === 'open') { api.send({ t: 'buzz' }); navigator.vibrate && navigator.vibrate(40); }
+  if (cls === 'open') {
+    const rt = performance.now() - tOpen; // your reaction time, measured on your own phone, so Wi-Fi lag doesn't count against you
+    api.send({ t: 'buzz', rt, openId: S.openId }); buzzedFor = S.openId;
+    navigator.vibrate && navigator.vibrate(40); render(S);
+  }
   else if (S && S.phase === 'clue') {
     api.send({ t: 'buzz' }); navigator.vibrate && navigator.vibrate([20, 40, 20]);
     earlyFlash = Date.now() + 600; render(S); setTimeout(() => S && render(S), 650);

@@ -189,7 +189,7 @@ function render(s) {
   else if (s.phase === 'clue') st('wait', 'Listen to the clue…');
   else if (s.phase === 'open') st('open', 'Buzzers open!');
   else if (s.phase === 'answering' && s.wager !== null) st('buzz', `${s.buzzName} wagered ${money(s.wager)}`);
-  else if (s.phase === 'answering') st('buzz', who);
+  else if (s.phase === 'answering') st('buzz', s.buzzTimes && s.buzzTimes[0] ? `${who} · ${(s.buzzTimes[0].rt / 1000).toFixed(2)}s` : who);
   else st('rev', '');
 }
 

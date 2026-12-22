@@ -74,6 +74,7 @@
       <button class="b-open" id="bOpen">Open buzzers <kbd>Space</kbd></button>
       <button class="b-ok" id="bOk">Correct <kbd>C</kbd></button>
       <button class="b-no" id="bNo">Wrong <kbd>X</kbd></button>
+      <button class="b-n" id="bToss" title="Someone buzzed by accident: no penalty, buzzers reopen">Throw out buzz <kbd>T</kbd></button>
       <button class="b-n" id="bRev">Show answer / skip <kbd>R</kbd></button>
       <button class="b-n" id="bBack">Back to board <kbd>B</kbd></button>
     </div>
@@ -173,7 +174,10 @@ function render(s) {
   if (s.phase === 'dd') { st.className = 'buzz'; st.textContent = s.ents.length ? 'Daily Double! Pick who is playing below' : 'Daily Double! (no players have joined)'; }
   else if (s.phase === 'ddwager') { st.className = 'buzz'; st.textContent = `Waiting for ${s.buzzName} to wager on their phone…`; }
   else if (s.phase === 'answering' && s.wager !== null) { st.className = 'buzz'; st.textContent = `${s.buzzName} wagered ${money(s.wager)}. Read the clue. Correct or wrong?`; }
-  else if (s.phase === 'answering') { st.className = 'buzz'; st.textContent = `${s.buzzName}${who && who.team ? ' (' + who.name + ')' : ''} buzzed in!`; }
+  else if (s.phase === 'answering') {
+    const t = s.buzzTimes || [], gap = t[1] ? ` · next: ${t[1].name} +${((t[1].rt - t[0].rt) / 1000).toFixed(2)}s` : '';
+    st.className = 'buzz'; st.textContent = `${s.buzzName}${who && who.team ? ' (' + who.name + ')' : ''} buzzed in!${t[0] ? ` (${(t[0].rt / 1000).toFixed(2)}s${gap})` : ''}`;
+  }
   else if (s.phase === 'open') { st.className = 'open'; st.textContent = 'Buzzers OPEN'; }
   else if (s.phase === 'clue') { st.className = ''; st.textContent = 'Read the clue, then open buzzers'; }
   else if (s.phase === 'fj-cat') { st.className = 'buzz'; st.textContent = 'Players are wagering on their phones'; }
@@ -183,6 +187,7 @@ function render(s) {
   else { st.className = ''; st.textContent = s.phase === 'reveal' ? 'Answer shown on TV' : 'Buzzers closed'; }
   $('bOpen').disabled = s.phase !== 'clue';
   $('bOk').disabled = $('bNo').disabled = s.phase !== 'answering';
+  $('bToss').disabled = s.phase !== 'answering' || s.wager !== null;
   $('bRev').disabled = !['dd', 'ddwager', 'clue', 'open', 'answering'].includes(s.phase);
   $('bBack').disabled = !s.cur;
 
@@ -212,7 +217,11 @@ function render(s) {
   if (!typing) $('players').querySelectorAll('button').forEach(el => el.onclick = () => confirm('Remove this player? Their phone goes back to the join screen.') && send({ t: 'kick', id: el.dataset.id }));
 
   // ---- game picker
-  const g = $('games'); if (document.activeElement !== g) g.innerHTML = s.host.games.map(f => `<option value="${esc(f.file)}" ${f.file === s.host.gameFile ? 'selected' : ''}>${esc(f.title)}</option>`).join('');
+  const g = $('games'); if (document.activeElement !== g) {
+    const opt = f => `<option value="${esc(f.file)}" ${f.file === s.host.gameFile ? 'selected' : ''}>${esc(f.title)}</option>`;
+    const fam = s.host.games.filter(f => !f.adult), adult = s.host.games.filter(f => f.adult);
+    g.innerHTML = `<optgroup label="Family games">${fam.map(opt).join('')}</optgroup>` + (adult.length ? `<optgroup label="🔞 Adults only (18+)">${adult.map(opt).join('')}</optgroup>` : '');
+  }
   $('err').style.display = s.host.error ? 'block' : 'none'; $('err').textContent = s.host.error || '';
   $('url').textContent = s.joinUrl;
   $('bJoin').innerHTML = (s.showJoin ? 'Hide' : 'Show') + ' the big QR code on the TV <kbd>Q</kbd>';
@@ -249,13 +258,18 @@ $('bClear').onclick = () => confirm('Remove ALL players and clear scores? Everyo
 $('bOpen').onclick = () => send({ t: 'open' });
 $('bOk').onclick = () => send({ t: 'correct' });
 $('bNo').onclick = () => send({ t: 'wrong' });
+$('bToss').onclick = () => send({ t: 'clearBuzz' });
 $('bRev').onclick = () => send({ t: 'reveal' });
 $('bBack').onclick = () => send({ t: 'back' });
 $('bReset').onclick = () => confirm('Reset all scores to $0?') && send({ t: 'resetScores' });
-$('bLoad').onclick = () => confirm('Load this game? This clears the board and all scores (players stay).') && send({ t: 'load', file: $('games').value });
+$('bLoad').onclick = () => {
+  const f = S && S.host.games.find(x => x.file === $('games').value);
+  if (f && f.adult && !confirm('🔞 This is an ADULTS-ONLY game. Make sure no kids are watching the TV. Load it?')) return;
+  confirm('Load this game? This clears the board and all scores (players stay).') && send({ t: 'load', file: $('games').value });
+};
 addEventListener('keydown', e => {
   if (['SELECT', 'INPUT'].includes(document.activeElement.tagName)) return;
-  const k = { ' ': 'open', c: 'correct', x: 'wrong', r: 'reveal', b: 'back', q: 'toggleJoin', u: 'undo' }[e.key.toLowerCase()];
+  const k = { ' ': 'open', c: 'correct', x: 'wrong', t: 'clearBuzz', r: 'reveal', b: 'back', q: 'toggleJoin', u: 'undo' }[e.key.toLowerCase()];
   if (k) { e.preventDefault(); send({ t: k }); }
 });
 </script></body></html>
