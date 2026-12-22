@@ -14,9 +14,12 @@ const PUBLIC = path.join(__dirname, 'public');
 const HOST_ANYWHERE = process.env.HOST_ANYWHERE === '1';
 const EARLY_MS = 250;           // buzzing before the buzzers open locks you out this long (like the real show)
 // Fair buzzing: each phone times the player's reaction (from the moment red appeared on THAT phone to the tap).
-// After the first buzz arrives, wait this long for other buzzes, then the fastest reaction wins, so a phone
-// with slower Wi-Fi isn't punished for its lag.
+// After the first buzz arrives, the server waits only as long as a phone that hasn't buzzed yet would need
+// to deliver a FASTER reaction (based on each phone's measured Wi-Fi delay), then the fastest reaction wins.
+// If everyone who can buzz already has, it decides immediately. Never waits longer than this:
 const BUZZ_WINDOW_MS = 250;
+const RTT_DEFAULT = 150;        // assumed Wi-Fi round trip for a phone we haven't measured yet (ms)
+const RTT_MARGIN = 25;          // small safety margin on top of the measured delay (ms)
 
 // ---------- network ----------
 function lanIp() {
@@ -49,7 +52,7 @@ let fj = null;                  // Final Jeopardy state
 let fx = { n: 0, type: null };  // last sound effect for the TV to play
 let undoStack = [];             // snapshots before each host action
 let openId = 0, openAt = 0;     // each time buzzers open: a new id (phones restart their reaction timer) and the time
-let pending = null;             // buzzes collected during the fairness window: [{key, name, rt}]
+let pending = null;             // buzz race in progress: {list: [{key, name, rt}], first, timer}
 let buzzTimes = [];             // the last decided buzz race, fastest first (shown to host, TV and phones)
 let fjSaved = null;             // Final Jeopardy that was cancelled, so Undo can bring back its wagers/answers
 let gamesCache = null;          // game list (reading 30+ files on every update would slow buzzers down)
@@ -236,17 +239,36 @@ function restore(s) {
   const keys = new Set(entities().map(e => e.key));
   if (buzzKey && !keys.has(buzzKey)) { buzzKey = buzzName = null; ddWager = null; if (['answering', 'ddwager'].includes(phase)) phase = cur && curClue().dd ? 'dd' : 'open'; }
   if (control && !keys.has(control)) control = null;
-  pending = null; if (phase === 'open') openBuzzers();
+  dropPending(); if (phase === 'open') openBuzzers();
   sfx('stop');
 }
 
 // ---------- actions ----------
-function closeClue() { phase = 'board'; cur = null; buzzKey = buzzName = null; ddWager = null; locked = new Set(); pending = null; buzzTimes = []; }
-function openBuzzers() { phase = 'open'; openId++; openAt = Date.now(); pending = null; }
+function closeClue() { phase = 'board'; cur = null; buzzKey = buzzName = null; ddWager = null; locked = new Set(); dropPending(); buzzTimes = []; }
+function openBuzzers() { phase = 'open'; openId++; openAt = Date.now(); dropPending(); }
+function dropPending() { if (pending) clearTimeout(pending.timer); pending = null; }
+// Worst recent Wi-Fi round trip for any online phone on this player/team.
+function rttOf(key) {
+  let worst = -1;
+  for (const c of clients) {
+    const p = c.role === 'player' && players.get(c.id);
+    if (p && entKey(p) === key && c.ws.rtts && c.ws.rtts.length) worst = Math.max(worst, ...c.ws.rtts);
+  }
+  return worst < 0 ? RTT_DEFAULT : worst;
+}
+// Decide as soon as nobody who hasn't buzzed yet could still beat the best reaction so far.
+function scheduleDecision() {
+  const best = Math.min(...pending.list.map(b => b.rt));
+  const waiting = entities().filter(e => canStillBuzz(e) && !pending.list.some(b => b.key === e.key));
+  // a phone still to be heard from would have tapped at openAt + (its delay) + (a faster reaction), arriving a round trip after "open"
+  const at = waiting.length ? Math.min(pending.first + BUZZ_WINDOW_MS, openAt + best + Math.max(...waiting.map(e => rttOf(e.key))) + RTT_MARGIN) : 0;
+  clearTimeout(pending.timer);
+  pending.timer = setTimeout(decideBuzz, Math.max(0, at - Date.now()));
+}
 // An entity counts as "still able to buzz" only if someone on it is online and it hasn't tried yet.
 const canStillBuzz = e => !locked.has(e.key) && e.members.some(m => m.on);
 function decideBuzz() {
-  const list = pending; pending = null;
+  const list = pending && pending.list; dropPending();
   if (!list || phase !== 'open') return;
   const keys = new Set(entities().map(e => e.key));
   const ok = list.filter(b => keys.has(b.key) && !locked.has(b.key)).sort((a, b) => a.rt - b.rt);
@@ -300,7 +322,7 @@ const hostActions = {
     const q = board()[m.c]?.clues[m.i];
     if (!q || q.used) return;
     showJoin = false;
-    q.used = true; cur = { c: m.c, i: m.i }; locked = new Set(); buzzKey = buzzName = null; ddWager = null; buzzTimes = []; pending = null;
+    q.used = true; cur = { c: m.c, i: m.i }; locked = new Set(); buzzKey = buzzName = null; ddWager = null; buzzTimes = []; dropPending();
     phase = q.dd ? 'dd' : 'clue';
     if (q.dd) sfx('dd');
   } },
@@ -408,10 +430,11 @@ function playerMsg(client, m) {
     if (m.openId !== undefined && m.openId !== openId) return;      // a stale tap from an earlier opening
     const since = Date.now() - openAt;
     let rt = Number(m.rt); if (!(rt >= 0) || rt > since) rt = since; // no timer from the phone: use arrival time
-    if (!pending) { pending = []; setTimeout(decideBuzz, BUZZ_WINDOW_MS); }
-    const mine = pending.find(b => b.key === k);                     // teammates: the team's fastest tap counts
-    if (!mine) pending.push({ key: k, name: p.name, rt });
+    if (!pending) pending = { list: [], first: Date.now(), timer: null };
+    const mine = pending.list.find(b => b.key === k);                // teammates: the team's fastest tap counts
+    if (!mine) pending.list.push({ key: k, name: p.name, rt });
     else if (rt < mine.rt) { mine.rt = rt; mine.name = p.name; }
+    scheduleDecision();
     return;
   } else if (m.t === 'rename') { // score and team stay the same
     const name = String(m.name || '').trim().slice(0, 20); if (!name) return;
@@ -490,7 +513,11 @@ async function handleHttp(req, res) {
 const wss = new WebSocketServer({ server, perMessageDeflate: false });
 wss.on('connection', (ws, req) => {
   const client = { ws, role: null, id: null };
-  ws.isAlive = true; ws.on('pong', () => { ws.isAlive = true; });
+  ws.isAlive = true; ws.rtts = [];
+  ws.on('pong', () => {
+    ws.isAlive = true;
+    if (ws.pingAt) { ws.rtts.push(Math.min(300, Date.now() - ws.pingAt)); if (ws.rtts.length > 5) ws.rtts.shift(); ws.pingAt = 0; }
+  });
   ws.on('error', () => {});
   ws.on('message', data => { ws.isAlive = true; try { onMessage(data); } catch (e) { console.error('Message error (game keeps running):', e.message); } });
   function onMessage(data) {
@@ -520,7 +547,9 @@ wss.on('connection', (ws, req) => {
 
 // Heartbeat: a phone that went to sleep can leave a dead connection that looks open. Ping every 10 s and
 // drop connections that don't answer, so the host sees them as offline and the phone reconnects.
-setInterval(() => { for (const ws of wss.clients) { if (!ws.isAlive) { ws.terminate(); continue; } ws.isAlive = false; try { ws.ping(); } catch {} } }, 10000);
+setInterval(() => { for (const ws of wss.clients) { if (!ws.isAlive) { ws.terminate(); continue; } ws.isAlive = false; try { ws.pingAt = Date.now(); ws.ping(); } catch {} } }, 10000);
+// Measure each phone's Wi-Fi delay every 2 s, so buzz races can be decided with as little waiting as possible.
+setInterval(() => { for (const c of clients) if (c.role === 'player' && c.ws.readyState === 1 && !c.ws.pingAt) { c.ws.pingAt = Date.now(); try { c.ws.ping(); } catch {} } }, 2000);
 // Never let one bad message or bug end the game night (nothing is saved to disk, so a crash would lose the scores).
 process.on('uncaughtException', e => console.error('Unexpected error (game keeps running):', e));
 process.on('unhandledRejection', e => console.error('Unexpected error (game keeps running):', e));

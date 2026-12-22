@@ -174,10 +174,7 @@ function render(s) {
   if (s.phase === 'dd') { st.className = 'buzz'; st.textContent = s.ents.length ? 'Daily Double! Pick who is playing below' : 'Daily Double! (no players have joined)'; }
   else if (s.phase === 'ddwager') { st.className = 'buzz'; st.textContent = `Waiting for ${s.buzzName} to wager on their phone…`; }
   else if (s.phase === 'answering' && s.wager !== null) { st.className = 'buzz'; st.textContent = `${s.buzzName} wagered ${money(s.wager)}. Read the clue. Correct or wrong?`; }
-  else if (s.phase === 'answering') {
-    const t = s.buzzTimes || [], gap = t[1] ? ` · next: ${t[1].name} +${((t[1].rt - t[0].rt) / 1000).toFixed(2)}s` : '';
-    st.className = 'buzz'; st.textContent = `${s.buzzName}${who && who.team ? ' (' + who.name + ')' : ''} buzzed in!${t[0] ? ` (${(t[0].rt / 1000).toFixed(2)}s${gap})` : ''}`;
-  }
+  else if (s.phase === 'answering') { st.className = 'buzz'; st.textContent = `${s.buzzName}${who && who.team ? ' (' + who.name + ')' : ''} buzzed in!`; }
   else if (s.phase === 'open') { st.className = 'open'; st.textContent = 'Buzzers OPEN'; }
   else if (s.phase === 'clue') { st.className = ''; st.textContent = 'Read the clue, then open buzzers'; }
   else if (s.phase === 'fj-cat') { st.className = 'buzz'; st.textContent = 'Players are wagering on their phones'; }

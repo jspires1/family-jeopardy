@@ -194,7 +194,11 @@ function render(s) {
   hideForm();
 
   // fair buzzing: start the reaction timer the moment this phone learns the buzzers are open
-  if (s.phase === 'open' && s.openId !== seenOpen) { seenOpen = s.openId; tOpen = s._t || performance.now(); }
+  if (s.phase === 'open' && s.openId !== seenOpen) {
+    seenOpen = s.openId; tOpen = s._t || performance.now();
+    // buzz the phone so players feel the buzzers open (Android only: iPhones don't let websites vibrate)
+    if (navigator.vibrate && !(myKey && s.locked.includes(myKey))) navigator.vibrate(120);
+  }
   // a buzz race was decided: buzz pattern for winning, short tap for losing
   if (s.phase === 'answering' && s.buzz !== lastBuzzKey && s.wager === null && navigator.vibrate) {
     if (mine) navigator.vibrate([90, 50, 90]); else if (buzzedFor === s.openId) navigator.vibrate(25);
@@ -218,11 +222,7 @@ function render(s) {
   }
   else if (s.phase === 'answering') {
     if (mine) { b.className = 'you'; b.textContent = s.buzzName === me.name ? "You're up!" : `${s.buzzName} (your team) is up`; }
-    else {
-      const t = s.buzzTimes || [], me1 = t.find(x => x.key === myKey);
-      b.className = 'other';
-      b.textContent = me1 && t[0] ? `${s.buzzName} beat you by ${((me1.rt - t[0].rt) / 1000).toFixed(2)}s` : `${s.buzzName} is answering`;
-    }
+    else { b.className = 'other'; b.textContent = `${s.buzzName} is answering`; }
   }
   else if (s.phase === 'open' && locked) { b.className = 'wait'; b.textContent = 'You already tried'; }
   else if (s.phase === 'clue' && Date.now() < earlyFlash) { b.className = 'early'; b.textContent = 'Too early! Wait for red'; }
