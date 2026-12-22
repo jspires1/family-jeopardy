@@ -1,0 +1,135 @@
+{
+  "title": "Sports Night (all-sports game)",
+  "categories": [
+    {
+      "name": "Gridiron",
+      "clues": [
+        { "value": 200,   "clue": "The Super Bowl trophy is named for this legendary Packers coach", "answer": "Vince Lombardi" },
+        { "value": 400,   "clue": "\"Deflategate\" in 2015 was about this team's under-inflated footballs", "answer": "New England Patriots" },
+        { "value": 600,   "clue": "\"Sweetness\" ran for the Chicago Bears for 13 seasons", "answer": "Walter Payton" },
+        { "value": 800,   "clue": "After a 1975 playoff win, this Cowboys QB said he threw the ball and said a \"Hail Mary\"", "answer": "Roger Staubach" },
+        { "value": 1000,  "clue": "Joe Montana's 1982 playoff pass to this receiver is known simply as \"The Catch\"", "answer": "Dwight Clark" }
+      ]
+    },
+    {
+      "name": "Hoops",
+      "clues": [
+        { "value": 200,   "clue": "This 7-foot-1 center won four titles and starred in \"Kazaam\"", "answer": "Shaquille O'Neal" },
+        { "value": 400,   "clue": "This \"Showtime\" Lakers point guard won five championships in the '80s", "answer": "Magic Johnson" },
+        { "value": 600,   "clue": "Kareem Abdul-Jabbar's nearly unblockable signature shot", "answer": "The skyhook" },
+        { "value": 800,   "clue": "He's the silhouette in the NBA logo", "answer": "Jerry West" },
+        { "value": 1000,  "clue": "Michael, Magic and Larry Bird starred on this 1992 Olympic team", "answer": "The Dream Team" }
+      ]
+    },
+    {
+      "name": "Diamond Dust",
+      "clues": [
+        { "value": 200,   "clue": "In 1974 \"Hammerin' Hank\" hit his 715th homer to take the career record", "answer": "Hank Aaron" },
+        { "value": 400,   "clue": "Fenway Park's tall left-field wall", "answer": "The Green Monster" },
+        { "value": 600,   "clue": "Baseball's all-time hit king, banned for betting on games", "answer": "Pete Rose" },
+        { "value": 800,   "clue": "This Cubs fan reached for a foul ball in the 2003 playoffs and became infamous", "answer": "Steve Bartman" },
+        { "value": 1000,  "clue": "This Yankee pitched the only perfect game in World Series history, in 1956", "answer": "Don Larsen" }
+      ]
+    },
+    {
+      "name": "Sports Nicknames",
+      "clues": [
+        { "value": 200,   "clue": "\"Broadway Joe\"", "answer": "Joe Namath" },
+        { "value": 400,   "clue": "\"The Mailman,\" because he always delivered", "answer": "Karl Malone" },
+        { "value": 600,   "clue": "\"The Say Hey Kid\"", "answer": "Willie Mays" },
+        { "value": 800,   "clue": "\"The Splendid Splinter,\" the last man to hit .400", "answer": "Ted Williams" },
+        { "value": 1000,  "clue": "\"The Worm,\" a rebounding machine with rainbow hair", "answer": "Dennis Rodman" }
+      ]
+    },
+    {
+      "name": "Going for Gold",
+      "clues": [
+        { "value": 200,   "clue": "This U.S. swimmer has dominated distance freestyle since winning gold at age 15 in 2012", "answer": "Katie Ledecky" },
+        { "value": 400,   "clue": "This diver hit his head on the board in 1988 and still won gold", "answer": "Greg Louganis" },
+        { "value": 600,   "clue": "In 1996 this gymnast stuck her vault on an injured ankle", "answer": "Kerri Strug" },
+        { "value": 800,   "clue": "He won the 1912 pentathlon and decathlon, then had the medals stripped over pro baseball pay", "answer": "Jim Thorpe" },
+        { "value": 1000,  "clue": "His 1968 long jump in Mexico City beat the world record by nearly two feet", "answer": "Bob Beamon" }
+      ]
+    },
+    {
+      "name": "Gear Up",
+      "clues": [
+        { "value": 200,   "clue": "Hockey players slap this frozen rubber disc", "answer": "Puck" },
+        { "value": 400,   "clue": "The person who carries a golfer's bag", "answer": "Caddie" },
+        { "value": 600,   "clue": "Winning coaches get a bucket of this dumped on them", "answer": "Gatorade" },
+        { "value": 800,   "clue": "Fencing's three weapons: foil, épée and this", "answer": "Sabre" },
+        { "value": 1000,  "clue": "Jai alai players catch and fling the ball with this curved wicker basket", "answer": "Cesta" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "The Beautiful Game",
+        "clues": [
+          { "value": 400,   "clue": "This forward won three World Cups, more than any other player", "answer": "Pelé" },
+          { "value": 800,   "clue": "He scored the 1986 \"Hand of God\" goal", "answer": "Diego Maradona" },
+          { "value": 1200,  "clue": "Cristiano Ronaldo plays for this country", "answer": "Portugal" },
+          { "value": 1600,  "clue": "This purple-haired forward led the U.S. women to the 2019 World Cup title", "answer": "Megan Rapinoe" },
+          { "value": 2000,  "clue": "She ripped off her jersey after the winning penalty kick at the 1999 Women's World Cup", "answer": "Brandi Chastain" }
+        ]
+      },
+      {
+        "name": "On Ice",
+        "clues": [
+          { "value": 400,   "clue": "This machine smooths the ice between periods", "answer": "Zamboni" },
+          { "value": 800,   "clue": "Two minutes for roughing: you sit here", "answer": "The penalty box" },
+          { "value": 1200,  "clue": "\"Mr. Hockey\"", "answer": "Gordie Howe" },
+          { "value": 1600,  "clue": "\"Le Magnifique,\" the Penguins great who beat cancer mid-career", "answer": "Mario Lemieux" },
+          { "value": 2000,  "clue": "In 2025 this Russian Capitals star set the NHL record for career goals", "answer": "Alex Ovechkin" }
+        ]
+      },
+      {
+        "name": "Courts & Links",
+        "clues": [
+          { "value": 400,   "clue": "This tennis bad boy famously shouted \"You cannot be serious!\" at an umpire", "answer": "John McEnroe" },
+          { "value": 800,   "clue": "\"Arnie's Army\" followed this golfer, who also has a drink named after him", "answer": "Arnold Palmer" },
+          { "value": 1200,  "clue": "This Swiss star won 20 Grand Slam singles titles", "answer": "Roger Federer" },
+          { "value": 1600,  "clue": "A golf score of three under par on one hole", "answer": "Albatross" },
+          { "value": 2000,  "clue": "Billie Jean King beat him in 1973's \"Battle of the Sexes\"", "answer": "Bobby Riggs" }
+        ]
+      },
+      {
+        "name": "College Game Day",
+        "clues": [
+          { "value": 400,   "clue": "The last four teams standing in March", "answer": "The Final Four" },
+          { "value": 800,   "clue": "College football's top player wins this statue", "answer": "The Heisman Trophy" },
+          { "value": 1200,  "clue": "The \"Fighting Irish\"", "answer": "Notre Dame" },
+          { "value": 1600,  "clue": "This bowl in Pasadena is \"the Granddaddy of Them All\"", "answer": "The Rose Bowl" },
+          { "value": 2000,  "clue": "This Alabama coach in a houndstooth hat won six national titles", "answer": "Bear Bryant" }
+        ]
+      },
+      {
+        "name": "Sports Movies",
+        "clues": [
+          { "value": 400,   "clue": "Tom Cruise yelled \"Show me the money!\" in this 1996 film", "answer": "Jerry Maguire" },
+          { "value": 800,   "clue": "Kevin Costner builds a ballfield in his corn so ghosts can play", "answer": "Field of Dreams" },
+          { "value": 1200,  "clue": "Tom Hanks: \"There's no crying in baseball!\"", "answer": "A League of Their Own" },
+          { "value": 1600,  "clue": "This 1986 film follows a tiny Indiana high school's basketball run", "answer": "Hoosiers" },
+          { "value": 2000,  "clue": "This 1993 comedy follows a bobsled team from a tropical island", "answer": "Cool Runnings" }
+        ]
+      },
+      {
+        "name": "Rules & Scoring",
+        "clues": [
+          { "value": 400,   "clue": "A touchdown is worth this many points", "answer": "6" },
+          { "value": 800,   "clue": "Hitting a single, double, triple and homer in one game is \"hitting for\" this", "answer": "The cycle" },
+          { "value": 1200,  "clue": "Four balls in baseball earns you this free trip to first base", "answer": "A walk" },
+          { "value": 1600,  "clue": "In soccer, being past the last defender when the ball is passed to you makes you this", "answer": "Offside" },
+          { "value": 2000,  "clue": "Secretariat won all three of horse racing's biggest races in 1973, the sport's ___", "answer": "Triple Crown" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Races",
+    "clue": "This annual 1,000-mile race across Alaska honors a 1925 dog-sled run that carried diphtheria medicine to Nome",
+    "answer": "The Iditarod",
+    "seconds": 30
+  }
+}
