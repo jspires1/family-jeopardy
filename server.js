@@ -36,7 +36,7 @@ function lanIp() {
 const JOIN_URL = `http://${lanIp()}:${PORT}/`;
 
 // ---------- game state ----------
-let game = null, gameFile = null, gameError = null, gameArchived = false;
+let game = null, gameFile = null, gameError = null, gameArchived = false, archivedAs = null;
 let phase = 'lobby';            // lobby | board | dd | ddwager | clue | open | answering | reveal | fj-cat | fj-clue | fj-reveal | final
 let cur = null;                 // {c, i} in the current round's board
 let buzzKey = null, buzzName = null;
@@ -125,10 +125,23 @@ function archiveGame() {
     let dest = path.join(ARCHIVE_DIR, gameFile);
     for (let n = 2; fs.existsSync(dest); n++) dest = path.join(ARCHIVE_DIR, gameFile.replace(/\.json$/, `-${n}.json`));
     fs.renameSync(src, dest);
-    gameArchived = true; gamesCache = null;
+    archivedAs = dest; gameArchived = true; gamesCache = null;
     console.log(`Marked as played: ${gameFile} -> games/archive/${path.basename(dest)}`);
     try { const r = require('./tools/repeats.js'); r.writeUsedList(r.readGames()); } catch (e) { console.error('used-answers.txt not updated:', e.message); }
   } catch (e) { gameError = `Could not archive ${gameFile}: ${e.message}`; }
+}
+
+// Undo "Mark as played" for the game that is still loaded: move it back into games/.
+function unarchiveGame() {
+  if (!gameArchived || !archivedAs) return;
+  try {
+    const back = path.join(GAMES_DIR, gameFile);
+    if (fs.existsSync(back)) throw new Error('a game with that file name is already in games/');
+    fs.renameSync(archivedAs, back);
+    gameArchived = false; archivedAs = null; gamesCache = null;
+    console.log(`Un-archived: ${gameFile} is back in games/`);
+    try { const r = require('./tools/repeats.js'); r.writeUsedList(r.readGames()); } catch (e) { console.error('used-answers.txt not updated:', e.message); }
+  } catch (e) { gameError = `Could not un-archive ${gameFile}: ${e.message}`; }
 }
 
 const board = () => (game ? game.rounds[game.round].categories : []);
@@ -336,6 +349,7 @@ const amt = () => { const x = curClue(); return x ? (ddWager ?? x.value) : 0; };
 const hostActions = {
   load: { run: m => { gamesCache = null; loadGame(m.file); } },
   archive: { run: () => archiveGame() },
+  unarchive: { run: () => unarchiveGame() },
   select: { label: m => `pick ${board()[m.c]?.name} $${board()[m.c]?.clues[m.i]?.value}`, run: m => {
     if (phase !== 'board' || !game) return;
     const q = board()[m.c]?.clues[m.i];

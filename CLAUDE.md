@@ -4,6 +4,7 @@
 - Played games live in `games/archive/`. The server lists only `games/*.json`, so archived games leave the host's list.
 - The host archives a game with **"Mark as played"** on the host page. The button is highlighted at the end of a game.
   It moves the file into `games/archive/` and rewrites `games/used-answers.txt`.
+  While that game is still loaded, **"↩ Undo"** puts it back. After that, move the file back by hand.
 - That move isn't committed to git automatically. At the start of any session, check `git status`
   and commit and push any archived games you find.
 
