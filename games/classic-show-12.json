@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 12",
+  "categories": [
+    {
+      "name": "ALSO A FRUIT",
+      "clues": [
+        { "value": 200,   "clue": "A romantic evening out with someone", "answer": "Date" },
+        { "value": 400,   "clue": "A white powder used to make mortar", "answer": "Lime" },
+        { "value": 600,   "clue": "To trim branches off a tree", "answer": "Prune" },
+        { "value": 800,   "clue": "A new car that keeps breaking down", "answer": "Lemon" },
+        { "value": 1000,  "clue": "\"A real ___\" is a lovely, sweet person", "answer": "Peach" }
+      ]
+    },
+    {
+      "name": "MYSTERY WRITERS",
+      "clues": [
+        { "value": 200,   "clue": "He created hard-boiled L.A. private eye Philip Marlowe", "answer": "Raymond Chandler" },
+        { "value": 400,   "clue": "He wrote \"The Maltese Falcon,\" starring Sam Spade", "answer": "Dashiell Hammett" },
+        { "value": 600,   "clue": "This Belgian created pipe-smoking Inspector Maigret", "answer": "Georges Simenon" },
+        { "value": 800,   "clue": "She wrote the 2012 thriller \"Gone Girl\"", "answer": "Gillian Flynn" },
+        { "value": 1000,  "clue": "This Swede's \"Millennium\" books begin with \"The Girl with the Dragon Tattoo\"", "answer": "Stieg Larsson" }
+      ]
+    },
+    {
+      "name": "WEATHER",
+      "clues": [
+        { "value": 200,   "clue": "This instrument measures air pressure", "answer": "A barometer" },
+        { "value": 400,   "clue": "In the Atlantic, a big rotating tropical storm is called this", "answer": "A hurricane" },
+        { "value": 600,   "clue": "Rain mixed with ice pellets", "answer": "Sleet" },
+        { "value": 800,   "clue": "Hailstones form inside these towering thunderclouds", "answer": "Cumulonimbus" },
+        { "value": 1000,  "clue": "Wind speed at sea is rated from 0 to 12 on this scale", "answer": "The Beaufort scale" }
+      ]
+    },
+    {
+      "name": "GAME SHOWS",
+      "clues": [
+        { "value": 200,   "clue": "Players guessed \"higher or lower\" on giant playing cards on this show", "answer": "Card Sharks" },
+        { "value": 400,   "clue": "Terrible acts got banged off the stage on this Chuck Barris show", "answer": "The Gong Show" },
+        { "value": 600,   "clue": "Monty Hall asked contestants to pick a door on this show", "answer": "Let's Make a Deal" },
+        { "value": 800,   "clue": "On this show, contestants bet on how few notes they needed to identify a song", "answer": "Name That Tune" },
+        { "value": 1000,  "clue": "This show's contestants raced through grocery aisles filling carts", "answer": "Supermarket Sweep" }
+      ]
+    },
+    {
+      "name": "\"I\" IN GEOGRAPHY",
+      "clues": [
+        { "value": 200,   "clue": "Baghdad is its capital", "answer": "Iraq" },
+        { "value": 400,   "clue": "This Spanish party island is in the Balearics", "answer": "Ibiza" },
+        { "value": 600,   "clue": "This Austrian Alpine city hosted the Winter Olympics in 1964 and 1976", "answer": "Innsbruck" },
+        { "value": 800,   "clue": "The capital of Pakistan", "answer": "Islamabad" },
+        { "value": 1000,  "clue": "The Indy 500 is raced in this state", "answer": "Indiana" }
+      ]
+    },
+    {
+      "name": "U.S. PRESIDENTS",
+      "clues": [
+        { "value": 200,   "clue": "This Georgia peanut farmer became the 39th president", "answer": "Jimmy Carter" },
+        { "value": 400,   "clue": "The giant dam on the Colorado River is named for this president", "answer": "Herbert Hoover" },
+        { "value": 600,   "clue": "This \"Manifest Destiny\" president kept his promise to serve just one term", "answer": "James K. Polk" },
+        { "value": 800,   "clue": "He was the last Whig to be president", "answer": "Millard Fillmore" },
+        { "value": 1000,  "clue": "He became president in 1881 after James Garfield was shot", "answer": "Chester A. Arthur" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "FAMOUS PAINTINGS",
+        "clues": [
+          { "value": 400,   "clue": "Emanuel Leutze's 1851 painting shows a general standing in a rowboat on an icy river", "answer": "Washington Crossing the Delaware" },
+          { "value": 800,   "clue": "Edward Hopper painted lonely late-night diners in this 1942 work", "answer": "Nighthawks" },
+          { "value": 1200,  "clue": "Andrew Wyeth's woman lies in a field gazing at a farmhouse in this painting", "answer": "Christina's World" },
+          { "value": 1600,  "clue": "James McNeill Whistler's seated portrait of his mom is commonly called this", "answer": "Whistler's Mother" },
+          { "value": 2000,  "clue": "Georges Seurat used millions of dots in this park scene on an island in the Seine", "answer": "A Sunday Afternoon on the Island of La Grande Jatte" }
+        ]
+      },
+      {
+        "name": "BAYS & GULFS",
+        "clues": [
+          { "value": 400,   "clue": "Alcatraz Island sits in this bay", "answer": "San Francisco Bay" },
+          { "value": 800,   "clue": "This huge Canadian bay is named for an English explorer set adrift there in 1611", "answer": "Hudson Bay" },
+          { "value": 1200,  "clue": "This bay between India and Myanmar is the world's largest", "answer": "The Bay of Bengal" },
+          { "value": 1600,  "clue": "This gulf, also called the Sea of Cortez, lies off northwestern Mexico", "answer": "The Gulf of California" },
+          { "value": 2000,  "clue": "This bay between New Brunswick and Nova Scotia has the world's highest tides", "answer": "The Bay of Fundy" }
+        ]
+      },
+      {
+        "name": "WORDS WITH \"X\"",
+        "clues": [
+          { "value": 400,   "clue": "Its wooden bars are struck with mallets", "answer": "Xylophone" },
+          { "value": 800,   "clue": "An insect's hard outer shell", "answer": "Exoskeleton" },
+          { "value": 1200,  "clue": "This Egyptian statue has a lion's body and a human head", "answer": "The Sphinx" },
+          { "value": 1600,  "clue": "Adolphe Sax invented this metal instrument that's played with a reed", "answer": "The saxophone" },
+          { "value": 2000,  "clue": "A word meaning \"to make worse,\" as an injury", "answer": "Exacerbate" }
+        ]
+      },
+      {
+        "name": "THE 12TH CENTURY",
+        "clues": [
+          { "value": 400,   "clue": "She was queen of France, then queen of England, in the 1100s", "answer": "Eleanor of Aquitaine" },
+          { "value": 800,   "clue": "In 1192 Minamoto Yoritomo was named this, Japan's supreme military ruler", "answer": "Shogun" },
+          { "value": 1200,  "clue": "This archbishop was murdered in Canterbury Cathedral in 1170", "answer": "Thomas Becket" },
+          { "value": 1600,  "clue": "In 1187 Saladin captured this holy city", "answer": "Jerusalem" },
+          { "value": 2000,  "clue": "Richard the Lionheart led English forces in this numbered crusade", "answer": "The Third Crusade" }
+        ]
+      },
+      {
+        "name": "FAMOUS DUOS",
+        "clues": [
+          { "value": 400,   "clue": "Simon's singing partner", "answer": "Art Garfunkel" },
+          { "value": 800,   "clue": "These 1930s outlaw lovers died in a hail of bullets in Louisiana", "answer": "Bonnie and Clyde" },
+          { "value": 1200,  "clue": "These two Disney chipmunks", "answer": "Chip 'n' Dale" },
+          { "value": 1600,  "clue": "Penn Jillette's silent magic partner", "answer": "Teller" },
+          { "value": 2000,  "clue": "This comedy team performed \"Who's on First?\"", "answer": "Abbott and Costello" }
+        ]
+      },
+      {
+        "name": "SEA CREATURES",
+        "clues": [
+          { "value": 400,   "clue": "Nemo is this kind of fish", "answer": "A clownfish" },
+          { "value": 800,   "clue": "This furry animal floats on its back and cracks shellfish on its belly", "answer": "A sea otter" },
+          { "value": 1200,  "clue": "This crab moves into empty shells as it grows", "answer": "A hermit crab" },
+          { "value": 1600,  "clue": "This long, snake-like fish hides in reef crevices with its mouth open", "answer": "A moray eel" },
+          { "value": 2000,  "clue": "Not one animal but a colony, this \"jellyfish look-alike\" is named for an old warship", "answer": "The Portuguese man o' war" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "U.S. GEOGRAPHY",
+    "clue": "The only spot where four U.S. states meet; name all four states",
+    "answer": "Arizona, Colorado, New Mexico & Utah",
+    "seconds": 30
+  }
+}

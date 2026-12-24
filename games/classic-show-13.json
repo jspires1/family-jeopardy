@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 13",
+  "categories": [
+    {
+      "name": "ALSO A TOOL",
+      "clues": [
+        { "value": 200,   "clue": "A practice exercise, like for a fire", "answer": "Drill" },
+        { "value": 400,   "clue": "An old saying, or proverb", "answer": "Saw" },
+        { "value": 600,   "clue": "To put papers away in a folder", "answer": "File" },
+        { "value": 800,   "clue": "Perfectly flat and even", "answer": "Level" },
+        { "value": 1000,  "clue": "To twist suddenly and hard, like an ankle", "answer": "Wrench" }
+      ]
+    },
+    {
+      "name": "FAMOUS FIRST LINES",
+      "clues": [
+        { "value": 200,   "clue": "\"You don't know about me without you have read a book by the name of The Adventures of Tom Sawyer\"", "answer": "Adventures of Huckleberry Finn" },
+        { "value": 400,   "clue": "\"It was the best of times, it was the worst of times\"", "answer": "A Tale of Two Cities" },
+        { "value": 600,   "clue": "\"It was a bright cold day in April, and the clocks were striking thirteen\"", "answer": "Nineteen Eighty-Four (1984)" },
+        { "value": 800,   "clue": "\"Happy families are all alike; every unhappy family is unhappy in its own way\"", "answer": "Anna Karenina" },
+        { "value": 1000,  "clue": "Albert Camus' novel begins, \"Mother died today\"", "answer": "The Stranger" }
+      ]
+    },
+    {
+      "name": "BOTANY",
+      "clues": [
+        { "value": 200,   "clue": "The green pigment in leaves", "answer": "Chlorophyll" },
+        { "value": 400,   "clue": "Plants that come back year after year", "answer": "Perennials" },
+        { "value": 600,   "clue": "The tiny pores on a leaf's surface", "answer": "Stomata" },
+        { "value": 800,   "clue": "After pollination, this part of a flower grows into the fruit", "answer": "The ovary" },
+        { "value": 1000,  "clue": "The world's largest single flower, it smells like rotting meat", "answer": "Rafflesia" }
+      ]
+    },
+    {
+      "name": "'90s TV",
+      "clues": [
+        { "value": 200,   "clue": "Will Smith moved in with his rich relatives in this sitcom", "answer": "The Fresh Prince of Bel-Air" },
+        { "value": 400,   "clue": "Mulder and Scully investigated the paranormal on this show", "answer": "The X-Files" },
+        { "value": 600,   "clue": "Cory Matthews learned life lessons from Mr. Feeny on this show", "answer": "Boy Meets World" },
+        { "value": 800,   "clue": "Zack Morris could freeze time at Bayside High on this show", "answer": "Saved by the Bell" },
+        { "value": 1000,  "clue": "Neil Patrick Harris played a 16-year-old doctor on this show", "answer": "Doogie Howser, M.D." }
+      ]
+    },
+    {
+      "name": "\"K\" IN GEOGRAPHY",
+      "clues": [
+        { "value": 200,   "clue": "The capital of Ukraine", "answer": "Kyiv" },
+        { "value": 400,   "clue": "The capital of Afghanistan", "answer": "Kabul" },
+        { "value": 600,   "clue": "Iraq invaded this small oil-rich neighbor in 1990", "answer": "Kuwait" },
+        { "value": 800,   "clue": "Hawaii's lush \"Garden Isle\"", "answer": "Kauai" },
+        { "value": 1000,  "clue": "K2 rises in this mountain range", "answer": "The Karakoram" }
+      ]
+    },
+    {
+      "name": "THE COLD WAR",
+      "clues": [
+        { "value": 200,   "clue": "It came down in November 1989", "answer": "The Berlin Wall" },
+        { "value": 400,   "clue": "This was the best-known crossing point in the Berlin Wall", "answer": "Checkpoint Charlie" },
+        { "value": 600,   "clue": "Churchill said this had \"descended across the Continent\"", "answer": "The Iron Curtain" },
+        { "value": 800,   "clue": "This 1961 CIA-backed invasion of Cuba failed in three days", "answer": "The Bay of Pigs" },
+        { "value": 1000,  "clue": "This U.S. pilot was shot down in a U-2 spy plane over the Soviet Union in 1960", "answer": "Francis Gary Powers" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "FILM COMPOSERS",
+        "clues": [
+          { "value": 400,   "clue": "He wrote the music for \"Jaws\" and \"E.T.\"", "answer": "John Williams" },
+          { "value": 800,   "clue": "He scored \"Gladiator,\" \"Inception\" and \"Dune\"", "answer": "Hans Zimmer" },
+          { "value": 1200,  "clue": "He scored \"The Pink Panther\" and wrote \"Moon River\"", "answer": "Henry Mancini" },
+          { "value": 1600,  "clue": "He wrote the screeching strings for the shower scene in \"Psycho\"", "answer": "Bernard Herrmann" },
+          { "value": 2000,  "clue": "This Italian scored spaghetti Westerns like \"The Good, the Bad and the Ugly\"", "answer": "Ennio Morricone" }
+        ]
+      },
+      {
+        "name": "PENINSULAS",
+        "clues": [
+          { "value": 400,   "clue": "Seoul is on this peninsula", "answer": "The Korean Peninsula" },
+          { "value": 800,   "clue": "This long, skinny peninsula hangs off Mexico's northwest corner", "answer": "Baja California" },
+          { "value": 1200,  "clue": "Spain and Portugal share this peninsula", "answer": "The Iberian Peninsula" },
+          { "value": 1600,  "clue": "The world's largest peninsula, it's mostly Saudi Arabia", "answer": "The Arabian Peninsula" },
+          { "value": 2000,  "clue": "Allied troops fought a disastrous 1915 campaign on this Turkish peninsula", "answer": "Gallipoli" }
+        ]
+      },
+      {
+        "name": "SILENT LETTERS",
+        "clues": [
+          { "value": 400,   "clue": "The silent letter in \"knife\"", "answer": "K" },
+          { "value": 800,   "clue": "The silent letter in \"island\"", "answer": "S" },
+          { "value": 1200,  "clue": "The silent letter at the start of \"psychology\"", "answer": "P" },
+          { "value": 1600,  "clue": "The silent letter at the start of \"gnome\"", "answer": "G" },
+          { "value": 2000,  "clue": "The silent letter at the end of \"lamb\"", "answer": "B" }
+        ]
+      },
+      {
+        "name": "THE 11TH CENTURY",
+        "clues": [
+          { "value": 400,   "clue": "In 1066 the Normans won this battle in England", "answer": "The Battle of Hastings" },
+          { "value": 800,   "clue": "This Norman duke was crowned King of England on Christmas Day, 1066", "answer": "William the Conqueror" },
+          { "value": 1200,  "clue": "In 1086 England surveyed all its land and livestock in this book", "answer": "The Domesday Book" },
+          { "value": 1600,  "clue": "Pope Urban II called for this in 1095", "answer": "The First Crusade" },
+          { "value": 2000,  "clue": "Around 1010 Lady Murasaki finished this Japanese novel, often called the world's first", "answer": "The Tale of Genji" }
+        ]
+      },
+      {
+        "name": "STARTS WITH \"KN\"",
+        "clues": [
+          { "value": 400,   "clue": "To work bread dough with your hands", "answer": "Knead" },
+          { "value": 800,   "clue": "The joint in your finger", "answer": "Knuckle" },
+          { "value": 1200,  "clue": "An old-fashioned word for a backpack", "answer": "Knapsack" },
+          { "value": 1600,  "clue": "A small, rounded hill", "answer": "Knoll" },
+          { "value": 2000,  "clue": "The New York Knicks' name is short for this", "answer": "Knickerbockers" }
+        ]
+      },
+      {
+        "name": "U.S. LANDMARKS",
+        "clues": [
+          { "value": 400,   "clue": "St. Louis's 630-foot steel arch", "answer": "The Gateway Arch" },
+          { "value": 800,   "clue": "This Wyoming rock tower starred in \"Close Encounters of the Third Kind\"", "answer": "Devils Tower" },
+          { "value": 1200,  "clue": "This redwood grove near San Francisco is named for a famous naturalist", "answer": "Muir Woods" },
+          { "value": 1600,  "clue": "Its defense in 1814 inspired \"The Star-Spangled Banner\"", "answer": "Fort McHenry" },
+          { "value": 2000,  "clue": "Its dazzling white gypsum dunes in New Mexico are now a national park", "answer": "White Sands" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "WORLD HISTORY",
+    "clue": "This 1494 treaty split the newly found lands outside Europe between Spain and Portugal",
+    "answer": "The Treaty of Tordesillas",
+    "seconds": 30
+  }
+}
