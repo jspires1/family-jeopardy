@@ -80,7 +80,7 @@
           { "value": 400,   "clue": "\"Set it and ___ it!\"", "answer": "Forget" },
           { "value": 800,   "clue": "\"But wait, there's ___!\"", "answer": "More" },
           { "value": 1200,  "clue": "\"Clap on! Clap off!\" This gadget did the rest", "answer": "The Clapper" },
-          { "value": 1600,  "clue": "The Snuggie is basically a blanket with these", "answer": "Sleeves" },
+          { "value": 1600,  "clue": "Those \"wearable blankets\" sold on late-night TV are basically blankets with these", "answer": "Sleeves" },
           { "value": 2000,  "clue": "Pitchman Billy Mays yelled about this \"Oxi\" stain remover", "answer": "OxiClean" }
         ]
       },

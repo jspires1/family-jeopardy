@@ -10,6 +10,7 @@ const QRCode = require('qrcode');
 const PORT = process.env.PORT || 3000;
 const GAMES_DIR = path.join(__dirname, 'games');
 const IMAGES_DIR = path.join(GAMES_DIR, 'images');
+const ARCHIVE_DIR = path.join(GAMES_DIR, 'archive'); // played games go here so they leave the list (and are never repeated)
 const PUBLIC = path.join(__dirname, 'public');
 const HOST_ANYWHERE = process.env.HOST_ANYWHERE === '1';
 const EARLY_MS = 250;           // buzzing before the buzzers open locks you out this long (like the real show)
@@ -35,7 +36,7 @@ function lanIp() {
 const JOIN_URL = `http://${lanIp()}:${PORT}/`;
 
 // ---------- game state ----------
-let game = null, gameFile = null, gameError = null;
+let game = null, gameFile = null, gameError = null, gameArchived = false;
 let phase = 'lobby';            // lobby | board | dd | ddwager | clue | open | answering | reveal | fj-cat | fj-clue | fj-reveal | final
 let cur = null;                 // {c, i} in the current round's board
 let buzzKey = null, buzzName = null;
@@ -105,12 +106,29 @@ function loadGame(file) {
       title: raw.title || 'Jeopardy!', rounds, round: 0,
       final: f ? { category: String(f.category || 'Final Jeopardy'), clue: String(f.clue || ''), answer: String(f.answer), image: f.image ? String(f.image) : null, seconds: Number(f.seconds) || 30 } : null,
     };
-    gameFile = path.basename(file); gameError = null;
+    gameFile = path.basename(file); gameError = null; gameArchived = false;
     scores.clear(); closeClue(); control = null; fj = null; fjSaved = null; showJoin = true; undoStack = [];
     phase = 'board';
   } catch (e) {
     gameError = `Could not load ${file}: ${e.message}`;
   }
+}
+
+// "Mark as played": move the loaded game into games/archive/ (it stays on screen until you load another one),
+// then rewrite games/used-answers.txt, the list new clues are checked against.
+function archiveGame() {
+  if (!gameFile || gameArchived) return;
+  try {
+    const src = path.join(GAMES_DIR, gameFile);
+    if (!fs.existsSync(src)) throw new Error('the file is not in games/ any more');
+    fs.mkdirSync(ARCHIVE_DIR, { recursive: true });
+    let dest = path.join(ARCHIVE_DIR, gameFile);
+    for (let n = 2; fs.existsSync(dest); n++) dest = path.join(ARCHIVE_DIR, gameFile.replace(/\.json$/, `-${n}.json`));
+    fs.renameSync(src, dest);
+    gameArchived = true; gamesCache = null;
+    console.log(`Marked as played: ${gameFile} -> games/archive/${path.basename(dest)}`);
+    try { const r = require('./tools/repeats.js'); r.writeUsedList(r.readGames()); } catch (e) { console.error('used-answers.txt not updated:', e.message); }
+  } catch (e) { gameError = `Could not archive ${gameFile}: ${e.message}`; }
 }
 
 const board = () => (game ? game.rounds[game.round].categories : []);
@@ -182,7 +200,7 @@ function viewFor(client, base) {
     const x = curClue();
     s.host = {
       answer: x ? x.answer : null, clue: x ? x.clue : null, image: x ? imgUrl(x.image) : null,
-      games: games(), gameFile, error: gameError, maxWager: maxValue(),
+      games: games(), gameFile, gameTitle: game ? game.title : null, archived: gameArchived, error: gameError, maxWager: maxValue(),
       ddCells: board().flatMap((c, ci) => c.clues.map((q, i) => (q.dd ? `${ci}-${i}` : null)).filter(Boolean)),
       players: [...players.values()],
       hasFinal: !!(game && game.final), hasDouble: !!(game && game.rounds.length > 1 && game.round === 0),
@@ -317,6 +335,7 @@ const amt = () => { const x = curClue(); return x ? (ddWager ?? x.value) : 0; };
 // Host actions. `label` (if present) makes the action undoable and describes it on the Undo button.
 const hostActions = {
   load: { run: m => { gamesCache = null; loadGame(m.file); } },
+  archive: { run: () => archiveGame() },
   select: { label: m => `pick ${board()[m.c]?.name} $${board()[m.c]?.clues[m.i]?.value}`, run: m => {
     if (phase !== 'board' || !game) return;
     const q = board()[m.c]?.clues[m.i];

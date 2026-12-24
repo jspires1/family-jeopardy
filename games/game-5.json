@@ -48,7 +48,7 @@
         { "value": 400,  "clue": "This clown-faced criminal is Batman's archenemy", "answer": "The Joker" },
         { "value": 600,  "clue": "This sea witch steals Ariel's voice", "answer": "Ursula" },
         { "value": 800,  "clue": "Harry Potter's enemy, he's \"He Who Must Not Be Named\"", "answer": "Lord Voldemort" },
-        { "value": 1000, "clue": "Professor Moriarty is the archenemy of this detective", "answer": "Sherlock Holmes" }
+        { "value": 1000, "clue": "Captain Hook's archenemy is this boy who never grows up", "answer": "Peter Pan" }
       ]
     },
     {
@@ -88,7 +88,7 @@
         "name": "Oceans & Seas",
         "clues": [
           { "value": 400,  "clue": "It's the largest ocean", "answer": "The Pacific" },
-          { "value": 800,  "clue": "The Titanic sank in this ocean", "answer": "The Atlantic" },
+          { "value": 800,  "clue": "The \"unsinkable\" ocean liner went down in this ocean in 1912", "answer": "The Atlantic" },
           { "value": 1200, "clue": "This lake-like sea is so salty that people float easily", "answer": "The Dead Sea" },
           { "value": 1600, "clue": "The deepest point in the ocean is in this Pacific trench", "answer": "The Mariana Trench" },
           { "value": 2000, "clue": "This narrow sea separates Saudi Arabia from Africa", "answer": "The Red Sea" }

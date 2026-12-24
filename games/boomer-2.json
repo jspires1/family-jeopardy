@@ -107,7 +107,7 @@
       {
         "name": "It Starts with \"Rock\"",
         "clues": [
-          { "value": 400,   "clue": "Doris Day's leading man in \"Pillow Talk\"", "answer": "Rock Hudson" },
+          { "value": 400,   "clue": "This hunky leading man starred opposite a famous blonde in 1959's \"Pillow Talk\"", "answer": "Rock Hudson" },
           { "value": 800,   "clue": "A child's wooden toy steed on curved runners", "answer": "Rocking horse" },
           { "value": 1200,  "clue": "Sylvester Stallone ran up the art museum steps in this 1976 film", "answer": "Rocky" },
           { "value": 1600,  "clue": "These high-kicking dancers star in Radio City's Christmas Spectacular", "answer": "The Rockettes" },

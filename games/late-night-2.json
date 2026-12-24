@@ -46,7 +46,7 @@
       "clues": [
         { "value": 200,   "clue": "Batman's Boy Wonder", "answer": "Robin" },
         { "value": 400,   "clue": "Han Solo's hairy co-pilot", "answer": "Chewbacca" },
-        { "value": 600,   "clue": "Fred Flintstone's best buddy next door", "answer": "Barney Rubble" },
+        { "value": 600,   "clue": "Betty's husband, he's the short, giggling next-door buddy in Bedrock", "answer": "Barney Rubble" },
         { "value": 800,   "clue": "Scooby-Doo's always-hungry best friend", "answer": "Shaggy" },
         { "value": 1000,  "clue": "Maverick's wingman in \"Top Gun\"", "answer": "Goose" }
       ]
@@ -89,7 +89,7 @@
         "clues": [
           { "value": 400,   "clue": "\"Jack in the ___\"", "answer": "Box" },
           { "value": 800,   "clue": "White Castle's tiny square burgers", "answer": "Sliders" },
-          { "value": 1200,  "clue": "Taco Bell's name for the meal between dinner and breakfast", "answer": "Fourthmeal" },
+          { "value": 1200,  "clue": "A taco chain's made-up name for the meal between dinner and breakfast", "answer": "Fourthmeal" },
           { "value": 1600,  "clue": "This brand's bite-size \"Rolls\" are a freezer-aisle classic", "answer": "Totino's" },
           { "value": 2000,  "clue": "This Japanese noodle brand's Cup Noodles have fed every college kid", "answer": "Nissin" }
         ]

@@ -1,0 +1,73 @@
+# Answers that are OK to MENTION in another game's clue (just context, they don't give anything away).
+# They still can never be an answer twice. Lower case, one per line.
+# places
+africa
+alaska
+asia
+atlantic
+berlin
+boston
+brazil
+budapest
+buenos aires
+california
+canada
+chicago
+china
+egypt
+france
+georgia
+germany
+hollywood
+indian ocean
+iran
+japan
+london
+massachusetts
+mexico
+montana
+new york
+new york city
+ohio
+pacific
+paris
+peru
+poland
+red sea
+south africa
+soviet union
+spain
+united states
+ukraine
+utah
+virginia
+jordan
+# nationalities, languages
+british
+british regulars
+french
+german
+# platforms
+tiktok
+youtube
+# ordinary words that show up inside titles and names
+best picture
+cups
+crime
+february
+hail
+his gold watch
+gold watch
+james
+jupiter
+list
+monday
+mother
+sunshine
+titan
+venus
+virgin
+claus
+claws
+cereal
+serial

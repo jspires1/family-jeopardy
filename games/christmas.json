@@ -79,7 +79,7 @@
         "clues": [
           { "value": 400,  "clue": "Mr. Kringle & a cat's sharp nails", "answer": "Claus / Claws" },
           { "value": 800,  "clue": "A Christmas evergreen & a mink coat's material", "answer": "Fir / Fur" },
-          { "value": 1200, "clue": "A leather strap for steering & a king's time on the throne", "answer": "Rein / Reign" },
+          { "value": 1200, "clue": "A Christmas tree & a polar bear's coat", "answer": "Fir / Fur" },
           { "value": 1600, "clue": "Santa's ride & to defeat a dragon", "answer": "Sleigh / Slay" },
           { "value": 2000, "clue": "Sacred & full of holes", "answer": "Holy / Holey (or Wholly)" }
         ]
@@ -87,7 +87,7 @@
       {
         "name": "Christmas History",
         "clues": [
-          { "value": 400,  "clue": "Christmas became a U.S. federal holiday in 1870 under this president", "answer": "Ulysses S. Grant" },
+          { "value": 400,  "clue": "In 1870, Christmas joined New Year's Day, the 4th of July and Thanksgiving as the first of these U.S. days off", "answer": "Federal holidays" },
           { "value": 800,  "clue": "Prince Albert, husband of this queen, made Christmas trees popular in Britain", "answer": "Queen Victoria" },
           { "value": 1200, "clue": "In 1914, soldiers on the Western Front of WWI held an unofficial one of these", "answer": "A Christmas truce" },
           { "value": 1600, "clue": "In 1659, this colony made celebrating Christmas illegal", "answer": "Massachusetts Bay Colony" },

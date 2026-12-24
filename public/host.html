@@ -92,6 +92,7 @@
     <div style="margin-top:8px"><button class="b-no" id="bClear">Remove all players</button></div></div>
   <div class="card"><h3>Game</h3>
     <div style="display:flex;gap:8px"><select id="games" style="flex:1;min-width:0"></select><button class="b-n" id="bLoad">Load / restart</button></div>
+    <button class="b-g" id="bPlayed" style="width:100%;margin-top:8px"></button>
     <p style="font-size:13px;opacity:.8;margin:8px 0 0">Edit the files in <b>games/</b>, then press Load to pick up changes.</p></div>
   <div class="card"><h3>Players join at</h3><div id="url" style="font-weight:800"></div>
     <button class="b-g" id="bJoin" style="width:100%;margin-top:8px"></button>
@@ -219,6 +220,10 @@ function render(s) {
     const fam = s.host.games.filter(f => !f.adult), adult = s.host.games.filter(f => f.adult);
     g.innerHTML = `<optgroup label="Family games">${fam.map(opt).join('')}</optgroup>` + (adult.length ? `<optgroup label="🔞 Adults only (18+)">${adult.map(opt).join('')}</optgroup>` : '');
   }
+  const pl = $('bPlayed'); show('bPlayed', !!s.host.gameFile);
+  pl.disabled = s.host.archived;
+  pl.textContent = s.host.archived ? `✅ "${s.host.gameTitle}" is marked as played (moved to games/archive)` : (s.phase === 'final' ? '🏁 Game over: mark ' : '✅ Mark ') + `"${s.host.gameTitle}" as played`;
+  pl.style.outline = s.phase === 'final' && !s.host.archived ? '4px solid #ffcc00' : '';
   $('err').style.display = s.host.error ? 'block' : 'none'; $('err').textContent = s.host.error || '';
   $('url').textContent = s.joinUrl;
   $('bJoin').innerHTML = (s.showJoin ? 'Hide' : 'Show') + ' the big QR code on the TV <kbd>Q</kbd>';
@@ -259,6 +264,7 @@ $('bToss').onclick = () => send({ t: 'clearBuzz' });
 $('bRev').onclick = () => send({ t: 'reveal' });
 $('bBack').onclick = () => send({ t: 'back' });
 $('bReset').onclick = () => confirm('Reset all scores to $0?') && send({ t: 'resetScores' });
+$('bPlayed').onclick = () => confirm(`Mark "${S.host.gameTitle}" as played?\n\nIt moves to games/archive/ and leaves the game list, so you won't play it again and new games won't reuse its answers. The board stays up until you load another game.`) && send({ t: 'archive' });
 $('bLoad').onclick = () => {
   const f = S && S.host.games.find(x => x.file === $('games').value);
   if (f && f.adult && !confirm('🔞 This is an ADULTS-ONLY game. Make sure no kids are watching the TV. Load it?')) return;

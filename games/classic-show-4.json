@@ -18,7 +18,7 @@
         { "value": 400,   "clue": "She directed the 2023 smash \"Barbie\"", "answer": "Greta Gerwig" },
         { "value": 600,   "clue": "He directed \"The Godfather\" and \"Apocalypse Now\"", "answer": "Francis Ford Coppola" },
         { "value": 800,   "clue": "He directed \"Inception\" and \"Oppenheimer\"", "answer": "Christopher Nolan" },
-        { "value": 1000,  "clue": "He directed \"2001: A Space Odyssey\" and \"The Shining\"", "answer": "Stanley Kubrick" }
+        { "value": 1000,  "clue": "He directed \"Dr. Strangelove\" and \"The Shining\"", "answer": "Stanley Kubrick" }
       ]
     },
     {

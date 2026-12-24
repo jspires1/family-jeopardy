@@ -1,0 +1,29 @@
+# Family Jeopardy: rules for making games
+
+## Played games are archived, never replayed
+- Played games live in `games/archive/`. The server lists only `games/*.json`, so archived games leave the host's list.
+- The host archives a game with **"Mark as played"** on the host page. The button is highlighted at the end of a game.
+  It moves the file into `games/archive/` and rewrites `games/used-answers.txt`.
+- That move isn't committed to git automatically. At the start of any session, check `git status`
+  and commit and push any archived games you find.
+
+## No repeats across games, ever
+The rule covers played and unplayed games. "We play multiple games a night."
+- An answer may appear only once across ALL games, archived ones included.
+- A game's clue must not name another game's answer. For example, don't ask for "Dunder Mifflin" in one game
+  and "the show set at Dunder Mifflin" in another.
+- `games/used-answers.txt` lists every answer used so far. Read it before writing new clues.
+- Before committing a new or edited game, run `npm run check`, which is `node tools/repeats.js`.
+  It must report **0 repeat(s)**. Fix any repeat in the unplayed game. Never edit archived games.
+  - To check a draft that isn't in `games/` yet: `node tools/repeats.js path/to/draft.json`.
+  - `tools/repeats-ok.txt` lists words that may be *mentioned* in other clues as context, such as places,
+    nationalities and months. They still can't be an answer twice. Keep it short, and fix real repeats instead.
+
+## Clue writing
+- Write original clues. Don't quote song lyrics. Don't copy real aired episodes or sketches.
+- No racist or anti-gay punchlines. The 18+ games (`"adult": true`) use innuendo, dating and gross-out humor.
+
+## Other
+- Test on a separate server, `PORT=3001 node server.js`, using a COPY of the project when a test archives games.
+  Never touch the real server's players.
+- Don't commit sound files; they're gitignored. Don't add autosave-to-disk.

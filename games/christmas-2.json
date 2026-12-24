@@ -48,7 +48,7 @@
         { "value": 400,  "clue": "Scrooge's late business partner, he appears in chains", "answer": "Jacob Marley" },
         { "value": 600,  "clue": "Frosty the Snowman came to life when kids put this on his head", "answer": "An old silk hat" },
         { "value": 800,  "clue": "Tiny Tim's father, he works for Scrooge", "answer": "Bob Cratchit" },
-        { "value": 1000, "clue": "In \"The Nutcracker,\" the Nutcracker leads his soldiers against this villain", "answer": "The Mouse King" }
+        { "value": 1000, "clue": "In Tchaikovsky's 1892 holiday ballet, Clara's toy soldier leads his troops against this rodent villain", "answer": "The Mouse King" }
       ]
     },
     {
@@ -70,7 +70,7 @@
           { "value": 400,  "clue": "Not counting Marley, this many spirits visit Scrooge", "answer": "3" },
           { "value": 800,  "clue": "Counting Rudolph, Santa's team has this many reindeer", "answer": "9" },
           { "value": 1200, "clue": "In \"The Twelve Days of Christmas,\" this many lords are a-leaping", "answer": "10" },
-          { "value": 1600, "clue": "Charles Dickens published \"A Christmas Carol\" in this year, give or take 2", "answer": "1843" },
+          { "value": 1600, "clue": "\"A Christmas Carol\" was first published in this year, give or take 2", "answer": "1843" },
           { "value": 2000, "clue": "Add up every gift in all 12 verses of \"The Twelve Days of Christmas\" and you get this many", "answer": "364" }
         ]
       },
@@ -107,7 +107,7 @@
       {
         "name": "Christmas Music Stars",
         "clues": [
-          { "value": 400,  "clue": "Her \"All I Want for Christmas Is You\" tops the charts every December", "answer": "Mariah Carey" },
+          { "value": 400,  "clue": "Crowned the \"Queen of Christmas,\" this singer's 1994 holiday hit returns to No. 1 every December", "answer": "Mariah Carey" },
           { "value": 800,  "clue": "She purred her way through \"Santa Baby\" in 1953", "answer": "Eartha Kitt" },
           { "value": 1200, "clue": "Street vendors sell these nuts hot-roasted at Christmastime, and Nat King Cole sang about them", "answer": "Chestnuts" },
           { "value": 1600, "clue": "This Canadian singer released the 2011 Christmas album \"Under the Mistletoe\"", "answer": "Justin Bieber" },

@@ -25,7 +25,7 @@
       "name": "Creepy Crawlies",
       "clues": [
         { "value": 200,  "clue": "Spiders have this many legs", "answer": "8" },
-        { "value": 400,  "clue": "A caterpillar turns into one of these", "answer": "A butterfly (or moth)" },
+        { "value": 400,  "clue": "This blood-sucking insect buzzes in your ear at night", "answer": "A mosquito" },
         { "value": 600,  "clue": "These insects live in colonies with a queen and build hills", "answer": "Ants" },
         { "value": 800,  "clue": "This creature has pincers and a venomous stinger on its tail", "answer": "A scorpion" },
         { "value": 1000, "clue": "Fireflies are actually this type of insect", "answer": "Beetles" }
@@ -54,7 +54,7 @@
     {
       "name": "Add a Letter",
       "clues": [
-        { "value": 200,  "clue": "Add a letter to EAR to get a grizzly", "answer": "Bear" },
+        { "value": 200,  "clue": "Add a letter to EAR to get this word meaning \"close by\"", "answer": "Near" },
         { "value": 400,  "clue": "Add a letter to RAIN to get something that runs on tracks", "answer": "Train" },
         { "value": 600,  "clue": "Add a letter to COW to get a black bird", "answer": "Crow" },
         { "value": 800,  "clue": "Add a letter to HOSE to get a stallion", "answer": "Horse" },
@@ -91,7 +91,7 @@
           { "value": 800,  "clue": "Also & the number after one", "answer": "Too / Two" },
           { "value": 1200, "clue": "What a baker uses & a rose", "answer": "Flour / Flower" },
           { "value": 1600, "clue": "Feeble & seven days", "answer": "Weak / Week" },
-          { "value": 2000, "clue": "A couple, a fruit & to peel", "answer": "Pair / Pear / Pare" }
+          { "value": 2000, "clue": "What the mail carrier brings & a boy or man", "answer": "Mail / Male" }
         ]
       },
       {
