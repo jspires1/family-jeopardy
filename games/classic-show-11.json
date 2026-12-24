@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 11",
+  "categories": [
+    {
+      "name": "ALSO AN INSECT",
+      "clues": [
+        { "value": 200,   "clue": "The sound a clock makes", "answer": "Tick" },
+        { "value": 400,   "clue": "A glitch in computer code", "answer": "Bug" },
+        { "value": 600,   "clue": "To travel by plane", "answer": "Fly" },
+        { "value": 800,   "clue": "The British bat-and-ball sport", "answer": "Cricket" },
+        { "value": 1000,  "clue": "Charlotte's NBA team", "answer": "The Hornets" }
+      ]
+    },
+    {
+      "name": "BRITISH POETS",
+      "clues": [
+        { "value": 200,   "clue": "He wrote \"Paradise Lost\"", "answer": "John Milton" },
+        { "value": 400,   "clue": "He wandered \"lonely as a cloud\" and found daffodils", "answer": "William Wordsworth" },
+        { "value": 600,   "clue": "He wrote \"The Rime of the Ancient Mariner\"", "answer": "Samuel Taylor Coleridge" },
+        { "value": 800,   "clue": "He wrote \"Ode to a Nightingale\" and died at just 25", "answer": "John Keats" },
+        { "value": 1000,  "clue": "He wrote \"Ozymandias\"; his wife wrote \"Frankenstein\"", "answer": "Percy Bysshe Shelley" }
+      ]
+    },
+    {
+      "name": "THE HUMAN BODY",
+      "clues": [
+        { "value": 200,   "clue": "The number of bones in the adult human body", "answer": "206" },
+        { "value": 400,   "clue": "The body's largest artery", "answer": "The aorta" },
+        { "value": 600,   "clue": "This organ makes insulin", "answer": "The pancreas" },
+        { "value": 800,   "clue": "The \"funny bone\" isn't a bone; it's this nerve", "answer": "The ulnar nerve" },
+        { "value": 1000,  "clue": "The smallest bone in the body, in the middle ear", "answer": "The stapes (stirrup)" }
+      ]
+    },
+    {
+      "name": "CLASSIC CARTOONS",
+      "clues": [
+        { "value": 200,   "clue": "Bugs Bunny's famous carrot-chomping question", "answer": "What's up, Doc?" },
+        { "value": 400,   "clue": "Popeye's skinny girlfriend", "answer": "Olive Oyl" },
+        { "value": 600,   "clue": "Wile E. Coyote buys all his gadgets from this company", "answer": "Acme" },
+        { "value": 800,   "clue": "This nearsighted cartoon codger keeps bumbling into danger", "answer": "Mr. Magoo" },
+        { "value": 1000,  "clue": "This Looney Tunes skunk is a hopelessly romantic Frenchman", "answer": "Pepe Le Pew" }
+      ]
+    },
+    {
+      "name": "\"T\" IN GEOGRAPHY",
+      "clues": [
+        { "value": 200,   "clue": "The capital of Japan", "answer": "Tokyo" },
+        { "value": 400,   "clue": "Bangkok is its capital", "answer": "Thailand" },
+        { "value": 600,   "clue": "Dodoma is the capital of this East African country", "answer": "Tanzania" },
+        { "value": 800,   "clue": "The capital of Iran", "answer": "Tehran" },
+        { "value": 1000,  "clue": "This Australian island state lies south of Melbourne", "answer": "Tasmania" }
+      ]
+    },
+    {
+      "name": "THE WILD WEST",
+      "clues": [
+        { "value": 200,   "clue": "This \"Little Sure Shot\" starred in Buffalo Bill's Wild West show", "answer": "Annie Oakley" },
+        { "value": 400,   "clue": "This mail service ran riders across the West in 1860 and 1861", "answer": "The Pony Express" },
+        { "value": 600,   "clue": "The O.K. Corral gunfight happened in this Arizona town", "answer": "Tombstone" },
+        { "value": 800,   "clue": "This lawman fought at the O.K. Corral with his brothers and Doc Holliday", "answer": "Wyatt Earp" },
+        { "value": 1000,  "clue": "Robert Ford shot this outlaw in the back in 1882", "answer": "Jesse James" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "MUSICAL INSTRUMENTS",
+        "clues": [
+          { "value": 400,   "clue": "This \"squeezebox\" is played by pumping a bellows", "answer": "The accordion" },
+          { "value": 800,   "clue": "You play this spooky-sounding electronic instrument without touching it", "answer": "The theremin" },
+          { "value": 1200,  "clue": "This 4-string Hawaiian instrument's name means \"jumping flea\"", "answer": "Ukulele" },
+          { "value": 1600,  "clue": "A concert one has 47 strings and 7 pedals", "answer": "The harp" },
+          { "value": 2000,  "clue": "This long Aboriginal Australian wind instrument is made from a hollowed log", "answer": "Didgeridoo" }
+        ]
+      },
+      {
+        "name": "ISLAND NATIONS",
+        "clues": [
+          { "value": 400,   "clue": "Reykjavik is its capital", "answer": "Iceland" },
+          { "value": 800,   "clue": "Suva is its capital", "answer": "Fiji" },
+          { "value": 1200,  "clue": "The extinct dodo lived only on this Indian Ocean island nation", "answer": "Mauritius" },
+          { "value": 1600,  "clue": "Rihanna was born in this Caribbean island nation", "answer": "Barbados" },
+          { "value": 2000,  "clue": "This island kingdom in the Persian Gulf is linked to Saudi Arabia by a causeway", "answer": "Bahrain" }
+        ]
+      },
+      {
+        "name": "HIDDEN ANIMALS",
+        "clues": [
+          { "value": 400,   "clue": "A pet is hiding in \"sCATter\"; name it", "answer": "Cat" },
+          { "value": 800,   "clue": "This slippery fish is hiding in \"wheel\"", "answer": "Eel" },
+          { "value": 1200,  "clue": "This night bird is hiding in \"clown\"", "answer": "Owl" },
+          { "value": 1600,  "clue": "This primate is hiding in \"grapes\"", "answer": "Ape" },
+          { "value": 2000,  "clue": "This large antlered animal is hiding in \"reindeer\"", "answer": "Deer" }
+        ]
+      },
+      {
+        "name": "THE 13TH CENTURY",
+        "clues": [
+          { "value": 400,   "clue": "This order of friars founded in 1209 wears brown robes tied with a knotted cord", "answer": "The Franciscans" },
+          { "value": 800,   "clue": "This Mongol conqueror died in 1227", "answer": "Genghis Khan" },
+          { "value": 1200,  "clue": "Legend says thousands of youngsters set off for the Holy Land in this 1212 movement", "answer": "The Children's Crusade" },
+          { "value": 1600,  "clue": "This Scottish rebel won the 1297 Battle of Stirling Bridge", "answer": "William Wallace" },
+          { "value": 2000,  "clue": "This Italian theologian wrote the \"Summa Theologica\"", "answer": "Thomas Aquinas" }
+        ]
+      },
+      {
+        "name": "STARTS WITH \"Z\"",
+        "clues": [
+          { "value": 400,   "clue": "This African animal has black and white stripes", "answer": "Zebra" },
+          { "value": 800,   "clue": "This archipelago off East Africa is famous for its cloves", "answer": "Zanzibar" },
+          { "value": 1200,  "clue": "This Japanese school of meditation has a one-syllable name", "answer": "Zen" },
+          { "value": 1600,  "clue": "The point in the sky directly overhead", "answer": "The zenith" },
+          { "value": 2000,  "clue": "This Swiss city is the country's biggest and a banking capital", "answer": "Zurich" }
+        ]
+      },
+      {
+        "name": "STATE CAPITALS",
+        "clues": [
+          { "value": 400,   "clue": "The capital of Idaho", "answer": "Boise" },
+          { "value": 800,   "clue": "The capital of New York", "answer": "Albany" },
+          { "value": 1200,  "clue": "The capital of California", "answer": "Sacramento" },
+          { "value": 1600,  "clue": "The capital of Vermont, the least populous state capital", "answer": "Montpelier" },
+          { "value": 2000,  "clue": "Founded around 1610, it's the oldest state capital in the U.S.", "answer": "Santa Fe" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "INVENTIONS",
+    "clue": "After watching a streetcar driver struggle in the snow, Mary Anderson patented these in 1903",
+    "answer": "Windshield wipers",
+    "seconds": 30
+  }
+}

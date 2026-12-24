@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 9",
+  "categories": [
+    {
+      "name": "ALSO A FLOWER",
+      "clues": [
+        { "value": 200,   "clue": "The colored part of your eye", "answer": "Iris" },
+        { "value": 400,   "clue": "Donald Duck's girlfriend", "answer": "Daisy" },
+        { "value": 600,   "clue": "A \"shrinking\" one is a very shy person", "answer": "Violet" },
+        { "value": 800,   "clue": "A pale purple color, or the fragrant herb in a sachet", "answer": "Lavender" },
+        { "value": 1000,  "clue": "Its name comes from a Persian word for \"turban\"", "answer": "Tulip" }
+      ]
+    },
+    {
+      "name": "AMERICAN POETS",
+      "clues": [
+        { "value": 200,   "clue": "This Chicago poet called the city \"Hog Butcher for the World\"", "answer": "Carl Sandburg" },
+        { "value": 400,   "clue": "She wrote \"Ariel\"; her only novel, \"The Bell Jar,\" came out a month before she died", "answer": "Sylvia Plath" },
+        { "value": 600,   "clue": "This poet famously signed his name in all lowercase letters", "answer": "E.E. Cummings" },
+        { "value": 800,   "clue": "He wrote \"Paul Revere's Ride\" and \"The Song of Hiawatha\"", "answer": "Henry Wadsworth Longfellow" },
+        { "value": 1000,  "clue": "This Harlem Renaissance poet asked what happens to \"a dream deferred\"", "answer": "Langston Hughes" }
+      ]
+    },
+    {
+      "name": "LIFE SCIENCE",
+      "clues": [
+        { "value": 200,   "clue": "These tiny cell structures are the cell's protein factories", "answer": "Ribosomes" },
+        { "value": 400,   "clue": "Animals that eat both plants and meat", "answer": "Omnivores" },
+        { "value": 600,   "clue": "Gregor Mendel worked out heredity by breeding these garden plants", "answer": "Pea plants" },
+        { "value": 800,   "clue": "DNA is short for this", "answer": "Deoxyribonucleic acid" },
+        { "value": 1000,  "clue": "The jelly-like fluid that fills a cell, outside the nucleus", "answer": "Cytoplasm" }
+      ]
+    },
+    {
+      "name": "TV DETECTIVES",
+      "clues": [
+        { "value": 200,   "clue": "Peter Falk's rumpled detective always had \"just one more thing\"", "answer": "Columbo" },
+        { "value": 400,   "clue": "Angela Lansbury solved Cabot Cove crimes on this show", "answer": "Murder, She Wrote" },
+        { "value": 600,   "clue": "Tom Selleck's mustachioed P.I. lived in the guest house of a Hawaiian estate", "answer": "Thomas Magnum" },
+        { "value": 800,   "clue": "James Garner's P.I. lived in a trailer by the beach in Malibu", "answer": "Jim Rockford" },
+        { "value": 1000,  "clue": "Raymond Burr's defense attorney who almost never lost a case", "answer": "Perry Mason" }
+      ]
+    },
+    {
+      "name": "\"S\" IN GEOGRAPHY",
+      "clues": [
+        { "value": 200,   "clue": "The capital of South Korea", "answer": "Seoul" },
+        { "value": 400,   "clue": "Italy's island west of Rome, it's the Mediterranean's second largest", "answer": "Sardinia" },
+        { "value": 600,   "clue": "Stockholm is its capital", "answer": "Sweden" },
+        { "value": 800,   "clue": "This island city-state is called the \"Lion City\"", "answer": "Singapore" },
+        { "value": 1000,  "clue": "This sea in the North Atlantic is the only one with no coastline", "answer": "Sargasso Sea" }
+      ]
+    },
+    {
+      "name": "THE CONSTITUTION",
+      "clues": [
+        { "value": 200,   "clue": "The first 10 amendments are known by this name", "answer": "The Bill of Rights" },
+        { "value": 400,   "clue": "This amendment protects freedom of speech, religion and the press", "answer": "The First Amendment" },
+        { "value": 600,   "clue": "The length, in years, of a U.S. senator's term", "answer": "6" },
+        { "value": 800,   "clue": "In 1920 a new amendment gave this group the right to vote nationwide", "answer": "Women" },
+        { "value": 1000,  "clue": "The Constitution's opening words, \"We the People,\" start this section", "answer": "The Preamble" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "BROADWAY",
+        "clues": [
+          { "value": 400,   "clue": "A red-haired orphan wins over Daddy Warbucks in this musical", "answer": "Annie" },
+          { "value": 800,   "clue": "Tevye the milkman struggles with tradition in this musical", "answer": "Fiddler on the Roof" },
+          { "value": 1200,  "clue": "In this musical, a widowed matchmaker makes a grand return to the Harmonia Gardens restaurant", "answer": "Hello, Dolly!" },
+          { "value": 1600,  "clue": "This musical tells the untold story of the witches of Oz", "answer": "Wicked" },
+          { "value": 2000,  "clue": "This 1943 Rodgers & Hammerstein musical is set in Indian Territory", "answer": "Oklahoma!" }
+        ]
+      },
+      {
+        "name": "LAKES",
+        "clues": [
+          { "value": 400,   "clue": "The largest of the Great Lakes", "answer": "Lake Superior" },
+          { "value": 800,   "clue": "This deep-blue alpine lake straddles California and Nevada", "answer": "Lake Tahoe" },
+          { "value": 1200,  "clue": "A famous monster supposedly lives in this Scottish loch", "answer": "Loch Ness" },
+          { "value": 1600,  "clue": "This crescent-shaped lake is shared by Switzerland and France", "answer": "Lake Geneva" },
+          { "value": 2000,  "clue": "Africa's longest lake, it's also the world's second deepest", "answer": "Lake Tanganyika" }
+        ]
+      },
+      {
+        "name": "RHYME TIME",
+        "clues": [
+          { "value": 400,   "clue": "An unhappy father", "answer": "Sad dad" },
+          { "value": 800,   "clue": "A soaking-wet hamster, say", "answer": "Wet pet" },
+          { "value": 1200,  "clue": "Pleasant rodents", "answer": "Nice mice" },
+          { "value": 1600,  "clue": "A timid insect", "answer": "Shy fly" },
+          { "value": 2000,  "clue": "Cash for a rabbit", "answer": "Bunny money" }
+        ]
+      },
+      {
+        "name": "THE 15TH CENTURY",
+        "clues": [
+          { "value": 400,   "clue": "Around 1455 he printed a famous Bible in Mainz using movable type", "answer": "Johannes Gutenberg" },
+          { "value": 800,   "clue": "In 1453 the fall of this city ended the Byzantine Empire", "answer": "Constantinople" },
+          { "value": 1200,  "clue": "This English civil war pitted the House of York against the House of Lancaster", "answer": "The Wars of the Roses" },
+          { "value": 1600,  "clue": "In 1488 Bartolomeu Dias sailed around this southern African cape", "answer": "The Cape of Good Hope" },
+          { "value": 2000,  "clue": "This Florentine painted \"The Birth of Venus\" around 1485", "answer": "Sandro Botticelli" }
+        ]
+      },
+      {
+        "name": "___BALL",
+        "clues": [
+          { "value": 400,   "clue": "A clump of fur a cat coughs up", "answer": "Hairball" },
+          { "value": 800,   "clue": "A mirrored sphere spinning over the dance floor", "answer": "Disco ball" },
+          { "value": 1200,  "clue": "A pitch that breaks sharply as it reaches the plate", "answer": "Curveball" },
+          { "value": 1600,  "clue": "Shake this toy and ask it a yes-or-no question", "answer": "Magic 8 Ball" },
+          { "value": 2000,  "clue": "A fancy dance where everyone hides behind a mask", "answer": "Masquerade ball" }
+        ]
+      },
+      {
+        "name": "THE SUPREME COURT",
+        "clues": [
+          { "value": 400,   "clue": "The number of justices on the Court today", "answer": "9" },
+          { "value": 800,   "clue": "The first woman on the Court, she was appointed in 1981", "answer": "Sandra Day O'Connor" },
+          { "value": 1200,  "clue": "The first Black justice, he had argued the landmark school case before the Court", "answer": "Thurgood Marshall" },
+          { "value": 1600,  "clue": "This 1954 decision ruled school segregation unconstitutional", "answer": "Brown v. Board of Education" },
+          { "value": 2000,  "clue": "This 1803 case established judicial review", "answer": "Marbury v. Madison" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "THE ELEMENTS",
+    "clue": "Discovered in 1789, it was named for a planet that had been found just 8 years earlier",
+    "answer": "Uranium",
+    "seconds": 30
+  }
+}
