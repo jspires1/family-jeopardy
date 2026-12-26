@@ -440,6 +440,7 @@ const hostActions = {
     scores.clear(); control = null;
     list.forEach((p, i) => assignTeam(p, names[i % n])); tidyTeams();
   } },
+  removeTeam: { run: m => { const l = String(m.team || '').trim().toLowerCase(); if (!l) return; for (const p of players.values()) if (p.team.toLowerCase() === l) assignTeam(p, ''); tidyTeams(); } },
   allSolo: { run: () => { for (const p of players.values()) assignTeam(p, ''); tidyTeams(); } },
   clearPlayers: { run: () => { for (const id of [...players.keys()]) removePlayer(id); scores.clear(); teamNames.clear(); control = null; showJoin = true; undoStack = []; } },
 };

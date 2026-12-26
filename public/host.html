@@ -88,7 +88,7 @@
       <select id="teamCount"><option value="2">2 teams</option><option value="3">3 teams</option><option value="4">4 teams</option><option value="5">5 teams</option><option value="6">6 teams</option></select>
       <button class="b-g" id="bRandTeams">🎲 Random teams</button><button class="b-n" id="bSolo">Everyone solo</button></div>
     <p style="font-size:13px;opacity:.8;margin:0 0 6px">Custom teams: type a team name next to a player (blank = solo) and press Enter.</p>
-    <datalist id="teamList"></datalist><div id="players"></div>
+    <datalist id="teamList"></datalist><div id="teams"></div><div id="players"></div>
     <div style="margin-top:8px"><button class="b-no" id="bClear">Remove all players</button></div></div>
   <div class="card"><h3>Game</h3>
     <div style="display:flex;gap:8px"><select id="games" style="flex:1;min-width:0"></select><button class="b-n" id="bLoad">Load / restart</button></div>
@@ -207,6 +207,8 @@ function render(s) {
     <div class="nm ${p.on ? '' : 'off'}">${esc(p.name)}${p.on ? '' : ' <small>offline</small>'}</div>
     <input class="tm" list="teamList" data-id="${esc(p.id)}" value="${esc(p.team)}" placeholder="solo" maxlength="20" style="width:160px;padding:4px 6px;font-size:14px">
     <button data-id="${esc(p.id)}" style="background:var(--red)">Remove</button></div>`).join('') : '<small>No one has joined yet.</small>';
+  $('teams').innerHTML = s.teams.map(t => { const n = s.host.players.filter(p => p.team === t).length; return `<div class="row"><div class="nm">👥 <b>${esc(t)}</b> <small>${n} player${n === 1 ? '' : 's'}</small></div><button data-team="${esc(t)}" style="background:var(--red)">Remove team</button></div>`; }).join('');
+  $('teams').querySelectorAll('button[data-team]').forEach(el => el.onclick = () => confirm(`Remove "${el.dataset.team}"? Its players go back to solo.`) && send({ t: 'removeTeam', team: el.dataset.team }));
   $('bRandTeams').disabled = $('bSolo').disabled = !s.host.players.length;
   if (!typing) $('players').querySelectorAll('input.tm').forEach(el => {
     const set = () => { if (el.value.trim() !== (S.host.players.find(p => p.id === el.dataset.id) || {}).team) send({ t: 'setTeam', id: el.dataset.id, team: el.value }); };
