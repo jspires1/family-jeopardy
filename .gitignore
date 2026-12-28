@@ -1,0 +1,15 @@
+node_modules/
+.env
+*.log
+
+# your own sound files stay local (they may be copyrighted)
+public/sounds/*.mp3
+public/sounds/*.wav
+public/sounds/*.ogg
+public/sounds/*.m4a
+
+# https certificate (made by the server on first run; private key stays on this computer)
+certs/
+
+# downloaded speech models for the auto-host (~410 MB)
+models/
