@@ -1,0 +1,22 @@
+# Runs on every push: is every game valid with no repeats, and does the game still play through?
+name: Tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest   # Chrome is already installed there
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci --ignore-scripts   # skips the speech models' native downloads; the tests don't use them
+      - run: npm test
+      - name: Repeat check, and used-answers.txt is up to date
+        run: npm run check && git diff --exit-code games/used-answers.txt
