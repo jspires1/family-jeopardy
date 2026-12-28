@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 2",
+  "categories": [
+    {
+      "name": "WORLD CAPITALS",
+      "clues": [
+        { "value": 200,   "clue": "The capital of Canada", "answer": "Ottawa" },
+        { "value": 400,   "clue": "Not Istanbul: the capital of Turkey", "answer": "Ankara" },
+        { "value": 600,   "clue": "The capital of New Zealand", "answer": "Wellington" },
+        { "value": 800,   "clue": "The capital of Vietnam", "answer": "Hanoi" },
+        { "value": 1000,  "clue": "The capital of Kenya", "answer": "Nairobi" }
+      ]
+    },
+    {
+      "name": "SHAKESPEARE",
+      "clues": [
+        { "value": 200,   "clue": "This Danish prince asks, \"To be, or not to be\"", "answer": "Hamlet" },
+        { "value": 400,   "clue": "This play's \"star-crossed lovers\" live in Verona", "answer": "Romeo and Juliet" },
+        { "value": 600,   "clue": "Three witches tell this Scottish thane he'll be king", "answer": "Macbeth" },
+        { "value": 800,   "clue": "Shylock demands \"a pound of flesh\" in this play", "answer": "The Merchant of Venice" },
+        { "value": 1000,  "clue": "The magician Prospero rules an island in this play", "answer": "The Tempest" }
+      ]
+    },
+    {
+      "name": "4-LETTER WORDS",
+      "clues": [
+        { "value": 200,   "clue": "The opposite of \"ebb\"", "answer": "Flow" },
+        { "value": 400,   "clue": "A swaying Hawaiian dance", "answer": "Hula" },
+        { "value": 600,   "clue": "The long hair on a lion's neck", "answer": "Mane" },
+        { "value": 800,   "clue": "An herb, or a wise old person", "answer": "Sage" },
+        { "value": 1000,  "clue": "A Russian emperor", "answer": "Tsar" }
+      ]
+    },
+    {
+      "name": "U.S. HISTORY",
+      "clues": [
+        { "value": 200,   "clue": "In 1775, Paul Revere rode to warn that these troops were coming", "answer": "The British (regulars)" },
+        { "value": 400,   "clue": "In 1804 this pair set out to explore the Louisiana Territory all the way to the Pacific", "answer": "Lewis and Clark" },
+        { "value": 600,   "clue": "Ratified in 1920, this amendment gave women the right to vote", "answer": "The 19th Amendment" },
+        { "value": 800,   "clue": "The first major battle of the Civil War was fought near this Virginia creek in 1861", "answer": "Bull Run" },
+        { "value": 1000,  "clue": "The Rough Riders charged up San Juan Hill in this 1898 war", "answer": "The Spanish-American War" }
+      ]
+    },
+    {
+      "name": "POTENT POTABLES",
+      "clues": [
+        { "value": 200,   "clue": "This Mexican spirit is distilled from blue agave", "answer": "Tequila" },
+        { "value": 400,   "clue": "James Bond takes his \"shaken, not stirred\"", "answer": "A martini" },
+        { "value": 600,   "clue": "This spirit's name comes from the Russian for \"little water\"", "answer": "Vodka" },
+        { "value": 800,   "clue": "This Japanese rice wine is often served warm", "answer": "Sake" },
+        { "value": 1000,  "clue": "This Cuban cocktail mixes rum, mint, lime, sugar and soda water", "answer": "A mojito" }
+      ]
+    },
+    {
+      "name": "ANIMAL KINGDOM",
+      "clues": [
+        { "value": 200,   "clue": "The fastest land animal", "answer": "Cheetah" },
+        { "value": 400,   "clue": "The bald one is the national bird of the U.S.", "answer": "Eagle" },
+        { "value": 600,   "clue": "This \"ship of the desert\" can go a week or more without drinking", "answer": "Camel" },
+        { "value": 800,   "clue": "This black-and-white bear eats almost nothing but bamboo", "answer": "Giant panda" },
+        { "value": 1000,  "clue": "The largest living lizard, found on a few Indonesian islands", "answer": "Komodo dragon" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "ART & ARTISTS",
+        "clues": [
+          { "value": 400,   "clue": "He painted melting clocks in \"The Persistence of Memory\"", "answer": "Salvador Dalí" },
+          { "value": 800,   "clue": "Grant Wood painted this stern farm couple with a pitchfork", "answer": "American Gothic" },
+          { "value": 1200,  "clue": "Edvard Munch's painting of an anguished figure on a bridge", "answer": "The Scream" },
+          { "value": 1600,  "clue": "This Dutch master painted \"The Night Watch\"", "answer": "Rembrandt" },
+          { "value": 2000,  "clue": "This Impressionist painted water lilies in his garden at Giverny", "answer": "Claude Monet" }
+        ]
+      },
+      {
+        "name": "CLASSICAL MUSIC",
+        "clues": [
+          { "value": 400,   "clue": "Chopin was born in this country in 1810", "answer": "Poland" },
+          { "value": 800,   "clue": "He kept composing after going deaf, including his Ninth Symphony", "answer": "Ludwig van Beethoven" },
+          { "value": 1200,  "clue": "This Italian composed \"The Four Seasons\"", "answer": "Antonio Vivaldi" },
+          { "value": 1600,  "clue": "The Sugar Plum Fairy dances in this Tchaikovsky ballet", "answer": "The Nutcracker" },
+          { "value": 2000,  "clue": "Ravel's famous piece repeats one melody over a steady snare drum, getting louder and louder", "answer": "Boléro" }
+        ]
+      },
+      {
+        "name": "BEFORE & AFTER",
+        "clues": [
+          { "value": 400,   "clue": "The boy who never grew up becomes a breakfast stack", "answer": "Peter Pancake" },
+          { "value": 800,   "clue": "London's famous clock tower makes ice cream with its partner Jerry", "answer": "Big Ben & Jerry's" },
+          { "value": 1200,  "clue": "New York's famous rail terminal that's also a roomy family car", "answer": "Grand Central Station wagon" },
+          { "value": 1600,  "clue": "Da Vinci's smiling lady who plays the saxophone in Springfield", "answer": "Mona Lisa Simpson" },
+          { "value": 2000,  "clue": "The sixth U.S. president moves in with Gomez and Morticia", "answer": "John Quincy Adams Family" }
+        ]
+      },
+      {
+        "name": "SCIENCE",
+        "clues": [
+          { "value": 400,   "clue": "It's the process of a liquid turning into a gas", "answer": "Evaporation" },
+          { "value": 800,   "clue": "This layer of the Earth lies between the crust and the core", "answer": "The mantle" },
+          { "value": 1200,  "clue": "Sound travels fastest through this state of matter", "answer": "Solid" },
+          { "value": 1600,  "clue": "The chemical symbol K stands for this element", "answer": "Potassium" },
+          { "value": 2000,  "clue": "Chemists count atoms with this number, about 6.022 x 10 to the 23rd, named for an Italian scientist", "answer": "Avogadro's number" }
+        ]
+      },
+      {
+        "name": "COLLEGES",
+        "clues": [
+          { "value": 400,   "clue": "Harvard is in this state", "answer": "Massachusetts" },
+          { "value": 800,   "clue": "This Ivy League school is in New Haven, Connecticut", "answer": "Yale" },
+          { "value": 1200,  "clue": "West Point trains officers for this branch of the military", "answer": "The Army" },
+          { "value": 1600,  "clue": "This university near Palo Alto is nicknamed \"The Farm\"", "answer": "Stanford" },
+          { "value": 2000,  "clue": "It's the oldest university in the English-speaking world", "answer": "Oxford" }
+        ]
+      },
+      {
+        "name": "THE 1990s",
+        "clues": [
+          { "value": 400,   "clue": "In 1996, Scottish scientists cloned a sheep with this name", "answer": "Dolly" },
+          { "value": 800,   "clue": "This country broke apart on December 26, 1991", "answer": "The Soviet Union" },
+          { "value": 1200,  "clue": "He was Bill Clinton's vice president", "answer": "Al Gore" },
+          { "value": 1600,  "clue": "Nelson Mandela became president of this country in 1994", "answer": "South Africa" },
+          { "value": 2000,  "clue": "Nicknamed the \"Chunnel,\" it opened under the English Channel in 1994", "answer": "The Channel Tunnel" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "NOBEL PRIZES",
+    "clue": "He is the only person to win two unshared Nobel Prizes, for Chemistry and for Peace",
+    "answer": "Linus Pauling",
+    "seconds": 30
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "title": "Boomers vs. the Kids 2",
+  "categories": [
+    {
+      "name": "Variety Hour",
+      "clues": [
+        { "value": 200,   "clue": "\"Heeeere's Johnny!\" introduced this Tonight Show host", "answer": "Johnny Carson" },
+        { "value": 400,   "clue": "Carol Burnett tugged this at the end of every show, as a hello to her grandmother", "answer": "Her ear" },
+        { "value": 600,   "clue": "\"Sock it to me!\" and \"Here come de judge\" were catchphrases on this comedy show", "answer": "Laugh-In" },
+        { "value": 800,   "clue": "Dick Clark hosted this teen dance show from Philadelphia", "answer": "American Bandstand" },
+        { "value": 1000,  "clue": "He co-hosted \"Hee Haw\" with Roy Clark", "answer": "Buck Owens" }
+      ]
+    },
+    {
+      "name": "\"Back in My Day\"",
+      "clues": [
+        { "value": 200,   "clue": "The classic boomer complaint: young people are always on these", "answer": "Their phones" },
+        { "value": 400,   "clue": "Millennials were famously told they'd own homes if they stopped buying this trendy breakfast", "answer": "Avocado toast" },
+        { "value": 600,   "clue": "Boomer job advice: walk in, look them in the eye, and give a firm one of these", "answer": "Handshake" },
+        { "value": 800,   "clue": "Boomers call every video game system by this one brand name", "answer": "Nintendo" },
+        { "value": 1000,  "clue": "Boomers still pay bills this old-fashioned way, then mail it with a stamp", "answer": "Writing a check" }
+      ]
+    },
+    {
+      "name": "Motown & Soul",
+      "clues": [
+        { "value": 200,   "clue": "The Queen of Soul", "answer": "Aretha Franklin" },
+        { "value": 400,   "clue": "This group sang \"My Girl\"", "answer": "The Temptations" },
+        { "value": 600,   "clue": "He founded Motown Records in Detroit", "answer": "Berry Gordy" },
+        { "value": 800,   "clue": "\"Little Stevie\" grew up to be this superstar", "answer": "Stevie Wonder" },
+        { "value": 1000,  "clue": "He sang \"What's Going On\" and \"I Heard It Through the Grapevine\"", "answer": "Marvin Gaye" }
+      ]
+    },
+    {
+      "name": "Internet Acronyms",
+      "clues": [
+        { "value": 200,   "clue": "FOMO", "answer": "Fear of missing out" },
+        { "value": 400,   "clue": "IYKYK", "answer": "If you know, you know" },
+        { "value": 600,   "clue": "TL;DR", "answer": "Too long; didn't read" },
+        { "value": 800,   "clue": "GRWM, as in a makeup video", "answer": "Get ready with me" },
+        { "value": 1000,  "clue": "ICYMI", "answer": "In case you missed it" }
+      ]
+    },
+    {
+      "name": "TV Westerns",
+      "clues": [
+        { "value": 200,   "clue": "\"King of the Cowboys\" Roy Rogers was married to her", "answer": "Dale Evans" },
+        { "value": 400,   "clue": "The Lone Ranger's faithful companion", "answer": "Tonto" },
+        { "value": 600,   "clue": "The Cartwright family ran the Ponderosa ranch on this show", "answer": "Bonanza" },
+        { "value": 800,   "clue": "Clint Eastwood played Rowdy Yates on this cattle-drive series", "answer": "Rawhide" },
+        { "value": 1000,  "clue": "The gunfighter hero of \"Have Gun – Will Travel\"", "answer": "Paladin" }
+      ]
+    },
+    {
+      "name": "Streaming TV",
+      "clues": [
+        { "value": 200,   "clue": "This streaming service is the home of \"The Mandalorian\" and Marvel shows", "answer": "Disney+" },
+        { "value": 400,   "clue": "Anya Taylor-Joy played a chess prodigy in this 2020 miniseries", "answer": "The Queen's Gambit" },
+        { "value": 600,   "clue": "Michael Scott ran the Dunder Mifflin office in Scranton on this sitcom", "answer": "The Office" },
+        { "value": 800,   "clue": "In this 2021 Korean drama, players risk their lives in deadly children's games", "answer": "Squid Game" },
+        { "value": 1000,  "clue": "Dragons and the Iron Throne were the stars of this HBO series", "answer": "Game of Thrones" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Beatlemania",
+        "clues": [
+          { "value": 400,   "clue": "Their first U.S. No. 1: \"I Want to Hold Your\" this", "answer": "Hand" },
+          { "value": 800,   "clue": "The Beatles' animated movie was named for this \"Yellow\" vessel", "answer": "Submarine" },
+          { "value": 1200,  "clue": "The Liverpool record-store manager who managed the Beatles", "answer": "Brian Epstein" },
+          { "value": 1600,  "clue": "In 1969 they played their famous rooftop concert atop the London office of this, their own company", "answer": "Apple Corps" },
+          { "value": 2000,  "clue": "Finish the 1967 album title: \"Sgt. Pepper's ...\"", "answer": "Lonely Hearts Club Band" }
+        ]
+      },
+      {
+        "name": "Gone Viral",
+        "clues": [
+          { "value": 400,   "clue": "\"Rickrolling\" tricks people into watching this singer's 1987 music video", "answer": "Rick Astley" },
+          { "value": 800,   "clue": "In the \"This Is Fine\" meme, a cartoon dog sips coffee in a room that's on this", "answer": "Fire" },
+          { "value": 1200,  "clue": "In 2025 the internet hotly debated whether 100 men could beat one of these animals in a fight", "answer": "A gorilla" },
+          { "value": 1600,  "clue": "A CEO got caught hugging a coworker on the \"kiss cam\" at this British band's 2025 concert", "answer": "Coldplay" },
+          { "value": 2000,  "clue": "Punch, a baby monkey in Japan, went viral in 2026 clinging to a stuffed orangutan from this store", "answer": "IKEA" }
+        ]
+      },
+      {
+        "name": "Hollywood Legends",
+        "clues": [
+          { "value": 400,   "clue": "Marilyn Monroe's white dress blew up over a subway grate in this 1955 film", "answer": "The Seven Year Itch" },
+          { "value": 800,   "clue": "He said \"Here's looking at you, kid\" in \"Casablanca\"", "answer": "Humphrey Bogart" },
+          { "value": 1200,  "clue": "Elizabeth Taylor played this Egyptian queen in 1963", "answer": "Cleopatra" },
+          { "value": 1600,  "clue": "Charlton Heston won the famous chariot race in this 1959 epic", "answer": "Ben-Hur" },
+          { "value": 2000,  "clue": "Gene Kelly splashed through puddles in this 1952 musical", "answer": "Singin' in the Rain" }
+        ]
+      },
+      {
+        "name": "Millennial Things",
+        "clues": [
+          { "value": 400,   "clue": "Millennials rented movies on Friday nights from this blue-and-yellow store chain", "answer": "Blockbuster" },
+          { "value": 800,   "clue": "Millennials love asking which of these four you'd be sorted into: Gryffindor, Slytherin...", "answer": "Hogwarts houses" },
+          { "value": 1200,  "clue": "Millennials chatted after school on AIM, the instant messenger from this company", "answer": "AOL" },
+          { "value": 1600,  "clue": "This digital pet on a keychain from the '90s needed feeding, or it died", "answer": "Tamagotchi" },
+          { "value": 2000,  "clue": "Millennials call doing grown-up chores, like paying bills, by this \"verb\"", "answer": "Adulting" }
+        ]
+      },
+      {
+        "name": "It Starts with \"Rock\"",
+        "clues": [
+          { "value": 400,   "clue": "This hunky leading man starred opposite a famous blonde in 1959's \"Pillow Talk\"", "answer": "Rock Hudson" },
+          { "value": 800,   "clue": "A child's wooden toy steed on curved runners", "answer": "Rocking horse" },
+          { "value": 1200,  "clue": "Sylvester Stallone ran up the art museum steps in this 1976 film", "answer": "Rocky" },
+          { "value": 1600,  "clue": "These high-kicking dancers star in Radio City's Christmas Spectacular", "answer": "The Rockettes" },
+          { "value": 2000,  "clue": "He painted more than 300 Saturday Evening Post covers", "answer": "Norman Rockwell" }
+        ]
+      },
+      {
+        "name": "Trending Now",
+        "clues": [
+          { "value": 400,   "clue": "This AI chatbot from OpenAI launched in November 2022 and now writes everyone's homework", "answer": "ChatGPT" },
+          { "value": 800,   "clue": "These toothy little Pop Mart monster dolls dangled from every purse in 2025", "answer": "Labubu" },
+          { "value": 1200,  "clue": "The viral pistachio-filled chocolate bar is named for this Middle Eastern city", "answer": "Dubai" },
+          { "value": 1600,  "clue": "In 2025, millions used AI to turn their photos into the dreamy style of this Japanese animation studio", "answer": "Studio Ghibli" },
+          { "value": 2000,  "clue": "In October 2025, thieves stole crown jewels from this Paris museum in under 8 minutes", "answer": "The Louvre" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Famous Firsts",
+    "clue": "On Christmas Eve 1968, the crew of this mission became the first humans to orbit the moon",
+    "answer": "Apollo 8",
+    "seconds": 30
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 5",
+  "categories": [
+    {
+      "name": "ALSO A BIRD",
+      "clues": [
+        { "value": 200,   "clue": "To gulp food or drink down your throat", "answer": "Swallow" },
+        { "value": 400,   "clue": "To lower your head quickly to avoid being hit", "answer": "Duck" },
+        { "value": 600,   "clue": "A tall construction machine that lifts heavy loads", "answer": "Crane" },
+        { "value": 800,   "clue": "A carefree adventure, done \"for a\" this", "answer": "Lark" },
+        { "value": 1000,  "clue": "To cheat someone out of money; also a chess piece", "answer": "Rook" }
+      ]
+    },
+    {
+      "name": "BRITISH LIT",
+      "clues": [
+        { "value": 200,   "clue": "He wrote \"Oliver Twist\" and \"Great Expectations\"", "answer": "Charles Dickens" },
+        { "value": 400,   "clue": "Bram Stoker's 1897 novel about a Transylvanian count", "answer": "Dracula" },
+        { "value": 600,   "clue": "He wrote \"Robinson Crusoe\"", "answer": "Daniel Defoe" },
+        { "value": 800,   "clue": "He wrote the 1932 novel \"Brave New World\"", "answer": "Aldous Huxley" },
+        { "value": 1000,  "clue": "He sent Lemuel Gulliver to Lilliput", "answer": "Jonathan Swift" }
+      ]
+    },
+    {
+      "name": "ANATOMY",
+      "clues": [
+        { "value": 200,   "clue": "The thigh bone, the longest bone in the body", "answer": "Femur" },
+        { "value": 400,   "clue": "These two bean-shaped organs filter your blood and make urine", "answer": "Kidneys" },
+        { "value": 600,   "clue": "The human heart has this many chambers", "answer": "4" },
+        { "value": 800,   "clue": "These tiny air sacs in the lungs swap oxygen for carbon dioxide", "answer": "Alveoli" },
+        { "value": 1000,  "clue": "This butterfly-shaped gland in your neck controls metabolism", "answer": "Thyroid" }
+      ]
+    },
+    {
+      "name": "CLASSIC SITCOMS",
+      "clues": [
+        { "value": 200,   "clue": "Al Bundy sold women's shoes in Chicago on this sitcom", "answer": "Married... with Children" },
+        { "value": 400,   "clue": "Bob Newhart ran a Vermont inn on this 1980s sitcom", "answer": "Newhart" },
+        { "value": 600,   "clue": "\"WKRP\" was a radio station in this city", "answer": "Cincinnati" },
+        { "value": 800,   "clue": "Mary Richards worked in the WJM-TV newsroom in this city", "answer": "Minneapolis" },
+        { "value": 1000,  "clue": "Danny DeVito's Louie De Palma bossed around the Sunshine Cab Company on this show", "answer": "Taxi" }
+      ]
+    },
+    {
+      "name": "WORLD CURRENCIES",
+      "clues": [
+        { "value": 200,   "clue": "The currency of the United Kingdom", "answer": "The pound (sterling)" },
+        { "value": 400,   "clue": "The currency of China", "answer": "The yuan (renminbi)" },
+        { "value": 600,   "clue": "The currency of Mexico", "answer": "The peso" },
+        { "value": 800,   "clue": "South Africa's currency is named for a gold-bearing ridge", "answer": "The rand" },
+        { "value": 1000,  "clue": "Switzerland's currency", "answer": "The (Swiss) franc" }
+      ]
+    },
+    {
+      "name": "PRESIDENTIAL FIRSTS",
+      "clues": [
+        { "value": 200,   "clue": "He was the first president to live in the White House", "answer": "John Adams" },
+        { "value": 400,   "clue": "Born in 1782, he was the first president born a U.S. citizen", "answer": "Martin Van Buren" },
+        { "value": 600,   "clue": "In 1868 he became the first president to be impeached", "answer": "Andrew Johnson" },
+        { "value": 800,   "clue": "In 1910 he became the first president to throw out a ceremonial first pitch", "answer": "William Howard Taft" },
+        { "value": 1000,  "clue": "He had the first telephone installed in the White House", "answer": "Rutherford B. Hayes" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "BALLET & DANCE",
+        "clues": [
+          { "value": 400,   "clue": "Odette is cursed to be a swan by day in this Tchaikovsky ballet", "answer": "Swan Lake" },
+          { "value": 800,   "clue": "This sultry ballroom dance comes from Buenos Aires", "answer": "Tango" },
+          { "value": 1200,  "clue": "A ballerina dancing on the tips of her toes is said to be this", "answer": "En pointe" },
+          { "value": 1600,  "clue": "This Soviet star defected in 1974 and later ran American Ballet Theatre", "answer": "Mikhail Baryshnikov" },
+          { "value": 2000,  "clue": "This Irish step-dancing show began as an interval act at the 1994 Eurovision", "answer": "Riverdance" }
+        ]
+      },
+      {
+        "name": "DESERTS",
+        "clues": [
+          { "value": 400,   "clue": "Giant saguaro cacti grow in this Arizona desert", "answer": "The Sonoran Desert" },
+          { "value": 800,   "clue": "Fossil dinosaur eggs were first found in this Asian desert in 1923", "answer": "The Gobi" },
+          { "value": 1200,  "clue": "Some weather stations in this Chilean desert have never recorded rain", "answer": "The Atacama" },
+          { "value": 1600,  "clue": "This desert covers much of Botswana", "answer": "The Kalahari" },
+          { "value": 2000,  "clue": "Joshua trees grow in this southwestern U.S. desert", "answer": "The Mojave" }
+        ]
+      },
+      {
+        "name": "LATIN PHRASES",
+        "clues": [
+          { "value": 400,   "clue": "\"Carpe diem\"", "answer": "Seize the day" },
+          { "value": 800,   "clue": "\"E pluribus unum\"", "answer": "Out of many, one" },
+          { "value": 1200,  "clue": "\"Tempus fugit\"", "answer": "Time flies" },
+          { "value": 1600,  "clue": "\"Et cetera\"", "answer": "And the rest" },
+          { "value": 2000,  "clue": "\"Caveat emptor\"", "answer": "Let the buyer beware" }
+        ]
+      },
+      {
+        "name": "THE 19TH CENTURY",
+        "clues": [
+          { "value": 400,   "clue": "The \"Iron Chancellor\" united Germany in 1871", "answer": "Otto von Bismarck" },
+          { "value": 800,   "clue": "This canal linking the Mediterranean and Red Sea opened in 1869", "answer": "The Suez Canal" },
+          { "value": 1200,  "clue": "The 1848 Seneca Falls Convention launched this movement", "answer": "Women's rights (suffrage)" },
+          { "value": 1600,  "clue": "Charles Darwin sailed around the world on this ship", "answer": "HMS Beagle" },
+          { "value": 2000,  "clue": "In 1853 this American commodore sailed into Tokyo Bay and opened Japan to trade", "answer": "Matthew Perry" }
+        ]
+      },
+      {
+        "name": "STARTS WITH \"Q\"",
+        "clues": [
+          { "value": 400,   "clue": "A coin worth 25 cents", "answer": "Quarter" },
+          { "value": 800,   "clue": "An old name for the liquid metal mercury", "answer": "Quicksilver" },
+          { "value": 1200,  "clue": "This Canadian province's largest city is Montreal", "answer": "Quebec" },
+          { "value": 1600,  "clue": "This Andean seed is cooked like a grain", "answer": "Quinoa" },
+          { "value": 2000,  "clue": "A Norwegian collaborator's name became a word for \"traitor\"", "answer": "Quisling" }
+        ]
+      },
+      {
+        "name": "PHOBIAS",
+        "clues": [
+          { "value": 400,   "clue": "Fear of spiders", "answer": "Arachnophobia" },
+          { "value": 800,   "clue": "Fear of heights", "answer": "Acrophobia" },
+          { "value": 1200,  "clue": "Fear of small, enclosed spaces", "answer": "Claustrophobia" },
+          { "value": 1600,  "clue": "Fear of open or crowded public places", "answer": "Agoraphobia" },
+          { "value": 2000,  "clue": "Fear of the number 13", "answer": "Triskaidekaphobia" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "ISLANDS",
+    "clue": "With about 150 million people, it's the world's most populous island",
+    "answer": "Java",
+    "seconds": 30
+  }
+}

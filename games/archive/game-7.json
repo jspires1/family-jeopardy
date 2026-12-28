@@ -1,0 +1,135 @@
+{
+  "title": "Jeopardy! Game 7",
+  "categories": [
+    {
+      "name": "Food & Drink",
+      "clues": [
+        { "value": 200,  "clue": "This Italian dish stacks pasta sheets with cheese and sauce", "answer": "Lasagna" },
+        { "value": 400,  "clue": "Paella comes from this country", "answer": "Spain" },
+        { "value": 600,  "clue": "It's the main ingredient in hummus", "answer": "Chickpeas" },
+        { "value": 800,  "clue": "The world's most expensive spice, it comes from crocus flowers", "answer": "Saffron" },
+        { "value": 1000, "clue": "This French beef stew is slow-cooked in red wine", "answer": "Boeuf bourguignon" }
+      ]
+    },
+    {
+      "name": "Toys & Tech",
+      "clues": [
+        { "value": 200,  "clue": "This company makes the iPhone", "answer": "Apple" },
+        { "value": 400,  "clue": "Nintendo's famous plumber", "answer": "Mario" },
+        { "value": 600,  "clue": "This stuffed bear is named after President Theodore Roosevelt", "answer": "The teddy bear" },
+        { "value": 800,  "clue": "Google's name comes from \"googol,\" which is 1 followed by this many zeros", "answer": "100" },
+        { "value": 1000, "clue": "This falling-blocks video game was created in the Soviet Union in 1984", "answer": "Tetris" }
+      ]
+    },
+    {
+      "name": "Creepy Crawlies",
+      "clues": [
+        { "value": 200,  "clue": "Spiders have this many legs", "answer": "8" },
+        { "value": 400,  "clue": "This blood-sucking insect buzzes in your ear at night", "answer": "A mosquito" },
+        { "value": 600,  "clue": "These insects live in colonies with a queen and build hills", "answer": "Ants" },
+        { "value": 800,  "clue": "This creature has pincers and a venomous stinger on its tail", "answer": "A scorpion" },
+        { "value": 1000, "clue": "Fireflies are actually this type of insect", "answer": "Beetles" }
+      ]
+    },
+    {
+      "name": "Name That Movie Song",
+      "clues": [
+        { "value": 200,  "clue": "\"Let It Go\"", "answer": "Frozen" },
+        { "value": 400,  "clue": "\"My Heart Will Go On\"", "answer": "Titanic" },
+        { "value": 600,  "clue": "\"Hakuna Matata\"", "answer": "The Lion King" },
+        { "value": 800,  "clue": "\"Eye of the Tiger\"", "answer": "Rocky III" },
+        { "value": 1000, "clue": "\"Shallow\" (2018)", "answer": "A Star Is Born" }
+      ]
+    },
+    {
+      "name": "Baseball",
+      "clues": [
+        { "value": 200,  "clue": "Three strikes and you're this", "answer": "Out" },
+        { "value": 400,  "clue": "This Yankees slugger was nicknamed \"The Bambino\"", "answer": "Babe Ruth" },
+        { "value": 600,  "clue": "A baseball team has this many players on the field", "answer": "9" },
+        { "value": 800,  "clue": "Jackie Robinson broke baseball's color barrier with this team in 1947", "answer": "The Brooklyn Dodgers" },
+        { "value": 1000, "clue": "This Chicago ballpark is famous for its ivy-covered outfield walls", "answer": "Wrigley Field" }
+      ]
+    },
+    {
+      "name": "Add a Letter",
+      "clues": [
+        { "value": 200,  "clue": "Add a letter to EAR to get this word meaning \"close by\"", "answer": "Near" },
+        { "value": 400,  "clue": "Add a letter to RAIN to get something that runs on tracks", "answer": "Train" },
+        { "value": 600,  "clue": "Add a letter to COW to get a black bird", "answer": "Crow" },
+        { "value": 800,  "clue": "Add a letter to HOSE to get a stallion", "answer": "Horse" },
+        { "value": 1000, "clue": "Add a letter to PLANT to get a world like Mars", "answer": "Planet" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Name That Landmark",
+        "clues": [
+          { "value": 400,  "image": "landmark-eiffel.jpg", "clue": "Name this landmark", "answer": "The Eiffel Tower" },
+          { "value": 800,  "image": "landmark-big-ben.jpg", "clue": "This clock tower is known worldwide by the nickname of its great bell. Name it", "answer": "Big Ben" },
+          { "value": 1200, "image": "landmark-pisa.jpg", "clue": "Name this landmark AND the country it's in", "answer": "The Leaning Tower of Pisa, Italy" },
+          { "value": 1600, "image": "landmark-taj-mahal.jpg", "clue": "Name this landmark AND the country it's in", "answer": "The Taj Mahal, India" },
+          { "value": 2000, "image": "landmark-christ-redeemer.jpg", "clue": "Name this statue AND the city it overlooks", "answer": "Christ the Redeemer, Rio de Janeiro" }
+        ]
+      },
+      {
+        "name": "Money",
+        "clues": [
+          { "value": 400,  "clue": "His face is on the $1 bill", "answer": "George Washington" },
+          { "value": 800,  "clue": "It's the currency of Japan", "answer": "The yen" },
+          { "value": 1200, "clue": "Benjamin Franklin is on this bill", "answer": "The $100 bill" },
+          { "value": 1600, "clue": "It's the currency of India", "answer": "The rupee" },
+          { "value": 2000, "clue": "It's the pen name of the mysterious creator of Bitcoin", "answer": "Satoshi Nakamoto" }
+        ]
+      },
+      {
+        "name": "Sounds Alike",
+        "clues": [
+          { "value": 400,  "clue": "A stinging insect & to exist", "answer": "Bee / Be" },
+          { "value": 800,  "clue": "Also & the number after one", "answer": "Too / Two" },
+          { "value": 1200, "clue": "What a baker uses & a rose", "answer": "Flour / Flower" },
+          { "value": 1600, "clue": "Feeble & seven days", "answer": "Weak / Week" },
+          { "value": 2000, "clue": "What the mail carrier brings & a boy or man", "answer": "Mail / Male" }
+        ]
+      },
+      {
+        "name": "Inventions",
+        "clues": [
+          { "value": 400,  "clue": "Thomas Edison is credited with the first practical one of these", "answer": "The light bulb" },
+          { "value": 800,  "clue": "Tim Berners-Lee invented this \"World Wide\" system in 1989", "answer": "The World Wide Web" },
+          { "value": 1200, "clue": "Galileo used this to discover Jupiter's moons", "answer": "A telescope" },
+          { "value": 1600, "clue": "Velcro was inspired by these sticking to a dog's fur", "answer": "Burrs" },
+          { "value": 2000, "clue": "Percy Spencer invented this appliance after a candy bar melted in his pocket", "answer": "The microwave oven" }
+        ]
+      },
+      {
+        "name": "Game Shows",
+        "clues": [
+          { "value": 400,  "clue": "\"Come on down!\" is the famous call on this show", "answer": "The Price Is Right" },
+          { "value": 800,  "clue": "Pat Sajak hosted this show for over 40 years", "answer": "Wheel of Fortune" },
+          { "value": 1200, "clue": "\"Survey says!\" on this show", "answer": "Family Feud" },
+          { "value": 1600, "clue": "Regis Philbin hosted this million-dollar quiz show in the U.S.", "answer": "Who Wants to Be a Millionaire" },
+          { "value": 2000, "clue": "In 2004, Ken Jennings won this many Jeopardy! games in a row", "answer": "74" }
+        ]
+      },
+      {
+        "name": "Winter Sports",
+        "clues": [
+          { "value": 400,  "clue": "Players slide stones and sweep the ice in this sport", "answer": "Curling" },
+          { "value": 800,  "clue": "In this Olympic sled event, athletes go headfirst", "answer": "Skeleton" },
+          { "value": 1200, "clue": "This event combines cross-country skiing and rifle shooting", "answer": "Biathlon" },
+          { "value": 1600, "clue": "The first Winter Olympics were held in 1924 in this country", "answer": "France" },
+          { "value": 2000, "clue": "It's the only figure skating jump that takes off facing forward", "answer": "The axel" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Sports Trophies",
+    "clue": "The Larry O'Brien Trophy goes to the champions of this league",
+    "answer": "The NBA",
+    "seconds": 30
+  }
+}

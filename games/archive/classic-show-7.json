@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 7",
+  "categories": [
+    {
+      "name": "ALSO A CAR MODEL",
+      "clues": [
+        { "value": 200,   "clue": "A formal agreement between two groups", "answer": "Accord" },
+        { "value": 400,   "clue": "Relating to a city or its citizens", "answer": "Civic" },
+        { "value": 600,   "clue": "Someone who travels into unknown territory", "answer": "Explorer" },
+        { "value": 800,   "clue": "A long, adventurous journey, like Homer's epic", "answer": "Odyssey" },
+        { "value": 1000,  "clue": "The remote, sparsely settled interior of Australia", "answer": "Outback" }
+      ]
+    },
+    {
+      "name": "CHILDREN'S BOOKS",
+      "clues": [
+        { "value": 200,   "clue": "Max sails away to the land \"Where\" these \"Are\"", "answer": "The Wild Things" },
+        { "value": 400,   "clue": "The smallest of 12 little girls at a Paris boarding school, she has her appendix out", "answer": "Madeline" },
+        { "value": 600,   "clue": "A stuffed toy becomes real in \"The Velveteen\" this", "answer": "Rabbit" },
+        { "value": 800,   "clue": "Roald Dahl sent five kids into Willy Wonka's factory in this book", "answer": "Charlie and the Chocolate Factory" },
+        { "value": 1000,  "clue": "A.A. Milne's \"bear of very little brain\"", "answer": "Winnie-the-Pooh" }
+      ]
+    },
+    {
+      "name": "PHYSICS",
+      "clues": [
+        { "value": 200,   "clue": "The unit of power is named for this Scottish inventor", "answer": "James Watt" },
+        { "value": 400,   "clue": "He came up with E = mc squared", "answer": "Albert Einstein" },
+        { "value": 600,   "clue": "Momentum equals mass times this", "answer": "Velocity" },
+        { "value": 800,   "clue": "The unit of electric current is named for this French physicist", "answer": "André-Marie Ampère" },
+        { "value": 1000,  "clue": "Absolute zero is 0 degrees on this temperature scale", "answer": "Kelvin" }
+      ]
+    },
+    {
+      "name": "ROCK HALL OF FAMERS",
+      "clues": [
+        { "value": 200,   "clue": "\"Rocket Man\" was a hit for this piano man", "answer": "Elton John" },
+        { "value": 400,   "clue": "He starred in the 1984 film \"Purple Rain\"", "answer": "Prince" },
+        { "value": 600,   "clue": "He went electric at the 1965 Newport Folk Festival", "answer": "Bob Dylan" },
+        { "value": 800,   "clue": "U2's lead singer", "answer": "Bono" },
+        { "value": 1000,  "clue": "The Who's guitarist was known for his \"windmill\" strumming", "answer": "Pete Townshend" }
+      ]
+    },
+    {
+      "name": "\"M\" IN GEOGRAPHY",
+      "clues": [
+        { "value": 200,   "clue": "The capital of Russia", "answer": "Moscow" },
+        { "value": 400,   "clue": "This small island nation sits south of Sicily", "answer": "Malta" },
+        { "value": 600,   "clue": "The capital of Spain", "answer": "Madrid" },
+        { "value": 800,   "clue": "Wild lemurs live only on this island nation in the Indian Ocean", "answer": "Madagascar" },
+        { "value": 1000,  "clue": "Ulaanbaatar is the capital of this country", "answer": "Mongolia" }
+      ]
+    },
+    {
+      "name": "FIRST LADIES",
+      "clues": [
+        { "value": 200,   "clue": "\"Jackie\" restored the White House in the early 1960s", "answer": "Jacqueline Kennedy" },
+        { "value": 400,   "clue": "After her husband died, she helped write the UN's Universal Declaration of Human Rights", "answer": "Eleanor Roosevelt" },
+        { "value": 600,   "clue": "She launched the \"Let's Move!\" campaign against childhood obesity", "answer": "Michelle Obama" },
+        { "value": 800,   "clue": "The very first First Lady", "answer": "Martha Washington" },
+        { "value": 1000,  "clue": "Her anti-drug slogan was \"Just Say No\"", "answer": "Nancy Reagan" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "MYTHICAL CREATURES",
+        "clues": [
+          { "value": 400,   "clue": "This creature is half man, half horse", "answer": "Centaur" },
+          { "value": 800,   "clue": "This bird bursts into flames and is reborn from its ashes", "answer": "Phoenix" },
+          { "value": 1200,  "clue": "Hercules fought this many-headed serpent", "answer": "The Hydra" },
+          { "value": 1600,  "clue": "The hero Bellerophon tamed this winged horse", "answer": "Pegasus" },
+          { "value": 2000,  "clue": "In Jewish folklore, this creature is made of clay and brought to life", "answer": "Golem" }
+        ]
+      },
+      {
+        "name": "CANALS & STRAITS",
+        "clues": [
+          { "value": 400,   "clue": "This canal across a Central American isthmus opened in 1914", "answer": "The Panama Canal" },
+          { "value": 800,   "clue": "Opened in 1825, it connected the Hudson River to Lake Erie", "answer": "The Erie Canal" },
+          { "value": 1200,  "clue": "Istanbul straddles this narrow strait", "answer": "The Bosporus" },
+          { "value": 1600,  "clue": "The narrowest part of the English Channel is the Strait of this", "answer": "Dover" },
+          { "value": 2000,  "clue": "This Greek canal, finished in 1893, cuts through a narrow isthmus", "answer": "The Corinth Canal" }
+        ]
+      },
+      {
+        "name": "FRENCH PHRASES",
+        "clues": [
+          { "value": 400,   "clue": "\"Bon appétit\"", "answer": "Enjoy your meal" },
+          { "value": 800,   "clue": "\"Déjà vu\"", "answer": "Already seen" },
+          { "value": 1200,  "clue": "\"Faux pas\"", "answer": "False step" },
+          { "value": 1600,  "clue": "\"Raison d'être\"", "answer": "Reason for being" },
+          { "value": 2000,  "clue": "\"Je ne sais quoi\"", "answer": "I don't know what" }
+        ]
+      },
+      {
+        "name": "THE 17TH CENTURY",
+        "clues": [
+          { "value": 400,   "clue": "He published his laws of motion in \"Principia\" in 1687", "answer": "Isaac Newton" },
+          { "value": 800,   "clue": "The Great Fire of 1666 destroyed much of this city", "answer": "London" },
+          { "value": 1200,  "clue": "Founded in 1607, it was the first permanent English settlement in America", "answer": "Jamestown" },
+          { "value": 1600,  "clue": "The Dutch bought this island in 1626, supposedly for $24 in goods", "answer": "Manhattan" },
+          { "value": 2000,  "clue": "This \"Lord Protector\" ruled England after Charles I was beheaded", "answer": "Oliver Cromwell" }
+        ]
+      },
+      {
+        "name": "5-LETTER WORDS",
+        "clues": [
+          { "value": 400,   "clue": "Of the city, not the countryside", "answer": "Urban" },
+          { "value": 800,   "clue": "This venomous snake can spread a hood", "answer": "Cobra" },
+          { "value": 1200,  "clue": "A word puzzle that uses pictures and letters", "answer": "Rebus" },
+          { "value": 1600,  "clue": "A deep, narrow canyon", "answer": "Gorge" },
+          { "value": 2000,  "clue": "To voluntarily give up a right", "answer": "Waive" }
+        ]
+      },
+      {
+        "name": "TECH PIONEERS",
+        "clues": [
+          { "value": 400,   "clue": "He co-founded Google with Sergey Brin", "answer": "Larry Page" },
+          { "value": 800,   "clue": "He co-founded Netflix as a DVD-by-mail service in 1997", "answer": "Reed Hastings" },
+          { "value": 1200,  "clue": "This Navy rear admiral was a computer pioneer who helped popularize the term \"bug\"", "answer": "Grace Hopper" },
+          { "value": 1600,  "clue": "He launched Facebook from his Harvard dorm room", "answer": "Mark Zuckerberg" },
+          { "value": 2000,  "clue": "He designed the Analytical Engine, a mechanical computer, in the 1830s", "answer": "Charles Babbage" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "MAMMALS",
+    "clue": "Besides the echidnas, it is the only mammal that lays eggs",
+    "answer": "The platypus",
+    "seconds": 30
+  }
+}

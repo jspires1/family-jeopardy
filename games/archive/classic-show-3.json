@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 3",
+  "categories": [
+    {
+      "name": "LITERARY CHARACTERS",
+      "clues": [
+        { "value": 200,   "clue": "Sherlock Holmes's loyal friend and roommate", "answer": "Dr. Watson" },
+        { "value": 400,   "clue": "Meg, Jo, Beth and Amy March are the heroines of this novel", "answer": "Little Women" },
+        { "value": 600,   "clue": "Elizabeth Bennet ends up marrying this proud gentleman", "answer": "Mr. Darcy" },
+        { "value": 800,   "clue": "Holden Caulfield narrates this 1951 novel", "answer": "The Catcher in the Rye" },
+        { "value": 1000,  "clue": "Don Quixote's down-to-earth squire", "answer": "Sancho Panza" }
+      ]
+    },
+    {
+      "name": "NATIONAL PARKS",
+      "clues": [
+        { "value": 200,   "clue": "Old Faithful erupts in this park, the first national park", "answer": "Yellowstone" },
+        { "value": 400,   "clue": "Half Dome and El Capitan tower over this California valley park", "answer": "Yosemite" },
+        { "value": 600,   "clue": "This Utah park has more than 2,000 natural stone arches", "answer": "Arches" },
+        { "value": 800,   "clue": "Straddling Tennessee and North Carolina, it's the most visited national park", "answer": "Great Smoky Mountains" },
+        { "value": 1000,  "clue": "This Florida park protects a vast \"river of grass\"", "answer": "The Everglades" }
+      ]
+    },
+    {
+      "name": "3-LETTER WORDS",
+      "clues": [
+        { "value": 200,   "clue": "A female sheep", "answer": "Ewe" },
+        { "value": 400,   "clue": "An extremely long period of time", "answer": "Eon" },
+        { "value": 600,   "clue": "A golfer's little wooden peg", "answer": "Tee" },
+        { "value": 800,   "clue": "The opposite of \"nay\"", "answer": "Yea" },
+        { "value": 1000,  "clue": "The wide sash worn with a kimono", "answer": "Obi" }
+      ]
+    },
+    {
+      "name": "SPORTS",
+      "clues": [
+        { "value": 200,   "clue": "In this sport, players hit a shuttlecock over a net", "answer": "Badminton" },
+        { "value": 400,   "clue": "A standard golf course has this many holes", "answer": "18" },
+        { "value": 600,   "clue": "Wimbledon is played on this surface", "answer": "Grass" },
+        { "value": 800,   "clue": "In this sport, you hope for strikes and spares", "answer": "Bowling" },
+        { "value": 1000,  "clue": "A basketball shot from beyond the arc is worth this many points", "answer": "3" }
+      ]
+    },
+    {
+      "name": "FOOD & DRINK",
+      "clues": [
+        { "value": 200,   "clue": "This Peruvian dish of raw fish is \"cooked\" in lime juice", "answer": "Ceviche" },
+        { "value": 400,   "clue": "This flaky French pastry is named for its crescent shape", "answer": "Croissant" },
+        { "value": 600,   "clue": "This tomato soup from Spain is served cold", "answer": "Gazpacho" },
+        { "value": 800,   "clue": "In Japan, raw fish served without rice is called this", "answer": "Sashimi" },
+        { "value": 1000,  "clue": "These dried flower buds are often studded into a holiday ham", "answer": "Cloves" }
+      ]
+    },
+    {
+      "name": "STATE NICKNAMES",
+      "clues": [
+        { "value": 200,   "clue": "\"The Badger State\"", "answer": "Wisconsin" },
+        { "value": 400,   "clue": "\"The Granite State\"", "answer": "New Hampshire" },
+        { "value": 600,   "clue": "\"The Peach State\"", "answer": "Georgia" },
+        { "value": 800,   "clue": "\"The Volunteer State\"", "answer": "Tennessee" },
+        { "value": 1000,  "clue": "\"The Cornhusker State\"", "answer": "Nebraska" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "GREEK MYTHOLOGY",
+        "clues": [
+          { "value": 400,   "clue": "The king of the gods, who throws thunderbolts", "answer": "Zeus" },
+          { "value": 800,   "clue": "The goddess of love, born from the sea foam", "answer": "Aphrodite" },
+          { "value": 1200,  "clue": "This hero killed the Minotaur in the labyrinth", "answer": "Theseus" },
+          { "value": 1600,  "clue": "This Titan was punished for stealing fire for humans", "answer": "Prometheus" },
+          { "value": 2000,  "clue": "This messenger god wore winged sandals", "answer": "Hermes" }
+        ]
+      },
+      {
+        "name": "FAMOUS QUOTES",
+        "clues": [
+          { "value": 400,   "clue": "\"Remember the ladies,\" she wrote to her husband in 1776", "answer": "Abigail Adams" },
+          { "value": 800,   "clue": "\"Give me liberty, or give me death!\"", "answer": "Patrick Henry" },
+          { "value": 1200,  "clue": "\"I think, therefore I am\"", "answer": "René Descartes" },
+          { "value": 1600,  "clue": "\"I have not yet begun to fight!\"", "answer": "John Paul Jones" },
+          { "value": 2000,  "clue": "Legend says he shouted \"Eureka!\" in his bathtub", "answer": "Archimedes" }
+        ]
+      },
+      {
+        "name": "COUNTRY ANAGRAMS",
+        "clues": [
+          { "value": 400,   "clue": "Unscramble MAIL to get this African country", "answer": "Mali" },
+          { "value": 800,   "clue": "Unscramble RAIN to get this Asian country", "answer": "Iran" },
+          { "value": 1200,  "clue": "Unscramble PURE to get this South American country", "answer": "Peru" },
+          { "value": 1600,  "clue": "Unscramble MOAN to get this Middle Eastern country", "answer": "Oman" },
+          { "value": 2000,  "clue": "Unscramble SERIAL to get this Middle Eastern country", "answer": "Israel" }
+        ]
+      },
+      {
+        "name": "MEDICINE",
+        "clues": [
+          { "value": 400,   "clue": "The common name for the clavicle", "answer": "Collarbone" },
+          { "value": 800,   "clue": "This British surgeon pioneered antiseptic surgery, and a mouthwash was named after him", "answer": "Joseph Lister" },
+          { "value": 1200,  "clue": "New doctors traditionally take the Hippocratic one of these", "answer": "Oath" },
+          { "value": 1600,  "clue": "This painful buildup of uric acid in the big toe was called \"the disease of kings\"", "answer": "Gout" },
+          { "value": 2000,  "clue": "The medical name for the kneecap", "answer": "Patella" }
+        ]
+      },
+      {
+        "name": "ARCHITECTURE",
+        "clues": [
+          { "value": 400,   "clue": "This Italian city's bell tower has leaned for over 800 years", "answer": "Pisa" },
+          { "value": 800,   "clue": "He designed Fallingwater, a house built over a waterfall", "answer": "Frank Lloyd Wright" },
+          { "value": 1200,  "clue": "Jørn Utzon designed this sail-roofed Australian landmark", "answer": "The Sydney Opera House" },
+          { "value": 1600,  "clue": "The Taj Mahal is in this Indian city", "answer": "Agra" },
+          { "value": 2000,  "clue": "Gustave Eiffel designed the iron skeleton inside this American monument", "answer": "The Statue of Liberty" }
+        ]
+      },
+      {
+        "name": "THE OLYMPICS",
+        "clues": [
+          { "value": 400,   "clue": "This country has won the most Summer Olympic gold medals of all time", "answer": "The United States" },
+          { "value": 800,   "clue": "The ancient Olympics were held in this country", "answer": "Greece" },
+          { "value": 1200,  "clue": "Mark Spitz won this many swimming golds at the 1972 Olympics", "answer": "7" },
+          { "value": 1600,  "clue": "This city hosted the 2008 Summer Olympics", "answer": "Beijing" },
+          { "value": 2000,  "clue": "The first Winter Olympics were held in 1924 in this French Alps town", "answer": "Chamonix" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "WORLD GEOGRAPHY",
+    "clue": "It is the largest country that lies entirely in Europe",
+    "answer": "Ukraine",
+    "seconds": 30
+  }
+}

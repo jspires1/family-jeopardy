@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format (TV-style game)",
+  "categories": [
+    {
+      "name": "ALSO A FISH",
+      "clues": [
+        { "value": 200,   "clue": "A narrow beam of light", "answer": "Ray" },
+        { "value": 400,   "clue": "A long spear carried by medieval foot soldiers", "answer": "Pike" },
+        { "value": 600,   "clue": "To complain constantly about petty things", "answer": "Carp" },
+        { "value": 800,   "clue": "A bird's resting spot on a branch", "answer": "Perch" },
+        { "value": 1000,  "clue": "To struggle clumsily, as in deep water or a bad speech", "answer": "Flounder" }
+      ]
+    },
+    {
+      "name": "AMERICAN LIT",
+      "clues": [
+        { "value": 200,   "clue": "Samuel Clemens wrote under this pen name", "answer": "Mark Twain" },
+        { "value": 400,   "clue": "Atticus Finch defends Tom Robinson in this 1960 novel", "answer": "To Kill a Mockingbird" },
+        { "value": 600,   "clue": "Hester Prynne must wear this scarlet letter on her dress", "answer": "A" },
+        { "value": 800,   "clue": "Ray Bradbury's novel about a \"fireman\" whose job is burning books", "answer": "Fahrenheit 451" },
+        { "value": 1000,  "clue": "In this Poe poem, a bird keeps repeating \"Nevermore\"", "answer": "The Raven" }
+      ]
+    },
+    {
+      "name": "SCIENCE CLASS",
+      "clues": [
+        { "value": 200,   "clue": "Newton's first law is also called the law of this", "answer": "Inertia" },
+        { "value": 400,   "clue": "An adult human skeleton has this many bones", "answer": "206" },
+        { "value": 600,   "clue": "The pH scale runs from 0 up to this number", "answer": "14" },
+        { "value": 800,   "clue": "Charles Richter gave his name to this scale", "answer": "The Richter scale (earthquake magnitude)" },
+        { "value": 1000,  "clue": "This particle in the nucleus has no electric charge", "answer": "Neutron" }
+      ]
+    },
+    {
+      "name": "AT THE OSCARS",
+      "clues": [
+        { "value": 200,   "clue": "This actress has a record 21 acting nominations", "answer": "Meryl Streep" },
+        { "value": 400,   "clue": "In 2002 she became the first Black woman to win Best Actress", "answer": "Halle Berry" },
+        { "value": 600,   "clue": "In 2017 this musical was announced as Best Picture by mistake; \"Moonlight\" actually won", "answer": "La La Land" },
+        { "value": 800,   "clue": "This 1939 Civil War epic was the first color film to win Best Picture", "answer": "Gone with the Wind" },
+        { "value": 1000,  "clue": "He won Best Director for \"Schindler's List\" and \"Saving Private Ryan\"", "answer": "Steven Spielberg" }
+      ]
+    },
+    {
+      "name": "\"B\" IN GEOGRAPHY",
+      "clues": [
+        { "value": 200,   "clue": "The capital of Belgium", "answer": "Brussels" },
+        { "value": 400,   "clue": "Dhaka is the capital of this South Asian nation", "answer": "Bangladesh" },
+        { "value": 600,   "clue": "Turkey lies on the southern shore of this sea", "answer": "The Black Sea" },
+        { "value": 800,   "clue": "This Himalayan kingdom measures \"Gross National Happiness\"", "answer": "Bhutan" },
+        { "value": 1000,  "clue": "This strait separates Asia from North America", "answer": "The Bering Strait" }
+      ]
+    },
+    {
+      "name": "PRESIDENTIAL NICKNAMES",
+      "clues": [
+        { "value": 200,   "clue": "\"Ike\"", "answer": "Dwight D. Eisenhower" },
+        { "value": 400,   "clue": "\"Old Hickory\"", "answer": "Andrew Jackson" },
+        { "value": 600,   "clue": "\"Silent Cal\"", "answer": "Calvin Coolidge" },
+        { "value": 800,   "clue": "\"Dubya\"", "answer": "George W. Bush" },
+        { "value": 1000,  "clue": "\"Old Rough and Ready\"", "answer": "Zachary Taylor" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "OPERA",
+        "clues": [
+          { "value": 400,   "clue": "The saying goes, \"It ain't over till\" she sings", "answer": "The fat lady" },
+          { "value": 800,   "clue": "Bizet's opera about a fiery cigarette girl in Seville", "answer": "Carmen" },
+          { "value": 1200,  "clue": "Verdi's opera about an Ethiopian princess enslaved in ancient Egypt", "answer": "Aida" },
+          { "value": 1600,  "clue": "Mozart's opera about a legendary seducer who gets dragged down to hell", "answer": "Don Giovanni" },
+          { "value": 2000,  "clue": "Wagner's four-opera \"Ring\" cycle is \"The Ring of the\" this", "answer": "Nibelung" }
+        ]
+      },
+      {
+        "name": "BODIES OF WATER",
+        "clues": [
+          { "value": 400,   "clue": "Africa's largest lake, named for a British monarch", "answer": "Lake Victoria" },
+          { "value": 800,   "clue": "The Strait of Hormuz links this gulf to the Arabian Sea", "answer": "The Persian Gulf" },
+          { "value": 1200,  "clue": "Mexico's Yucatán Peninsula separates the Gulf of Mexico from this sea", "answer": "The Caribbean Sea" },
+          { "value": 1600,  "clue": "The world's largest inland body of water, it borders Russia, Iran and Kazakhstan", "answer": "The Caspian Sea" },
+          { "value": 2000,  "clue": "Venice sits on a lagoon off this arm of the Mediterranean", "answer": "The Adriatic Sea" }
+        ]
+      },
+      {
+        "name": "WORD ORIGINS",
+        "clues": [
+          { "value": 400,   "clue": "This word for a crazy person comes from the Latin for \"moon\"", "answer": "Lunatic" },
+          { "value": 800,   "clue": "\"Salary\" may come from the Latin for this seasoning, once given to Roman soldiers", "answer": "Salt" },
+          { "value": 1200,  "clue": "\"Disaster\" literally means a bad one of these, in the astrological sense", "answer": "Star" },
+          { "value": 1600,  "clue": "\"Robot\" comes from a Czech word for this", "answer": "Forced labor" },
+          { "value": 2000,  "clue": "\"Quarantine\" comes from the Italian for this many days", "answer": "40" }
+        ]
+      },
+      {
+        "name": "THE 18TH CENTURY",
+        "clues": [
+          { "value": 400,   "clue": "Thomas Newcomen's 1712 engine, which pumped water out of mines, ran on this", "answer": "Steam" },
+          { "value": 800,   "clue": "Mozart was born in this Austrian city in 1756", "answer": "Salzburg" },
+          { "value": 1200,  "clue": "This French queen went to the guillotine in October 1793", "answer": "Marie Antoinette" },
+          { "value": 1600,  "clue": "The 1707 Acts of Union joined England and this kingdom", "answer": "Scotland" },
+          { "value": 2000,  "clue": "Captain James Cook was killed in 1779 in this island group", "answer": "Hawaii" }
+        ]
+      },
+      {
+        "name": "STARTS & ENDS WITH \"A\"",
+        "clues": [
+          { "value": 400,   "clue": "The continent home to Kenya and Ghana", "answer": "Africa" },
+          { "value": 800,   "clue": "This tiny country sits high in the Pyrenees between France and Spain", "answer": "Andorra" },
+          { "value": 1200,  "clue": "The coldest, windiest continent", "answer": "Antarctica" },
+          { "value": 1600,  "clue": "This flowering shrub is related to the rhododendron", "answer": "Azalea" },
+          { "value": 2000,  "clue": "The first letter of the Greek alphabet", "answer": "Alpha" }
+        ]
+      },
+      {
+        "name": "THE BIBLE",
+        "clues": [
+          { "value": 400,   "clue": "He built an ark to survive the flood", "answer": "Noah" },
+          { "value": 800,   "clue": "This shepherd boy killed Goliath with a sling", "answer": "David" },
+          { "value": 1200,  "clue": "The first book of the New Testament", "answer": "Matthew" },
+          { "value": 1600,  "clue": "A great fish swallowed this prophet", "answer": "Jonah" },
+          { "value": 2000,  "clue": "Esau sold his birthright to this twin brother for a bowl of stew", "answer": "Jacob" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "STATE FLAGS",
+    "clue": "It's the only U.S. state whose flag is not a rectangle",
+    "answer": "Ohio",
+    "seconds": 30
+  }
+}

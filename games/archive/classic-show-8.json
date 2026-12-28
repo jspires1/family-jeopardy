@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 8",
+  "categories": [
+    {
+      "name": "ALSO A CARD GAME",
+      "clues": [
+        { "value": 200,   "clue": "Armed conflict between nations", "answer": "War" },
+        { "value": 400,   "clue": "The organs that pump blood", "answer": "Hearts" },
+        { "value": 600,   "clue": "To break with a sudden, sharp crack", "answer": "Snap" },
+        { "value": 800,   "clue": "An old-fashioned term for an unmarried older woman", "answer": "Old maid" },
+        { "value": 1000,  "clue": "A single gemstone set by itself in a ring", "answer": "Solitaire" }
+      ]
+    },
+    {
+      "name": "EUROPEAN LIT",
+      "clues": [
+        { "value": 200,   "clue": "He wrote \"War and Peace\"", "answer": "Leo Tolstoy" },
+        { "value": 400,   "clue": "He wrote \"The Hunchback of Notre-Dame\"", "answer": "Victor Hugo" },
+        { "value": 600,   "clue": "In his story \"The Metamorphosis,\" a man wakes up as a giant insect", "answer": "Franz Kafka" },
+        { "value": 800,   "clue": "This Italian poet wrote \"The Divine Comedy\"", "answer": "Dante (Alighieri)" },
+        { "value": 1000,  "clue": "This German poet wrote \"Faust\"", "answer": "Johann Wolfgang von Goethe" }
+      ]
+    },
+    {
+      "name": "EARTH SCIENCE",
+      "clues": [
+        { "value": 200,   "clue": "Molten rock beneath the Earth's surface", "answer": "Magma" },
+        { "value": 400,   "clue": "Sandstone and limestone are this type of rock", "answer": "Sedimentary" },
+        { "value": 600,   "clue": "This scale rates mineral hardness from 1 (talc) to 10", "answer": "The Mohs scale" },
+        { "value": 800,   "clue": "Weather happens in this lowest layer of the atmosphere", "answer": "The troposphere" },
+        { "value": 1000,  "clue": "This German scientist proposed \"continental drift\" in 1912", "answer": "Alfred Wegener" }
+      ]
+    },
+    {
+      "name": "HOLLYWOOD'S GOLDEN AGE",
+      "clues": [
+        { "value": 200,   "clue": "Fred Astaire danced with her in 10 films", "answer": "Ginger Rogers" },
+        { "value": 400,   "clue": "He played the \"Little Tramp\"", "answer": "Charlie Chaplin" },
+        { "value": 600,   "clue": "He played Rhett Butler", "answer": "Clark Gable" },
+        { "value": 800,   "clue": "Bette Davis warned, \"Fasten your seatbelts,\" in this 1950 Best Picture winner", "answer": "All About Eve" },
+        { "value": 1000,  "clue": "This child star sang \"On the Good Ship Lollipop\"", "answer": "Shirley Temple" }
+      ]
+    },
+    {
+      "name": "\"P\" IN GEOGRAPHY",
+      "clues": [
+        { "value": 200,   "clue": "Islamabad is the capital of this country", "answer": "Pakistan" },
+        { "value": 400,   "clue": "Asunción is the capital of this landlocked country", "answer": "Paraguay" },
+        { "value": 600,   "clue": "Manila is the capital of this island nation", "answer": "The Philippines" },
+        { "value": 800,   "clue": "The capital of the Czech Republic", "answer": "Prague" },
+        { "value": 1000,  "clue": "Port Moresby is the capital of this Pacific nation", "answer": "Papua New Guinea" }
+      ]
+    },
+    {
+      "name": "BIRTHSTONES",
+      "clues": [
+        { "value": 200,   "clue": "The diamond is this month's birthstone", "answer": "April" },
+        { "value": 400,   "clue": "July's red birthstone", "answer": "Ruby" },
+        { "value": 600,   "clue": "August's olive-green birthstone", "answer": "Peridot" },
+        { "value": 800,   "clue": "September's blue birthstone", "answer": "Sapphire" },
+        { "value": 1000,  "clue": "October's shimmering birthstone", "answer": "Opal" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "JAZZ",
+        "clues": [
+          { "value": 400,   "clue": "This singer was nicknamed \"Lady Day\"", "answer": "Billie Holiday" },
+          { "value": 800,   "clue": "The \"First Lady of Song\" was famous for her scat singing", "answer": "Ella Fitzgerald" },
+          { "value": 1200,  "clue": "This trumpeter's \"Kind of Blue\" is the best-selling jazz album ever", "answer": "Miles Davis" },
+          { "value": 1600,  "clue": "This saxophonist was nicknamed \"Bird\"", "answer": "Charlie Parker" },
+          { "value": 2000,  "clue": "His quartet's \"Take Five\" was a hit in 5/4 time", "answer": "Dave Brubeck" }
+        ]
+      },
+      {
+        "name": "VOLCANOES",
+        "clues": [
+          { "value": 400,   "clue": "This volcano buried Pompeii in A.D. 79", "answer": "Vesuvius" },
+          { "value": 800,   "clue": "This Washington volcano blew its top in 1980", "answer": "Mount St. Helens" },
+          { "value": 1200,  "clue": "Its 1883 eruption in Indonesia was heard 3,000 miles away", "answer": "Krakatoa" },
+          { "value": 1600,  "clue": "This Hawaiian volcano is one of the most active on Earth", "answer": "Kilauea" },
+          { "value": 2000,  "clue": "The largest volcano in the solar system is on Mars", "answer": "Olympus Mons" }
+        ]
+      },
+      {
+        "name": "WORDS FROM NAMES",
+        "clues": [
+          { "value": 400,   "clue": "This lunch item is named for an 18th-century English earl", "answer": "Sandwich" },
+          { "value": 800,   "clue": "This button-up sweater is named for a British earl", "answer": "Cardigan" },
+          { "value": 1200,  "clue": "Irish tenants shunned land agent Charles ___, giving us a word for a protest", "answer": "Boycott" },
+          { "value": 1600,  "clue": "Belgian Adolphe ___ invented a horn and named it after himself", "answer": "Sax" },
+          { "value": 2000,  "clue": "This tight one-piece is named for a French trapeze artist", "answer": "Leotard" }
+        ]
+      },
+      {
+        "name": "THE 16TH CENTURY",
+        "clues": [
+          { "value": 400,   "clue": "In 1517, Martin Luther posted 95 of these", "answer": "Theses" },
+          { "value": 800,   "clue": "England's \"Virgin Queen\"", "answer": "Elizabeth I" },
+          { "value": 1200,  "clue": "England defeated this Spanish fleet in 1588", "answer": "The Spanish Armada" },
+          { "value": 1600,  "clue": "This conquistador conquered the Aztecs", "answer": "Hernán Cortés" },
+          { "value": 2000,  "clue": "This Ottoman sultan was known as \"the Magnificent\"", "answer": "Suleiman" }
+        ]
+      },
+      {
+        "name": "DOUBLE \"Z\"",
+        "clues": [
+          { "value": 400,   "clue": "This Italian dish is usually sold by the slice", "answer": "Pizza" },
+          { "value": 800,   "clue": "The sound a bee makes", "answer": "Buzz" },
+          { "value": 1200,  "clue": "A brain teaser, like a crossword", "answer": "Puzzle" },
+          { "value": 1600,  "clue": "The sound of soda bubbles", "answer": "Fizz" },
+          { "value": 2000,  "clue": "This big brown bear lives in the Rockies", "answer": "Grizzly bear" }
+        ]
+      },
+      {
+        "name": "THE U.S. SENATE",
+        "clues": [
+          { "value": 400,   "clue": "Each state has this many senators", "answer": "2" },
+          { "value": 800,   "clue": "The vice president is officially this", "answer": "President of the Senate" },
+          { "value": 1200,  "clue": "There are this many U.S. senators", "answer": "100" },
+          { "value": 1600,  "clue": "This tactic delays a vote with endless debate", "answer": "Filibuster" },
+          { "value": 2000,  "clue": "The Senate approves treaties by this fraction of its members", "answer": "Two-thirds" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "EXPLORERS",
+    "clue": "Two continents are named after this Italian explorer",
+    "answer": "Amerigo Vespucci",
+    "seconds": 30
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "title": "Jeopardy! Game 2",
+  "categories": [
+    {
+      "name": "State Capitals",
+      "clues": [
+        { "value": 200,  "clue": "The capital of Texas", "answer": "Austin" },
+        { "value": 400,  "clue": "The capital of Florida", "answer": "Tallahassee" },
+        { "value": 600,  "clue": "The capital of Nevada", "answer": "Carson City" },
+        { "value": 800,  "clue": "The capital of South Dakota", "answer": "Pierre" },
+        { "value": 1000, "clue": "This state capital can only be reached by air or sea, not by road", "answer": "Juneau" }
+      ]
+    },
+    {
+      "name": "Inventors",
+      "clues": [
+        { "value": 200,  "clue": "He invented the cotton gin in 1793", "answer": "Eli Whitney" },
+        { "value": 400,  "clue": "He made the first telephone call in 1876", "answer": "Alexander Graham Bell" },
+        { "value": 600,  "clue": "His moving assembly line made the Model T affordable", "answer": "Henry Ford" },
+        { "value": 800,  "clue": "The inventor of dynamite left his fortune to fund these annual prizes", "answer": "Alfred Nobel" },
+        { "value": 1000, "clue": "Edison's rival, he championed alternating current", "answer": "Nikola Tesla" }
+      ]
+    },
+    {
+      "name": "Homophones",
+      "clues": [
+        { "value": 200,  "clue": "Sounds the same: a grizzly, or naked", "answer": "Bear / bare" },
+        { "value": 400,  "clue": "Sounds the same: a fruit, or two of a kind", "answer": "Pear / pair" },
+        { "value": 600,  "clue": "Sounds the same: a king's rule, or water from the sky", "answer": "Reign / rain" },
+        { "value": 800,  "clue": "Sounds the same: a female deer, or what bread starts as", "answer": "Doe / dough" },
+        { "value": 1000, "clue": "Sounds the same: breakfast flakes, or a story told in episodes", "answer": "Cereal / serial" }
+      ]
+    },
+    {
+      "name": "Ocean Life",
+      "clues": [
+        { "value": 200,  "clue": "The largest animal that has ever lived", "answer": "The blue whale" },
+        { "value": 400,  "clue": "In this species, the father carries the babies in a pouch", "answer": "Seahorse" },
+        { "value": 600,  "clue": "Despite its name, this gentle giant is the largest fish in the sea", "answer": "Whale shark" },
+        { "value": 800,  "clue": "This deep-sea fish lures its prey with a glowing growth on its head", "answer": "Anglerfish" },
+        { "value": 1000, "clue": "This sea creature has no brain, no heart, and is 95% water", "answer": "Jellyfish (sea jelly)" }
+      ]
+    },
+    {
+      "name": "TV Time",
+      "clues": [
+        { "value": 200,  "clue": "Chemistry teacher Walter White turns criminal on this show", "answer": "Breaking Bad" },
+        { "value": 400,  "clue": "The Roy family fights over a media empire on this HBO drama", "answer": "Succession" },
+        { "value": 600,  "clue": "\"We were on a break!\" was a running argument on this sitcom", "answer": "Friends" },
+        { "value": 800,  "clue": "Homer, Marge, Bart, Lisa and Maggie live in Springfield on this show", "answer": "The Simpsons" },
+        { "value": 1000, "clue": "Ad man Don Draper was the star of this '60s-set drama", "answer": "Mad Men" }
+      ]
+    },
+    {
+      "name": "Football",
+      "clues": [
+        { "value": 200,  "clue": "Fans of this team wear foam \"cheesehead\" hats", "answer": "Green Bay Packers" },
+        { "value": 400,  "clue": "A safety is worth this many points", "answer": "Two" },
+        { "value": 600,  "clue": "Tom Brady won his seventh Super Bowl with this team", "answer": "Tampa Bay Buccaneers" },
+        { "value": 800,  "clue": "This Steelers running back made the \"Immaculate Reception\" in 1972", "answer": "Franco Harris" },
+        { "value": 1000, "clue": "This team is the only one to have a perfect season, including the Super Bowl", "answer": "Miami Dolphins" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Mythology",
+        "clues": [
+          { "value": 400,  "clue": "The Greek god of the sea", "answer": "Poseidon" },
+          { "value": 800,  "clue": "This Norse god's hammer is named Mjölnir", "answer": "Thor" },
+          { "value": 1200, "clue": "The only weak spot on this Greek hero was his heel", "answer": "Achilles" },
+          { "value": 1600, "clue": "Looking at this Gorgon turned you to stone", "answer": "Medusa" },
+          { "value": 2000, "clue": "The ferryman who carried the dead across the River Styx", "answer": "Charon" }
+        ]
+      },
+      {
+        "name": "Name the Artist",
+        "clues": [
+          { "value": 400,  "image": "art-mona-lisa.jpg", "clue": "Name the artist who painted this", "answer": "Leonardo da Vinci" },
+          { "value": 800,  "image": "art-starry-night.jpg", "clue": "Name the artist who painted this", "answer": "Vincent van Gogh" },
+          { "value": 1200, "image": "art-creation-of-adam.jpg", "clue": "This scene is painted on the ceiling of the Sistine Chapel. Name the artist", "answer": "Michelangelo" },
+          { "value": 1600, "image": "art-the-scream.jpg", "clue": "Name the Norwegian artist who painted this", "answer": "Edvard Munch" },
+          { "value": 2000, "image": "art-pearl-earring.jpg", "clue": "Name the Dutch artist who painted this \"Girl with a Pearl Earring\"", "answer": "Johannes Vermeer" }
+        ]
+      },
+      {
+        "name": "Food & Drink",
+        "clues": [
+          { "value": 400,  "clue": "Guacamole is mostly made from this", "answer": "Avocado" },
+          { "value": 800,  "clue": "This bright yellow spice gives curry its golden color", "answer": "Turmeric" },
+          { "value": 1200, "clue": "This flat pasta's name means \"little tongues\" in Italian", "answer": "Linguine" },
+          { "value": 1600, "clue": "These Italian cookies' name means \"twice cooked\"", "answer": "Biscotti" },
+          { "value": 2000, "clue": "This powdered Japanese green tea is whisked, not steeped", "answer": "Matcha" }
+        ]
+      },
+      {
+        "name": "Before & After",
+        "clues": [
+          { "value": 400,  "clue": "The Iliad poet who lives in Springfield and loves donuts", "answer": "Homer Simpson" },
+          { "value": 800,  "clue": "A classic American dessert that's an unrealistic dream", "answer": "Apple pie in the sky" },
+          { "value": 1200, "clue": "The \"Top Gun\" star who takes a vacation at sea", "answer": "Tom Cruise ship" },
+          { "value": 1600, "clue": "A Seattle grunge band's informal practice", "answer": "Pearl Jam session" },
+          { "value": 2000, "clue": "A Beatles album that also outruns Wile E. Coyote", "answer": "Abbey Road Runner" }
+        ]
+      },
+      {
+        "name": "Broadway",
+        "clues": [
+          { "value": 400,  "clue": "This hip-hop musical is about the first U.S. Treasury Secretary", "answer": "Hamilton" },
+          { "value": 800,  "clue": "He composed \"The Phantom of the Opera\" and \"Cats\"", "answer": "Andrew Lloyd Webber" },
+          { "value": 1200, "clue": "Jean Valjean, prisoner 24601, is the hero of this musical", "answer": "Les Misérables" },
+          { "value": 1600, "clue": "The musical \"Rent\" is based on this Puccini opera", "answer": "La Bohème" },
+          { "value": 2000, "clue": "Sondheim's \"demon barber of Fleet Street\"", "answer": "Sweeney Todd" }
+        ]
+      },
+      {
+        "name": "Hockey",
+        "clues": [
+          { "value": 400,  "clue": "He was nicknamed \"The Great One\"", "answer": "Wayne Gretzky" },
+          { "value": 800,  "clue": "Scoring three goals in one game", "answer": "A hat trick" },
+          { "value": 1200, "clue": "The U.S. team's 1980 Olympic upset of the Soviet Union", "answer": "The Miracle on Ice" },
+          { "value": 1600, "clue": "This team has won the most Stanley Cups", "answer": "Montreal Canadiens" },
+          { "value": 2000, "clue": "Bobby Orr's famous flying goal won the 1970 Stanley Cup for this team", "answer": "Boston Bruins" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "World Capitals",
+    "clue": "This capital's name means \"good airs\" in Spanish",
+    "answer": "Buenos Aires",
+    "seconds": 30
+  }
+}
