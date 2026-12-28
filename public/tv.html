@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Jeopardy – TV</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/style.css">
+<style>
+  body { display:flex; flex-direction:column; padding:1.2vh 1.2vw; gap:1.2vh; overflow:hidden; cursor:none; }
+  body.needclick { cursor:pointer; }
+  h1 { margin:0; text-align:center; font-size:3.4vh; color:var(--gold); letter-spacing:4px; text-transform:uppercase; }
+  h1 .ctl { color:#fff; margin-left:2vw; }
+  #board { flex:1; grid-template-rows:auto repeat(var(--rows),1fr); min-height:0; }
+  .cat { font-size:2.4vh; } .cell { font-size:7vh; }
+  #scores { display:flex; gap:1vw; justify-content:center; flex-wrap:wrap; }
+  .score { position:relative; } .score .n { font-size:2.4vh; } .score .v { font-size:4vh; }
+  .score.ctl { border-color:#fff; }
+  .score .pk { position:absolute; top:-1.4vh; left:50%; transform:translateX(-50%); background:#fff; color:#000; font-size:1.5vh; font-weight:900; padding:0 1vh; border-radius:1vh; white-space:nowrap; letter-spacing:1px; }
+  #overlay { position:fixed; inset:0; background:#0a1aa8; display:none; flex-direction:column; align-items:center; justify-content:center; padding:6vh 8vw 14vh; text-align:center; }
+  #overlay.show { display:flex; }
+  #oc { color:var(--gold); font-size:3.4vh; font-weight:800; text-transform:uppercase; letter-spacing:3px; }
+  #clue { font-size:7vh; font-weight:700; line-height:1.2; margin:3vh 0; text-shadow:3px 3px 0 #000; text-transform:uppercase; }
+  #clue .cimg { display:block; margin:0 auto 2.5vh; max-height:48vh; max-width:72vw; border-radius:12px; box-shadow:0 1vh 4vh rgba(0,0,0,.5); background:#fff; }
+  #clue.withimg { font-size:4.6vh; margin:1.5vh 0; }
+  #answer { font-size:6vh; color:var(--gold); font-weight:900; }
+  #status { position:absolute; bottom:0; left:0; right:0; padding:2.2vh; font-size:4vh; font-weight:900; letter-spacing:3px; text-transform:uppercase; }
+  #status.wait { background:#222a9e; color:#aab; } #status.open { background:var(--green); } #status.buzz { background:var(--gold); color:#000; }
+  #status.rev { background:#222a9e; }
+  .ddbig { display:inline-block; font-size:16vh; font-weight:900; color:var(--gold); line-height:1; text-shadow:6px 6px 0 #000; animation:ddpop .6s ease-out; }
+  @keyframes ddpop { from { transform:scale(.2) rotate(-12deg); opacity:0; } to { transform:none; opacity:1; } }
+  .spot { text-transform:none; animation:ddpop .4s ease-out; }
+  .spot .sn { color:var(--gold); font-size:6vh; font-weight:900; letter-spacing:2px; }
+  .spot .sa { font-size:9vh; font-weight:900; margin:3vh 0; }
+  .spot .sr { font-size:7vh; font-weight:900; animation:ddpop .4s ease-out; } .spot .sr.ok { color:#7dffa8; } .spot .sr.no { color:#ff8a80; }
+  .spot .sw { font-size:5vh; font-weight:800; margin-top:1.5vh; }
+  /* join screen: everything kept well inside the edges so TVs that crop (overscan) don't cut it off */
+  #join { position:fixed; inset:0; background:#050a5c; display:none; align-items:center; justify-content:center; gap:6vw; padding:8vh 8vw; z-index:10; }
+  #join.show { display:flex; }
+  #join .qrbox { display:flex; flex-direction:column; align-items:center; gap:2vh; }
+  #join img { width:52vh; max-width:40vw; border-radius:16px; background:#fff; padding:1.5vh; }
+  #join .u { font-size:4.2vh; color:var(--gold); font-weight:800; }
+  #join .side { max-width:38vw; text-align:center; }
+  #jp { display:flex; flex-wrap:wrap; gap:1.2vh; justify-content:center; margin-top:3vh; }
+  #jp span { background:#1530e0; border-radius:3vh; padding:1vh 2.2vh; font-size:3vh; font-weight:700; animation:ddpop .4s ease-out; }
+  #over { color:var(--gold); font-size:8vh; font-weight:900; text-align:center; }
+  #splash { position:fixed; inset:0; background:#0a1aa8; display:none; align-items:center; justify-content:center; text-align:center; z-index:15; }
+  #splash.show { display:flex; }
+  /* board intro: the $ values pop in at random, then each category is revealed one at a time */
+  @keyframes fillin { from { opacity:0; transform:scale(.5); } to { opacity:1; transform:none; } }
+  @keyframes catin { 0% { opacity:0; transform:scale(.3); } 70% { opacity:1; transform:scale(1.15); } 100% { opacity:1; transform:none; } }
+  .cat .cn { display:inline-block; }
+  #snd { position:fixed; left:8vw; bottom:8vh; z-index:30; background:var(--gold); color:#000; font-weight:900; font-size:2.6vh; padding:1.4vh 2.4vh; border-radius:1.4vh; box-shadow:0 0 0 .6vh rgba(0,0,0,.3); }
+</style></head><body class="needclick">
+<h1 id="title"></h1>
+<div id="board" class="board"></div>
+<div id="scores"></div>
+<div id="overlay"><div id="oc"></div><div id="clue"></div><div id="answer"></div><div id="status"></div></div>
+<div id="join">
+  <div class="qrbox"><img id="qr" src="/qr.svg" alt=""><div style="font-size:3vh">Scan to join, or open</div><div class="u" id="ju"></div>
+    <div id="jsetup" style="font-size:2.4vh;opacity:.85;max-width:44vw;text-align:center"></div></div>
+  <div class="side"><div id="jt" style="font-size:7vh;font-weight:900;color:var(--gold);line-height:1.1"></div>
+    <div id="jc" style="font-size:3.4vh;margin-top:3vh;opacity:.85"></div><div id="jp"></div></div>
+</div>
+<div id="splash"><span class="ddbig" id="splashT"></span></div>
+<div id="snd">🔇 Click this window once to turn on sound</div>
+<script src="/common.js"></script>
+<script src="/sounds.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+let S = null, deadline = null, lastFx = null;
+const st = (cls, txt) => { $('status').className = cls; $('status').textContent = txt; };
+// clue area: optional picture + text. Only re-rendered when it changes, so animations don't replay.
+function setClue(html, img) {
+  const h = (img ? `<img class="cimg" src="${esc(img)}" alt="">` : '') + html;
+  const el = $('clue'); el.classList.toggle('withimg', !!img);
+  if (el.dataset.h !== h) { el.innerHTML = h; el.dataset.h = h; }
+}
+
+// Sound needs one click on this window (browser rule). The host screen shows whether it's on.
+const api = connect({ t: 'hello', role: 'tv' }, render, ok => ok && Sounds.ready && api.send({ t: 'tvSound', on: true }));
+let soundShown = null;
+function soundCheck() { // keep the "click to turn on sound" banner and the host's sound light honest
+  const ok = Sounds.ready;
+  if (ok === soundShown) return; soundShown = ok;
+  $('snd').style.display = ok ? 'none' : ''; document.body.classList.toggle('needclick', !ok);
+  api.send({ t: 'tvSound', on: ok });
+}
+addEventListener('pointerdown', () => Sounds.init().then(ok => { soundCheck(); if (ok) Sounds.play('open'); }));
+addEventListener('keydown', () => Sounds.init().then(soundCheck));
+// If the browser pauses the audio (tab in the background, speakers or casting changed), try to resume it
+setInterval(() => { const c = Sounds.ctx; if (c && c.state !== 'running') c.resume().catch(() => {}); soundCheck(); }, 1000);
+
+function splash(text) {
+  $('splashT').innerHTML = text; $('splash').classList.add('show');
+  $('splashT').style.animation = 'none'; void $('splashT').offsetWidth; $('splashT').style.animation = '';
+  clearTimeout(splash.t); splash.t = setTimeout(() => $('splash').classList.remove('show'), 2800);
+}
+
+let intro = null, introTimers = [], joinWasShown = true, lastRound = null;
+function stopIntro() { introTimers.forEach(clearTimeout); introTimers = []; intro = null; }
+function startIntro(s, wait) {
+  stopIntro();
+  const n = s.cats.length, rows = Math.max(0, ...s.cats.map(c => c.cells.length));
+  const order = [...Array(n * rows).keys()].sort(() => Math.random() - 0.5);
+  const cell = []; order.forEach((idx, k) => { cell[idx] = wait + k * (1.5 / Math.max(1, order.length)); });
+  const cat = s.cats.map((_, i) => wait + 2.1 + i * 0.9);
+  intro = { cell, cat };
+  const at = (sec, fn) => introTimers.push(setTimeout(fn, sec * 1000));
+  at(wait, () => Sounds.play('fill'));
+  cat.forEach(d => at(d, () => Sounds.play('cat')));
+  at(cat[cat.length - 1] + 0.8, () => { intro = null; introTimers = []; S && render(S); });
+}
+
+function render(s) {
+  S = s;
+  // sound effects: play each new event once (skip whatever was last before this page loaded)
+  if (lastFx === null) lastFx = s.fx.n;
+  else if (s.fx.n !== lastFx) {
+    lastFx = s.fx.n;
+    if (s.fx.type === 'think' && s.fj) Sounds.play('think', Math.max(1, (s.fj.ends - s.fj.now) / 1000));
+    else Sounds.play(s.fx.type);
+    if (s.fx.type === 'round') splash('Double<br>Jeopardy!');
+  }
+
+  const ctl = s.ents.find(e => e.key === s.control);
+  $('title').innerHTML = esc(s.title || '') + (s.rounds > 1 ? ' · ' + esc(s.roundName) : '') +
+    (ctl && s.phase === 'board' && !s.over ? `<span class="ctl">🎯 ${esc(ctl.name)} picks next</span>` : '');
+  const joinShown = s.showJoin || !s.ents.length;
+  $('join').classList.toggle('show', joinShown);
+  // Board intro when a fresh board is first shown: after the join screen goes away, or after the Double Jeopardy splash
+  const fresh = s.phase === 'board' && !s.cur && !s.fj && !s.over && s.cats.every(c => c.cells.every(x => !x.used));
+  if (fresh && lastRound !== null && s.round !== lastRound) startIntro(s, 2.9);
+  else if (fresh && joinWasShown && !joinShown) startIntro(s, 0.3);
+  else if (!fresh && intro) stopIntro();
+  joinWasShown = joinShown; lastRound = s.round;
+  $('jt').textContent = s.title || 'Jeopardy!'; $('ju').textContent = s.joinUrl;
+  const qrSrc = '/qr.svg?u=' + encodeURIComponent(s.joinUrl); if ($('qr').getAttribute('src') !== qrSrc) $('qr').src = qrSrc;
+  $('jsetup').innerHTML = s.auto.on && s.auto.secureUrl ? `🎤 ${esc(s.auto.host)} is hosting tonight: answer out loud on your phone.<br>If your phone shows a "not private" warning, tap through it, or skip it for good with the one-time setup: <b>${esc(s.auto.setupUrl)}</b>` : '';
+  speakNew(s);
+  $('jc').textContent = s.ents.length ? `${s.ents.length} ${s.ents.length === 1 ? 'player/team' : 'players & teams'} ready:` : 'Waiting for players…';
+  const jp = s.ents.map(e => `<span>${esc(e.name)}</span>`).join('');
+  if ($('jp').dataset.h !== jp) { $('jp').innerHTML = jp; $('jp').dataset.h = jp; }
+
+  // board
+  const rows = Math.max(0, ...s.cats.map(c => c.cells.length));
+  const b = $('board'); b.style.setProperty('--rows', rows);
+  b.style.gridTemplateColumns = `repeat(${s.cats.length},1fr)`;
+  if (s.over || s.finalNext || s.doubleNext) {
+    const top = [...s.ents].sort((a, b) => b.score - a.score)[0];
+    b.style.display = 'block'; b.dataset.h = '';
+    b.innerHTML = s.doubleNext ? `<div id="over" style="margin-top:20vh">DOUBLE JEOPARDY<br>IS NEXT!</div>`
+      : s.finalNext ? `<div id="over" style="margin-top:20vh">FINAL JEOPARDY<br>IS NEXT!</div>`
+      : `<div id="over" style="margin-top:20vh">GAME OVER<br>${top ? '🏆 ' + esc(top.name) + ' wins with ' + money(top.score) + '!' : ''}</div>`;
+  } else {
+    b.style.display = 'grid';
+    const anim = (name, len, d) => intro ? ` style="animation:${name} ${len}s ${d.toFixed(2)}s both"` : '';
+    const h = s.cats.map((c, ci) => `<div class="cat"><span class="cn"${anim('catin', 0.6, intro ? intro.cat[ci] : 0)}>${esc(c.name)}</span></div>`).join('') +
+      Array.from({ length: rows }, (_, r) => s.cats.map((c, ci) => { const x = c.cells[r]; return x ? `<div class="cell ${x.used ? 'used' : ''}"${anim('fillin', 0.3, intro ? intro.cell[r * s.cats.length + ci] : 0)}>${x.used ? '' : '$' + x.v}</div>` : '<div></div>'; }).join('')).join('');
+    if (b.dataset.h !== h) { b.innerHTML = h; b.dataset.h = h; } // only rebuild on change, so the intro isn't restarted
+  }
+
+  // scores
+  $('scores').innerHTML = s.ents.map(e => `<div class="score ${e.score < 0 ? 'neg' : ''} ${s.buzz === e.key ? 'buzzed' : ''} ${s.locked.includes(e.key) ? 'locked' : ''} ${e.key === s.control ? 'ctl' : ''}">
+    ${e.key === s.control && !s.fj ? '<div class="pk">🎯 PICKS NEXT</div>' : ''}
+    <div class="n">${esc(e.name)}</div><div class="v">${money(e.score)}</div></div>`).join('');
+
+  const ov = $('overlay');
+  // ---- Final Jeopardy ----
+  if (s.fj && s.phase !== 'final') {
+    ov.classList.add('show');
+    $('oc').textContent = 'Final Jeopardy';
+    $('answer').textContent = s.fj.answer ? 'Correct response: ' + s.fj.answer : '';
+    deadline = s.fj.ends ? Date.now() + (s.fj.ends - s.fj.now) : null;
+    if (s.phase === 'fj-cat') {
+      setClue(`<span class="ddbig" style="font-size:10vh">${esc(s.fj.cat)}</span>`);
+      st('wait', `Make your wager on your phone · ${s.fj.wagered.length} of ${s.ents.length} in`);
+    } else if (s.phase === 'fj-clue') {
+      setClue(esc(s.fj.clue), s.fj.image); tick();
+    } else {
+      // one player in the spotlight: their answer first, then (once judged) right/wrong, wager and new score
+      const p = s.fj.spot;
+      if (!p) setClue('<span class="ddbig" style="font-size:9vh">Let’s see<br>your answers…</span>');
+      else setClue(`<div class="spot"><div class="sn">${esc(p.name)}</div>
+          <div class="sa">${p.answer ? '“' + esc(p.answer) + '”' : '(no answer)'}</div>
+          ${p.judged ? `<div class="sr ${p.correct ? 'ok' : 'no'}">${p.correct ? '✓ Correct!' : '✗ Sorry'}</div>
+            <div class="sw">Wagered ${money(p.wager)} → now ${money(p.score)}</div>` : ''}</div>`);
+      st('rev', '');
+    }
+    return;
+  }
+  // ---- regular clue ----
+  const inClue = s.cur && s.phase !== 'board';
+  ov.classList.toggle('show', !!inClue);
+  if (!inClue) return;
+  $('oc').textContent = s.dd ? `${s.cur.cat} · Daily Double` : `${s.cur.cat} · $${s.cur.value}`;
+  if (s.phase === 'dd' || s.phase === 'ddwager') setClue('<span class="ddbig">Daily<br>Double!</span>');
+  else setClue(esc(s.cur.clue), s.cur.image);
+  $('answer').textContent = s.answer ? s.answer : '';
+  const e = s.ents.find(x => x.key === s.buzz);
+  const who = e && e.team ? `${e.name} — ${s.buzzName}` : s.buzzName;
+  if (s.phase === 'dd') st('wait', 'Who gets the Daily Double?');
+  else if (s.phase === 'ddwager') st('buzz', `${s.buzzName} is making a wager…`);
+  else if (s.phase === 'clue') st('wait', 'Listen to the clue…');
+  else if (s.phase === 'open') st('open', 'Buzzers open!');
+  else if (s.phase === 'answering' && s.wager !== null) st('buzz', `${s.buzzName} wagered ${money(s.wager)}${s.auto.on && !s.auto.reading ? ' · 🎤 answer now' : ''}`);
+  else if (s.phase === 'answering') st('buzz', s.auto.on ? `🎤 ${who}${s.auto.clarify !== null ? ': be more specific!' : ''}` : who);
+  else if (s.phase === 'judging' && s.auto.judging) {
+    const j = s.auto.judging;
+    $('answer').innerHTML = `<span style="color:#fff">“${esc(j.heard || '…')}”</span> <span style="color:${j.verdict === 'yes' ? '#7dffa8' : '#ff8a80'}">${j.verdict === 'yes' ? '✓ Correct' : '✗ Wrong'}</span>`;
+    st('buzz', j.flipped === 'kept' ? 'The call stands' : j.flipped ? (j.challenge ? 'Challenge accepted!' : 'Overruled by the players!')
+      : j.challenge ? `${j.name} is challenging! Vote on your phones · ✓ ${j.votes} · ✗ ${j.no} (need ${j.need})`
+      : j.verdict === 'no' ? `${j.name}: tap Challenge if you were right · others can Overrule` : `Disagree? Tap Overrule on your phone · ${j.votes} of ${j.need}`);
+  }
+  else st('rev', '');
+}
+
+// ---- auto-host voice: read out what the server says, in order, and report when a clue has been read
+let saidN = null, voice = null;
+function pickVoice() {
+  const vs = speechSynthesis.getVoices().filter(v => /^en[-_]/i.test(v.lang));
+  const pref = [/Andrew|Guy|Christopher|Eric|Brian/i, /Google US English/i, /David|Mark/i, /Daniel|Google UK English Male/i, /en-US/i];
+  for (const re of pref) { const v = vs.find(x => re.test(x.name) || re.test(x.lang)); if (v) return v; }
+  return vs[0] || null;
+}
+if (window.speechSynthesis) speechSynthesis.onvoiceschanged = () => { voice = pickVoice(); };
+function speakNew(s) {
+  const list = (s.auto && s.auto.says) || [];
+  if (saidN === null) { saidN = list.length ? list[list.length - 1].n : 0; return; } // don't replay old lines when this page loads
+  for (const x of list) if (x.n > saidN) { saidN = x.n; if (s.auto.on) speak(x); }
+}
+// Lines play one after another. Each is fetched from the server as natural speech (Kokoro, made on the
+// host computer) as soon as it's announced; if that fails or is slow, the browser's built-in voice reads it.
+const voiceQ = []; let playing = null;
+function speak(x) {
+  if (!Sounds.ready) { if (x.kind) api.send({ t: 'spoken', n: x.n }); return; } // no sound yet: don't hold the game up
+  if (x.kind === 'clue' || x.kind === 'fj') { voiceQ.length = 0; if (playing) playing.stop(); } // a new clue: drop anything stale
+  const it = { x, url: S.auto.voiceOk ? fetchVoice(x.n) : Promise.resolve(null) };
+  voiceQ.push(it); nextVoice();
+}
+function fetchVoice(n) {
+  const c = new AbortController(); setTimeout(() => c.abort(), 32000); // wait for the chosen voice rather than switch to the robotic one
+  return fetch('/tts?n=' + n, { signal: c.signal }).then(r => (r.ok ? r.arrayBuffer() : null)).catch(() => null);
+}
+async function nextVoice() {
+  if (playing || !voiceQ.length) return;
+  const it = playing = voiceQ.shift();
+  let ended = false;
+  const done = () => { if (ended) return; ended = true; if (playing === it) playing = null; if (it.x.kind && !it.stopped) api.send({ t: 'spoken', n: it.x.n }); nextVoice(); };
+  it.stop = () => { it.stopped = true; try { it.a && it.a.stop(); } catch {} try { speechSynthesis.cancel(); } catch {} done(); };
+  const bytes = await it.url;
+  if (it.stopped) return;
+  if (bytes) {
+    try { it.a = await Sounds.playVoice(bytes, done); if (it.stopped) it.a.stop(); }
+    catch { browserSay(it.x, done); }
+  } else browserSay(it.x, done);
+}
+function browserSay(x, done) {
+  if (!window.speechSynthesis) return done();
+  if (!voice) voice = pickVoice();
+  const u = new SpeechSynthesisUtterance(x.text.replace(/\$(\d[\d,]*)/g, '$1 dollars'));
+  if (voice) u.voice = voice;
+  u.rate = 1.02; u.pitch = 0.95; u.onend = done; u.onerror = done;
+  speechSynthesis.speak(u);
+}
+
+// Final Jeopardy countdown
+function tick() {
+  if (!S || S.phase !== 'fj-clue' || !deadline) return;
+  const left = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+  st(left ? 'open' : 'buzz', left ? `${left} · answers in: ${S.fj.answered.length} of ${S.ents.length}` : `Time's up! · ${S.fj.answered.length} of ${S.ents.length} answered`);
+}
+setInterval(tick, 250);
+</script></body></html>

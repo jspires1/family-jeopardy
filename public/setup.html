@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Jeopardy – phone setup</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/style.css">
+<style>
+  body { padding:20px; max-width:560px; margin:auto; font-size:17px; line-height:1.45; overflow:auto; }
+  h1 { color:var(--gold); margin:0 0 6px; } h2 { color:var(--gold); font-size:19px; margin:22px 0 6px; }
+  .btn { display:block; text-align:center; font-weight:800; font-size:20px; padding:16px; border-radius:12px; text-decoration:none; margin:14px 0; }
+  .dl { background:var(--gold); color:#000; } .go { background:var(--green); color:#fff; }
+  ol { padding-left:22px; } li { margin:6px 0; } .note { opacity:.8; font-size:15px; }
+  details { background:rgba(255,255,255,.08); border-radius:10px; padding:10px 14px; margin:10px 0; } summary { font-weight:800; cursor:pointer; }
+</style></head><body>
+<h1>🎤 Answer out loud</h1>
+<p>In auto-host games, your phone can listen for your answer after you buzz in, with no typing. Phones only allow that on a
+secure connection, so this game has its own security certificate.</p>
+<p><b>Option 1, quickest:</b> tap the green button. Your phone shows a "not private" warning once. Tap through it: on iPhone,
+<i>Show Details → visit this website</i>; on Android, <i>Advanced → Proceed</i>.</p>
+<p><b>Option 2, never see the warning again:</b> install the certificate first, about 1 minute.</p>
+<a class="btn dl" href="/ca.crt">1. Download the certificate</a>
+<details id="ios"><summary>iPhone / iPad: then do this</summary><ol>
+  <li>Tap <b>Allow</b> when it asks to download a configuration profile.</li>
+  <li>Open <b>Settings</b>, tap <b>Profile Downloaded</b> near the top, then <b>Install</b> (enter your passcode).</li>
+  <li>Go to <b>Settings → General → About → Certificate Trust Settings</b> and turn on <b>Family Jeopardy</b>.</li>
+  <li>Optional: <b>Settings → Apps → Safari → Microphone → Allow</b> so it stops asking.</li>
+</ol></details>
+<details id="android"><summary>Android: then do this</summary><ol>
+  <li>Open <b>Settings</b> and search for <b>"CA certificate"</b> (or Security → Encryption &amp; credentials → Install a certificate → CA certificate).</li>
+  <li>Tap <b>Install anyway</b>, pick <b>Family-Jeopardy.crt</b> from Downloads.</li>
+</ol></details>
+<a class="btn go" id="go" href="#">2. Join the game</a>
+<p class="note">It only trusts this game on your home network, and it keeps working when the computer's Wi-Fi address changes.
+To remove it later: iPhone, Settings → General → VPN &amp; Device Management; Android, Settings → search "user credentials".</p>
+<script>
+const ua = navigator.userAgent;
+if (/iPhone|iPad|Macintosh/.test(ua)) document.getElementById('ios').open = true;
+if (/Android/.test(ua)) document.getElementById('android').open = true;
+fetch('/setup.json').then(r => r.json()).then(j => {
+  document.getElementById('go').href = (j.secureUrl || j.httpUrl) + location.search; // carries your name/player id over
+});
+</script>
+</body></html>

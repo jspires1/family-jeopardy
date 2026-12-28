@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Jeopardy Buzzer</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="/style.css">
+<style>
+  body { display:flex; flex-direction:column; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; -webkit-tap-highlight-color:transparent; overscroll-behavior:none; touch-action:manipulation; }
+  #join { padding:24px; display:flex; flex-direction:column; gap:14px; max-width:420px; margin:auto; width:100%; }
+  #join h1 { color:var(--gold); text-align:center; margin:0 0 8px; }
+  input { font-size:20px; padding:14px; border-radius:10px; border:0; width:100%; user-select:text; -webkit-user-select:text; }
+  label { font-size:14px; opacity:.8; }
+  .chips { display:flex; gap:8px; flex-wrap:wrap; } .chip { background:#1530e0; padding:8px 14px; border-radius:20px; }
+  button.go { font-size:22px; font-weight:800; padding:16px; border:0; border-radius:12px; background:var(--gold); color:#000; width:100%; }
+  #play { display:none; flex:1; flex-direction:column; min-height:0; }
+  #top { display:flex; justify-content:space-between; padding:10px 16px; font-weight:700; }
+  #top .sc { color:var(--gold); font-size:22px; }
+  #who { cursor:pointer; } #who::after { content:' ✏️'; font-size:14px; opacity:.7; }
+  #buzz { flex:1; margin:8px 16px 16px; border:0; border-radius:28px; font-size:12vw; font-weight:900; color:#fff; letter-spacing:2px; touch-action:none; text-transform:uppercase; padding:16px; transition:none; }
+  #buzz.wait { background:#2a3070; color:#8890d0; font-size:7vw; }
+  #buzz.open { background:var(--green); box-shadow:inset 0 -14px 0 rgba(0,0,0,.25); }
+  #buzz.open:active { transform:scale(.97); background:#2ed468; }
+  #buzz.you { background:var(--gold); color:#1a1a1a; font-size:9vw; }
+  #buzz.other { background:#8a6d00; font-size:7vw; }
+  #buzz.early { background:#5a1a1a; color:#ffb0a8; font-size:7vw; }
+  #form { display:none; flex:1; flex-direction:column; gap:12px; padding:16px; }
+  #form h2 { margin:0; color:var(--gold); text-transform:uppercase; }
+  #fHint, #fSaved { font-size:15px; opacity:.85; }
+  #fScores { width:100%; max-width:360px; margin-top:6px; background:rgba(255,255,255,.08); border-radius:12px; padding:8px 12px; font-size:16px; }
+  #fScores:empty { display:none; }
+  #fScores .st { font-size:13px; opacity:.7; text-transform:uppercase; letter-spacing:.05em; margin-bottom:4px; }
+  #fScores .r { display:flex; justify-content:space-between; padding:3px 0; }
+  #fScores .me { color:#ffd84d; font-weight:800; } #fSaved { color:#7dffa8; font-weight:700; }
+  .quick { display:flex; gap:8px; } .quick button { flex:1; padding:12px; border:0; border-radius:10px; font:inherit; font-weight:700; background:#3b4bd8; color:#fff; }
+  [hidden] { display:none !important; }
+  #rules { flex:1; overflow:auto; margin:4px 16px 16px; background:#0a1aa8; border-radius:20px; padding:16px 18px; font-size:16px; line-height:1.4; }
+  #rules h2 { margin:0 0 6px; color:var(--gold); text-transform:uppercase; }
+  #rules ol { padding-left:20px; margin:0; } #rules li { margin:8px 0; }
+  #rules .keep { margin:12px 0 0; color:#7dffa8; font-weight:700; text-align:center; }
+  #micBar { background:#5a3d00; padding:8px 12px; font-size:15px; text-align:center; } #micBar a { color:var(--gold); font-weight:800; }
+  #pick { flex:1; margin:4px 10px 12px; display:grid; gap:4px; min-height:0; }
+  #pick .pc { background:#0a1aa8; border-radius:6px; font-size:min(10px,2.5vw); overflow-wrap:anywhere; min-width:0; font-weight:800; text-transform:uppercase; display:flex; align-items:center; justify-content:center; text-align:center; padding:3px; line-height:1.1; }
+  #pick button { border:0; border-radius:6px; background:#1226d4; color:var(--gold); font-weight:900; font-size:min(18px,4.2vw); padding:0; min-width:0; }
+  #pick button:disabled { background:#0a1470; color:transparent; }
+  .ph { margin:0 16px 4px; font-weight:800; color:var(--gold); text-align:center; }
+  #ansBox, #jud { flex:1; margin:8px 16px 16px; border-radius:28px; padding:18px; display:flex; flex-direction:column; gap:12px; background:#0a1aa8; }
+  #ansBox h2, #jud h2 { margin:0; color:var(--gold); text-transform:uppercase; font-size:24px; }
+  #aHeard { font-size:26px; font-weight:800; min-height:34px; } #aState { font-size:17px; opacity:.9; }
+  #aTalk { border:0; border-radius:20px; padding:22px; font-size:24px; font-weight:900; background:var(--green); color:#fff; }
+  #aTalk.on { background:var(--red); animation:pulse 1s infinite; }
+  @keyframes pulse { 50% { opacity:.6; } }
+  .row2 { display:flex; gap:8px; } .row2 input { flex:1; font-size:18px; padding:12px; } .row2 button { border:0; border-radius:10px; padding:0 16px; font-weight:800; background:var(--gold); color:#000; font-size:17px; }
+  #aTime { font-weight:900; color:var(--gold); font-size:20px; }
+  #jHeard { font-size:28px; font-weight:800; } #jVerdict { font-size:34px; font-weight:900; } #jVerdict.yes { color:#7dffa8; } #jVerdict.no { color:#ff8a80; }
+  #jVote { border:0; border-radius:16px; padding:18px; font-size:20px; font-weight:900; background:#3b4bd8; color:#fff; }
+  #jVote.yes { background:var(--green); } #jVote.ch { background:var(--gold); color:#000; }
+  #jNo { border:0; border-radius:16px; padding:14px; font-size:18px; font-weight:900; background:var(--red); color:#fff; }
+  #micTest { border:0; border-radius:10px; padding:10px; font-weight:800; background:var(--green); color:#fff; font-size:16px; width:100%; margin-top:10px; }
+  #fMic { border:0; border-radius:10px; padding:12px; font-weight:800; background:var(--green); color:#fff; font-size:18px; }
+  #conn { position:fixed; top:0; left:0; right:0; background:var(--red); text-align:center; padding:4px; display:none; font-size:14px; z-index:5; }
+</style></head><body>
+<div id="conn">Reconnecting…</div>
+<video id="keepawake" src="/keepawake.mp4" muted playsinline loop preload="auto" style="position:fixed;bottom:0;left:0;width:4px;height:4px;opacity:.02;pointer-events:none"></video>
+<div id="join">
+  <h1>🎄 Jeopardy</h1>
+  <div id="removed" style="display:none;background:#d6362f;padding:10px;border-radius:10px;text-align:center">The host removed you from the game. Join again below.</div>
+  <div><label>Your name</label><input id="name" maxlength="20" autocomplete="off"></div>
+  <div><label>Team (leave blank to play solo)</label><input id="team" maxlength="20" autocomplete="off"><div class="chips" id="chips" style="margin-top:8px"></div></div>
+  <button class="go" id="go">Join game</button>
+</div>
+<div id="play">
+  <div id="micBar" hidden>🎤 To answer out loud: <a id="mbGo" href="#">switch to the secure link</a> · <a id="mbSetup" href="#">setup help</a></div>
+  <div id="top"><span id="who"></span><span class="sc" id="sc"></span></div>
+  <button id="buzz" class="wait">…</button>
+  <div class="ph" id="pickHint" hidden>🎯 Your pick! Tap a clue</div>
+  <div id="pick" hidden></div>
+  <div id="ansBox" hidden>
+    <h2 id="aTitle">Your answer</h2>
+    <div id="aState"></div>
+    <div id="aHeard"></div>
+    <button id="aTalk">🎤 Tap and say your answer</button>
+    <div class="row2"><input id="aIn" placeholder="…or type it" autocomplete="off"><button id="aGo">Send</button></div>
+    <div id="aTime"></div>
+  </div>
+  <div id="jud" hidden>
+    <h2 id="jTitle"></h2>
+    <div id="jHeard"></div>
+    <div id="jVerdict"></div>
+    <button id="jVote">🙋 Overrule</button>
+    <button id="jNo" hidden>✗ No, keep it wrong</button>
+    <div id="jInfo" style="font-size:15px;opacity:.85"></div>
+  </div>
+  <div id="rules" hidden>
+    <h2>How to play</h2>
+    <ol>
+      <li id="r1">The host picks a clue and reads it out loud. It's on the TV too.</li>
+      <li><b>Wait until this button turns <span style="color:#4fe08a">GREEN</span></b>, then tap it as fast as you can.
+        Tap too early and you're locked out for a split second!</li>
+      <li id="r3">First to buzz answers out loud. Right answers win the clue's value; <b>wrong answers lose it</b>, and everyone else gets a shot.</li>
+      <li>Whoever gets it right <b>picks the next clue</b>.</li>
+      <li id="rTeam">On a team? Anyone on your team can buzz, and you share one score.</li>
+      <li><b>Daily Double:</b> only the player who found it answers, after wagering on their phone.</li>
+      <li><b>Final Jeopardy:</b> everyone wagers and types an answer on their phone. Bet carefully!</li>
+    </ol>
+    <button id="micTest" hidden>🎤 Test your microphone</button><div id="micOut" style="text-align:center;margin-top:6px"></div>
+    <p class="keep">Keep this page open. It turns into your buzzer when the game starts.</p>
+    <p style="text-align:center;font-size:14px;opacity:.8;margin:8px 0 0">Typo in your name? Tap it at the top to change it.</p>
+  </div>
+  <div id="form">
+    <h2 id="fTitle"></h2>
+    <div id="fText" style="font-size:18px"></div>
+    <input id="fIn" autocomplete="off">
+    <button id="fMic" hidden>🎤 Say your answer</button>
+    <div class="quick" id="fQuick"></div>
+    <button class="go" id="fGo">Submit</button>
+    <div id="fTime" style="font-weight:900;color:var(--gold);font-size:20px"></div><div id="fHint"></div><div id="fSaved"></div><div id="fScores"></div>
+  </div>
+</div>
+<script src="/common.js"></script>
+<script src="/mic.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+// Switching from the http link to the secure one (for the mic): keep the same player, name and score.
+{ const q = new URLSearchParams(location.search);
+  if (q.get('id')) { localStorage.jid = q.get('id').slice(0, 40); localStorage.me = JSON.stringify({ name: (q.get('n') || '').slice(0, 20), team: (q.get('t') || '').slice(0, 20) }); history.replaceState(null, '', '/'); } }
+const id = localStorage.jid || (localStorage.jid = Math.random().toString(36).slice(2) + Date.now().toString(36));
+let me = JSON.parse(localStorage.me || 'null'), S = null, api, formMode = null, pre = null;
+let seenOpen = -1, tOpen = 0, tShown = 0, buzzedFor = -1, lastBuzzKey = null;  // reaction timing for fair buzzing
+$('name').value = me ? me.name : ''; $('team').value = me ? me.team : '';
+if (location.search.includes('removed')) { $('removed').style.display = 'block'; history.replaceState(null, '', '/'); }
+
+function start() {
+  me = { name: $('name').value.trim(), team: $('team').value.trim() };
+  if (!me.name) return $('name').focus();
+  localStorage.me = JSON.stringify(me);
+  if (pre) { pre.close(); pre = null; } // the join screen's team-name listener isn't needed anymore
+  $('join').style.display = 'none'; $('play').style.display = 'flex';
+  api = connect(() => ({ t: 'hello', role: 'player', id, ...me }), render, ok => $('conn').style.display = ok ? 'none' : 'block');
+  keepAwake();
+}
+
+// Keep the screen on. The Wake Lock API only works on https pages, and this game is plain http on
+// home Wi-Fi, so we also loop a tiny silent video: phones don't sleep while a video is playing.
+const kv = $('keepawake');
+function keepAwake() {
+  try { navigator.wakeLock && navigator.wakeLock.request('screen').catch(() => {}); } catch {}
+  kv.play().catch(() => {});
+}
+document.addEventListener('pointerdown', keepAwake, { passive: true });  // play() needs a tap the first time
+document.addEventListener('visibilitychange', () => { if (!document.hidden) keepAwake(); });
+$('go').onclick = start;
+if (me && me.name) start();
+else {
+  // show existing team names before joining
+  pre = connect({ t: 'hello', role: 'tv' }, s => {
+    $('chips').innerHTML = s.teams.map(x => `<span class="chip">${esc(x)}</span>`).join('');
+    document.querySelectorAll('.chip').forEach(c => c.onclick = () => $('team').value = c.textContent);
+  });
+}
+
+// Wager / answer form. Only rebuilt when the mode changes so typing isn't interrupted.
+function showForm(mode, cfg) {
+  for (const k of ['pick', 'ansBox', 'jud', 'pickHint']) $(k).hidden = true; inAnswer = false;
+  $('buzz').style.display = 'none'; $('form').style.display = 'flex';
+  if (formMode !== mode) {
+    formMode = mode;
+    $('fTitle').textContent = cfg.title; $('fText').textContent = cfg.text || '';
+    const inp = $('fIn');
+    inp.type = cfg.number ? 'number' : 'text'; inp.inputMode = cfg.number ? 'numeric' : 'text';
+    inp.placeholder = cfg.placeholder; inp.value = cfg.value ?? '';
+    $('fQuick').innerHTML = (cfg.quick || []).map(q => `<button data-v="${q.v}">${q.label}</button>`).join('');
+    $('fQuick').querySelectorAll('button').forEach(b => b.onclick = () => { inp.value = b.dataset.v; });
+    $('fGo').textContent = cfg.button;
+    $('fGo').onclick = () => {
+      if (inp.value.trim() === '') return inp.focus();
+      api.send(cfg.msg(cfg.number ? +inp.value : inp.value)); inp.blur();
+    };
+    let draft = null;
+    inp.oninput = cfg.autosave ? () => { clearTimeout(draft); draft = setTimeout(() => inp.value.trim() && api.send(cfg.msg(inp.value)), 400); } : null;
+    setTimeout(() => inp.focus(), 50);
+  }
+  if (mode !== 'fja') $('fTime').textContent = '';
+  $('fMic').hidden = mode !== 'fja' || !canMic;
+  if (mode !== 'fja' && rec && recFor === 'fj') micStop();
+  $('fHint').textContent = cfg.hint || '';
+  $('fSaved').textContent = cfg.saved || '';
+  $('fScores').innerHTML = cfg.scores || '';
+}
+// everyone's score (and who has locked a wager), so players can plan their Final Jeopardy bet
+function scoreList(s, myKey) {
+  const rows = [...s.ents].sort((a, b) => b.score - a.score).map(e => {
+    const bet = s.phase === 'fj-cat' && s.fj && s.fj.wagered.includes(e.key) ? ' ✓' : '';
+    return `<div class="r${e.key === myKey ? ' me' : ''}"><span>${esc(e.name)}${e.key === myKey ? ' (you)' : ''}${bet}</span><span>${money(e.score)}</span></div>`;
+  }).join('');
+  return `<div class="st">Scores${s.phase === 'fj-cat' ? ' · ✓ = wager locked' : ''}</div>${rows}`;
+}
+// tap your name to change it (your score and team stay the same)
+$('who').onclick = () => {
+  const n = (prompt('Change your name:', me.name) || '').trim().slice(0, 20);
+  if (!n || n === me.name) return;
+  me.name = n; localStorage.me = JSON.stringify(me);
+  api.send({ t: 'rename', name: n }); if (S) render(S);
+};
+function hideForm() { if (formMode === 'fja' && rec && recFor === 'fj') micStop(); formMode = null; $('form').style.display = 'none'; $('buzz').style.display = ''; }
+
+function render(s) {
+  if (s.kicked) {
+    // removed by the host: forget this phone's identity and go back to the join screen
+    localStorage.removeItem('me'); localStorage.removeItem('jid');
+    location.replace('/?removed=1'); return;
+  }
+  S = s;
+  const myKey = s.me && s.me.key, ent = s.ents.find(e => e.key === myKey);
+  if (s.me && s.me.team !== me.team) { me.team = s.me.team; localStorage.me = JSON.stringify(me); } // the host may move you
+  $('who').textContent = me.team ? `${me.name} · ${me.team}` : me.name;
+  $('sc').textContent = ent ? money(ent.score) : '$0';
+  const mine = myKey && s.buzz === myKey;
+
+  // Daily Double wager (only the player/team who has it)
+  if (s.phase === 'ddwager' && mine) {
+    return showForm('dd', { title: 'Daily Double!', text: `Category: ${s.cur.cat}`, number: true, placeholder: 'Your wager', button: 'Lock in wager',
+      hint: `Wager $0 to ${money(s.ddMax)}`, quick: [{ v: 0, label: '$0' }, { v: Math.round(s.ddMax / 2), label: 'Half' }, { v: s.ddMax, label: 'All in' }],
+      msg: v => ({ t: 'ddWager', wager: v }) });
+  }
+  // Final Jeopardy wager
+  if (s.phase === 'fj-cat' && s.me) {
+    const max = s.me.fjMax;
+    return showForm('fjw', { title: 'Final Jeopardy', text: `Category: ${s.fj.cat}`, number: true, placeholder: 'Your wager', button: 'Lock in wager',
+      value: s.me.fjWager ?? '', hint: max > 0 ? `Wager $0 to ${money(max)}` : `You have ${money(ent ? ent.score : 0)}, so your wager is $0 — but you can still answer!`,
+      quick: max > 0 ? [{ v: 0, label: '$0' }, { v: Math.round(max / 2), label: 'Half' }, { v: max, label: 'All in' }] : [{ v: 0, label: '$0' }],
+      saved: s.me.fjWager !== null ? `✓ Wager locked: ${money(s.me.fjWager)} (you can change it until the clue appears)` : '',
+      scores: scoreList(s, myKey),
+      msg: v => ({ t: 'fjWager', wager: v }) });
+  }
+  // Final Jeopardy answer
+  if (s.phase === 'fj-clue' && s.me) {
+    fjEnds = Date.now() + (s.fj.ends - s.fj.now); fjTick();
+    return showForm('fja', { title: 'Final Jeopardy', text: s.fj.clue, placeholder: 'Your answer', button: 'Submit answer', autosave: true,
+      value: s.me.fjAnswer ?? '', hint: `Your wager: ${money(s.me.fjWager || 0)}`,
+      saved: s.me.fjAnswer !== null ? `✓ Answer saved: "${s.me.fjAnswer}" (it saves as you type; you can change it until time's up)` : 'Your answer saves as you type.',
+      scores: scoreList(s, myKey),
+      msg: v => ({ t: 'fjAnswer', answer: v }) });
+  }
+  hideForm();
+
+  // fair buzzing: start the reaction timer the moment this phone learns the buzzers are open
+  if (s.phase === 'open' && s.openId !== seenOpen) {
+    seenOpen = s.openId; tOpen = s._t || performance.now(); tShown = 0;
+    // a busy phone can take a moment to actually show green: time the reaction from when it's on screen
+    const id = s.openId; requestAnimationFrame(t => { if (seenOpen === id) tShown = Math.max(tOpen, t); });
+    // buzz the phone so players feel the buzzers open (Android only: iPhones don't let websites vibrate)
+    if (navigator.vibrate && !(myKey && s.locked.includes(myKey))) navigator.vibrate(120);
+  }
+  // a buzz race was decided: buzz pattern for winning, short tap for losing
+  if (s.phase === 'answering' && s.buzz !== lastBuzzKey && s.wager === null && navigator.vibrate) {
+    if (mine) navigator.vibrate([90, 50, 90]); else if (buzzedFor === s.openId) navigator.vibrate(25);
+  }
+  lastBuzzKey = s.phase === 'answering' ? s.buzz : null;
+
+  if (autoView(s, myKey)) return;
+
+  // Before the first clue: show how to play instead of the buzzer
+  const notStarted = s.phase === 'board' && s.round === 0 && s.cats.every(c => c.cells.every(x => !x.used));
+  $('rules').hidden = !notStarted; $('buzz').hidden = notStarted;
+  $('rTeam').hidden = !me.team;
+  if (notStarted) return;
+
+  const b = $('buzz'), locked = myKey && s.locked.includes(myKey);
+  if (s.phase === 'open' && !locked && buzzedFor === s.openId) { b.className = 'other'; b.textContent = 'Buzzed!'; }
+  else if (s.phase === 'open' && !locked) { b.className = 'open'; b.textContent = 'BUZZ!'; }
+  else if (s.phase === 'dd') { b.className = 'wait'; b.textContent = 'Daily Double!'; }
+  else if (s.phase === 'ddwager') { b.className = 'other'; b.textContent = `${s.buzzName} is wagering…`; }
+  else if (s.phase === 'answering' && s.wager !== null) {
+    b.className = mine ? 'you' : 'other';
+    b.textContent = mine ? `Daily Double! You wagered ${money(s.wager)}` : `${s.buzzName} has the Daily Double`;
+  }
+  else if (s.phase === 'answering') {
+    if (mine) { b.className = 'you'; b.textContent = s.buzzName === me.name ? "You're up!" : `${s.buzzName} (your team) is up`; }
+    else { b.className = 'other'; b.textContent = `${s.buzzName} is answering`; }
+  }
+  else if (s.phase === 'open' && locked) { b.className = 'wait'; b.textContent = 'You already tried'; }
+  else if (s.phase === 'clue' && Date.now() < earlyFlash) { b.className = 'early'; b.textContent = 'Too early! Wait for green'; }
+  else if (s.phase === 'clue') { b.className = 'wait'; b.textContent = 'Listen to the clue…'; }
+  else if (s.phase === 'board' && myKey && s.control === myKey && !s.over) { b.className = 'you'; b.textContent = s.doubleNext || s.finalNext ? 'Waiting…' : '🎯 You pick the next clue!'; }
+  else if (s.phase === 'fj-reveal') { b.className = 'wait'; b.textContent = 'Revealing answers…'; }
+  else if (s.phase === 'final') {
+    const top = [...s.ents].sort((a, b) => b.score - a.score)[0];
+    b.className = top && top.key === myKey ? 'you' : 'wait';
+    b.textContent = top && top.key === myKey ? '🏆 You win!' : 'Game over!';
+  }
+  else { b.className = 'wait'; b.textContent = 'Waiting…'; }
+}
+
+// ---------- auto-host: pick clues, answer out loud, overrule ----------
+// Phones only allow a web page to use the mic on https, so in auto-host mode players use the secure link.
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+const canMic = window.isSecureContext && (!!SR || !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia));
+// Recorded answers (the game computer listens): hands-free and instant once the mic is switched on with one tap
+const useRec = () => !!(S && S.auto && S.auto.on && S.auto.hear && !Rec.error); // if the mic can't be switched on, use the phone's own speech recognition
+let recBusy = false;
+const armMic = () => { if (useRec() && !Rec.ready) Rec.arm().then(() => S && render(S)); };
+document.addEventListener('touchend', armMic); document.addEventListener('click', armMic);
+// iPhones only let a page start the mic when a tap ENDS (finger lifted), not when it starts
+const iOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+let wantMic = false;
+// What a mic error means, and how to fix it on this phone
+function micHelp(err) {
+  if (err === 'not-allowed') return iOS ? '🚫 Mic blocked. Settings → Apps → Safari → Microphone → Allow, then reload this page.' : '🚫 Mic blocked. Tap the lock icon by the address → Permissions → Microphone → Allow, then reload.';
+  if (err === 'service-not-allowed') return iOS ? '🚫 Speech recognition is off. Settings → General → Keyboard → turn on Enable Dictation (and allow Siri & Dictation in Screen Time), then reload.' : '🚫 Speech recognition is off on this phone. Type your answer instead.';
+  if (err === 'network') return '📶 Speech recognition needs internet. Check this phone is online, or type your answer.';
+  if (err === 'audio-capture') return '🎤 No microphone available (another app may be using it). Type your answer.';
+  if (err === 'hear-failed') return "Couldn't make that out. Tap 🎤 and try again, or type.";
+  if (err === 'NotAllowedError') return iOS ? '🚫 Mic blocked. Settings → Apps → Safari → Microphone → Allow, then reload this page.' : '🚫 Mic blocked. Tap the lock icon by the address → Permissions → Microphone → Allow, then reload.';
+  if (err === 'no-speech') return "Didn't hear anything. Tap 🎤 and try again.";
+  return err && err !== 'aborted' ? `Mic problem (${err}). Tap 🎤 to retry, or type.` : '';
+}
+let rec = null, recFor = null, recText = '', recErr = '', ansTag = null, sentTag = null, voted = null, pickH = '', ansEnds = 0, draftT = 0;
+let inAnswer = false, early = null, triedTag = null; // early: an answer said before this phone heard it won the buzz
+
+// Start listening. Must be called from a tap the first time (browser rule); later it may work on its own.
+function micStart(tag, onText, onDone) {
+  if (!canMic) return false;
+  micStop();
+  if (useRec() && Rec.ready) { // record here, the game computer works out the words
+    Rec.id = id;
+    recText = ''; recErr = ''; recBusy = false;
+    const r = { abort() { h && h.abort(); }, finish() { h && h.stop(); } };
+    const h = Rec.start({
+      waitMs: tag === 'test' ? 6000 : 20000, /* the server's answer clock decides when time is up */ preroll: tag === 'buzz', // after the host talks, don't keep the end of what it said
+      onSpeech: () => { if (rec === r) api.send({ t: 'hearing' }); },
+      onBusy: () => { if (rec !== r) return; recBusy = true; if (inAnswer) api.send({ t: 'hearing' }); if (S) render(S); },
+      done: text => {
+        if (rec !== r) return; rec = null; recBusy = false;
+        if (text === null) recErr = 'hear-failed';
+        else if (text) { recText = text; onText && onText(text, true, [text]); }
+        else recErr = 'no-speech';
+        onDone && onDone(); if (S) render(S);
+      },
+    });
+    if (h) { rec = r; recFor = tag; return true; }
+  }
+  if (!SR) return false;
+  let r; try { r = new SR(); } catch { return false; }
+  r.lang = 'en-US'; r.interimResults = true; r.maxAlternatives = 3; r.continuous = false;
+  recText = ''; recErr = '';
+  r.onresult = e => {
+    const text = Array.from(e.results).map(x => x[0].transcript).join(' ').trim();
+    const final = Array.from(e.results).every(x => x.isFinal);
+    const alts = e.results.length === 1 ? Array.from(e.results[0]).map(a => a.transcript.trim()).filter(Boolean) : [text];
+    recText = text; onText && onText(text, final, alts);
+  };
+  r.onerror = e => { if (rec === r) recErr = e.error || 'error'; };
+  r.onend = () => { if (rec !== r) return; rec = null; onDone && onDone(); if (S) render(S); };
+  try { r.start(); } catch { return false; }
+  rec = r; recFor = tag; return true;
+}
+function micStop() { if (rec) { const r = rec; rec = null; try { r.abort(); } catch {} } }
+
+// what the buzz winner's phone does with what it hears
+function answerHeard(text, final, alts) {
+  if (!inAnswer) { early = text ? { text, alts: final ? alts : [text] } : null; return; }
+  $('aHeard').textContent = text ? `“${text}”` : '';
+  if (!text || sentTag === ansTag) return;
+  if (final) { sentTag = ansTag; api.send({ t: 'answer', text, alts }); micStop(); }
+  else if (Date.now() - draftT > 250) { draftT = Date.now(); api.send({ t: 'draft', text }); }
+}
+const answerDone = () => { if (inAnswer && recText && sentTag !== ansTag) { sentTag = ansTag; api.send({ t: 'answer', text: recText }); } };
+function listenForAnswer(tag = 'ans') { return micStart(tag, answerHeard, answerDone); }
+$('aTalk').onclick = () => {
+  if (rec) { if (rec.finish) rec.finish(); else micStop(); return; }  // recorded answer: tapping again sends it now
+  recErr = '';
+  if (useRec() && !Rec.ready) { Rec.arm().then(() => { listenForAnswer(); render(S); }); return; }
+  listenForAnswer(); render(S);
+};
+const sendTyped = () => { const v = $('aIn').value.trim(); if (!v || sentTag === ansTag) return; sentTag = ansTag; micStop(); api.send({ t: 'answer', text: v }); $('aIn').blur(); };
+$('aGo').onclick = sendTyped;
+$('aIn').onkeydown = e => { if (e.key === 'Enter') sendTyped(); };
+$('aIn').oninput = () => { const v = $('aIn').value.trim(); if (v) api.send({ t: 'draft', text: v }); };
+$('jVote').onclick = () => {
+  if (!S || !S.auto.judging) return;
+  const j = S.auto.judging, mine = S.me && j.key === S.me.key;
+  voted = jTag(S); api.send({ t: mine ? 'challenge' : 'overrule' }); render(S);
+};
+$('jNo').onclick = () => { if (!S || !S.auto.judging) return; voted = jTag(S); api.send({ t: 'reject' }); render(S); };
+const jTag = s => `${s.openId}|${s.cur && s.cur.c}-${s.cur && s.cur.i}|${s.auto.judging && s.auto.judging.key}`;
+
+// Final Jeopardy: say your answer into the box
+$('fMic').onclick = () => {
+  if (rec) return rec.finish ? rec.finish() : micStop();
+  if (useRec() && !Rec.ready) { Rec.arm().then(ok => ok && $('fMic').onclick()); return; }
+  micStart('fj', text => { const i = $('fIn'); i.value = text; i.dispatchEvent(new Event('input')); }, () => { $('fMic').textContent = '🎤 Say your answer'; });
+  if (rec) $('fMic').textContent = '⏹ Listening… tap to stop';
+};
+// Rules screen: try the mic before the game (this is also when the phone asks for permission)
+$('micTest').onclick = () => {
+  if (useRec() && !Rec.ready) { $('micOut').textContent = 'Turning the mic on…'; Rec.arm().then(ok => { if (ok) $('micTest').onclick(); else $('micOut').textContent = micHelp(Rec.error) || "Couldn't turn the mic on."; }); return; }
+  $('micOut').textContent = 'Say something…';
+  const ok = micStart('test', t => { $('micOut').textContent = `Heard: “${t}”`; },
+    () => { if (recErr) $('micOut').textContent = micHelp(recErr) || 'Try again.'; else if (!recText) $('micOut').textContent = "Didn't hear anything. Try again."; else $('micOut').textContent += ' ✓ Works!'; });
+  if (!ok) $('micOut').textContent = iOS ? "Couldn't start the mic. Use Safari, and check Settings → General → Keyboard → Enable Dictation is on." : "This phone's browser can't listen. You can type answers instead.";
+};
+
+function showOnly(which) {
+  for (const k of ['buzz', 'pick', 'ansBox', 'jud']) $(k).hidden = k !== which;
+  $('pickHint').hidden = which !== 'pick'; $('rules').hidden = true;
+}
+function ansTick() {
+  if (!S || S.phase !== 'answering' || $('ansBox').hidden) return;
+  const left = Math.max(0, Math.ceil((ansEnds - Date.now()) / 1000));
+  $('aTime').textContent = S.auto.reading ? '' : `⏱ ${left}s`;
+  setTimeout(ansTick, 250);
+}
+
+// Returns true when auto-host mode is showing its own screen instead of the buzzer.
+function autoView(s, myKey) {
+  const A = s.auto && s.auto.on;
+  const params = `?id=${encodeURIComponent(id)}&n=${encodeURIComponent(me.name)}&t=${encodeURIComponent(me.team || '')}`;
+  $('micBar').hidden = !(A && location.protocol !== 'https:' && s.auto.secureUrl);
+  if (!$('micBar').hidden) { $('mbGo').href = s.auto.secureUrl + params; $('mbSetup').href = s.auto.setupUrl + params; }
+  $('micTest').hidden = !(A && canMic);
+  $('micTest').textContent = useRec() && !Rec.ready ? '🎤 Tap to turn on your mic' : '🎤 Test your microphone';
+  $('r1').textContent = A ? `${s.auto.host} (the virtual host) reads each clue out loud on the TV.` : "The host picks a clue and reads it out loud. It's on the TV too.";
+  $('r3').innerHTML = A ? `First to buzz: <b>just say your answer</b>${canMic ? ', your phone is listening' : ' (or type it)'}. Right answers win the clue's value; <b>wrong answers lose it</b>, and everyone else gets a shot. Think the host got it wrong? Tap <b>Overrule</b>.`
+    : "First to buzz answers out loud. Right answers win the clue's value; <b>wrong answers lose it</b>, and everyone else gets a shot.";
+  inAnswer = false;
+  if (!A) { if (rec && recFor !== 'fj' && recFor !== 'test') micStop(); $('pick').hidden = $('ansBox').hidden = $('jud').hidden = $('pickHint').hidden = true; return false; }
+  const mine = myKey && s.buzz === myKey;
+
+  // the buzz winner's phone (for a team: the teammate who buzzed; on a Daily Double: anyone on the team)
+  if (s.phase === 'answering' && mine && (s.wager !== null || !s.buzzId || s.buzzId === id)) {
+    const tag = `${s.openId}|${s.cur && s.cur.c}-${s.cur && s.cur.i}|${s.auto.clarify !== null}|${s.auto.retry}`;
+    const fresh = tag !== ansTag;
+    if (fresh) { ansTag = tag; $('aIn').value = ''; $('aHeard').textContent = ''; }
+    showOnly('ansBox'); inAnswer = true;
+    if (rec && recFor === 'buzz') recFor = 'ans'; // the buzz tap already started listening
+    if (fresh && early && sentTag !== ansTag && s.auto.clarify === null) { sentTag = ansTag; $('aHeard').textContent = `“${early.text}”`; api.send({ t: 'answer', text: early.text, alts: early.alts }); }
+    early = null;
+    ansEnds = Date.now() + (s.auto.answerLeft || 0); ansTick();
+    $('aTitle').textContent = s.wager !== null ? `Daily Double: ${money(s.wager)}` : s.buzzName === me.name ? "You're up!" : `${s.buzzName}, you're up!`;
+    // keep listening if the buzz tap already started the mic; otherwise try to start it (may need a tap)
+    // (not on iPhones: they refuse to start the mic without a tap, so they get the big 🎤 button instead)
+    if (canMic && (!iOS || (useRec() && Rec.ready)) && !s.auto.reading && !rec && sentTag !== ansTag && triedTag !== ansTag) { triedTag = ansTag; listenForAnswer(); }
+    const sent = sentTag === ansTag;
+    $('aState').textContent = sent ? 'Sent! Checking…' : s.auto.reading ? (s.auto.clarify !== null ? '🔊 The host is asking you something…' : '🔊 Listen to the clue…') : recBusy ? '⏳ Got it…' : s.auto.clarify !== null ? `🤔 You said “${s.auto.clarify}”. Be more specific!${rec ? ' 🎤 Listening…' : ''}` : rec ? '🎤 Listening… say your answer' : recErr ? micHelp(recErr) : canMic ? 'Tap 🎤 and say your answer, or type it.' : 'Type your answer.';
+    $('aTalk').hidden = !canMic || sent; $('aTalk').className = rec ? 'on' : '';
+    $('aTalk').textContent = rec ? (rec.finish ? '🎤 Listening… (tap when done)' : '🎤 Listening… (tap to stop)') : '🎤 Tap and say your answer';
+    $('aIn').disabled = $('aGo').disabled = sent;
+    return true;
+  }
+  if (rec && (recFor === 'ans' || (recFor === 'buzz' && s.phase !== 'open'))) { micStop(); early = null; } // someone else won the buzz
+
+  // overrule window after the host's call
+  if (s.phase === 'judging' && s.auto.judging) {
+    const j = s.auto.judging, me2 = j.key === myKey;
+    showOnly('jud');
+    $('jTitle').textContent = me2 ? 'You said' : `${j.name} said`;
+    $('jHeard').textContent = j.heard ? `“${j.heard}”` : '(nothing)';
+    $('jVerdict').className = j.verdict; $('jVerdict').textContent = j.verdict === 'yes' ? '✓ Correct' : '✗ Wrong';
+    const iVoted = voted === jTag(s), done = !!j.flipped, wrong = j.verdict === 'no';
+    const v = $('jVote'), no = $('jNo');
+    if (me2) { // the answerer: challenge a "wrong" call
+      v.hidden = done || !wrong || !myKey; no.hidden = true;
+      v.className = 'ch'; v.disabled = j.challenge || iVoted;
+      v.textContent = j.challenge ? `Waiting for votes… ✓ ${j.votes} · ✗ ${j.no} (need ${j.need})` : '🙋 Challenge: I was right!';
+    } else if (j.challenge) { // everyone else votes on a challenge
+      v.hidden = no.hidden = done || !myKey; v.disabled = no.disabled = iVoted;
+      v.className = 'yes'; v.textContent = iVoted ? `Voted · ✓ ${j.votes} · ✗ ${j.no} (need ${j.need})` : `✓ Accept it (${j.votes} of ${j.need})`;
+      no.textContent = `✗ No, keep it wrong (${j.no} of ${j.need})`;
+    } else { // everyone else can overrule either way
+      v.hidden = done || !myKey; no.hidden = true; v.className = ''; v.disabled = iVoted;
+      v.textContent = iVoted ? `Voted (${j.votes} of ${j.need})` : `🙋 Overrule: it was ${wrong ? 'right' : 'wrong'} (${j.votes} of ${j.need})`;
+    }
+    $('jInfo').textContent = j.flipped === 'kept' ? 'The call stands.' : j.flipped ? (j.challenge ? 'Challenge accepted!' : 'Overruled by the players!')
+      : j.challenge ? (me2 ? 'The other players are voting.' : `${j.name} says this should count. Vote!`)
+      : me2 ? (wrong ? "Think it should count? Challenge it, and the others vote." : 'Other players can overrule the call for a few seconds.') : 'Disagree with the host? Tap Overrule.';
+    return true;
+  }
+
+  // picking the next clue
+  if (s.phase === 'board' && s.auto.pickKey && myKey && (s.auto.pickKey === '*' || s.auto.pickKey === myKey) && !s.over && !s.doubleNext && !s.finalNext) {
+    showOnly('pick');
+    $('pickHint').textContent = s.auto.pickKey === '*' ? '🎯 Anyone can pick: tap a clue' : '🎯 Your pick! Tap a clue';
+    const rows = Math.max(0, ...s.cats.map(c => c.cells.length));
+    const h = JSON.stringify(s.cats);
+    if (h !== pickH) {
+      pickH = h;
+      const p = $('pick'); p.style.gridTemplateColumns = `repeat(${s.cats.length},minmax(0,1fr))`; p.style.gridTemplateRows = `auto repeat(${rows},minmax(0,1fr))`;
+      p.innerHTML = s.cats.map(c => `<div class="pc">${esc(c.name)}</div>`).join('') +
+        Array.from({ length: rows }, (_, r) => s.cats.map((c, ci) => { const x = c.cells[r]; return x ? `<button data-c="${ci}" data-i="${r}" ${x.used ? 'disabled' : ''}>${x.used ? '' : '$' + x.v}</button>` : '<div></div>'; }).join('')).join('');
+      p.querySelectorAll('button').forEach(b => b.onclick = () => api.send({ t: 'pick', c: +b.dataset.c, i: +b.dataset.i }));
+    }
+    return true;
+  }
+  showOnly('buzz');
+  if (s.phase === 'board' && s.auto.pickKey && s.auto.pickKey !== myKey) {
+    const who = s.ents.find(e => e.key === s.auto.pickKey);
+    if (s.round === 0 && s.cats.every(c => c.cells.every(x => !x.used))) return false; // first pick: keep showing how to play
+    const b = $('buzz'); b.className = 'wait'; b.textContent = who ? `${who.name} is picking…` : 'Waiting…';
+    return true;
+  }
+  return false;
+}
+
+const micOnRelease = () => { if (!wantMic) return; wantMic = false; if (useRec()) return; /* armMic switches the recorder on instead */ if (S && S.auto && S.auto.on && canMic && !rec) { early = null; recErr = ''; listenForAnswer('buzz'); } };
+document.addEventListener('touchend', micOnRelease); document.addEventListener('pointerup', micOnRelease);
+
+// Fire on touch-down, not release, for the lowest latency.
+// Buzzing while the clue is still being read counts as early: the server locks you out for a quarter second.
+let earlyFlash = 0, fjEnds = 0, fjTimer = null;
+// Final Jeopardy countdown on the phone
+function fjTick() {
+  clearTimeout(fjTimer);
+  if (!S || S.phase !== 'fj-clue') return;
+  const left = Math.max(0, Math.ceil((fjEnds - Date.now()) / 1000));
+  $('fTime').textContent = left ? `⏱ ${left}s left` : "⏱ Time's up!";
+  if (left) fjTimer = setTimeout(fjTick, 250);
+}
+$('buzz').addEventListener('pointerdown', e => {
+  e.preventDefault();
+  const cls = $('buzz').className;
+  if (cls === 'open') {
+    const tapAt = performance.now(), rt = tapAt - (tShown && tapAt >= tShown ? tShown : tOpen); // your reaction time, measured on your own phone, so Wi-Fi lag doesn't count against you
+    api.send({ t: 'buzz', rt, openId: S.openId }); buzzedFor = S.openId;
+    navigator.vibrate && navigator.vibrate(40);
+    // auto-host: start listening in this same tap (phones only let a page turn the mic on from a tap)
+    if (S.auto && S.auto.on && canMic && !rec) { if (iOS && !(useRec() && Rec.ready)) wantMic = true; else { early = null; recErr = ''; listenForAnswer('buzz'); } }
+    render(S);
+  }
+  else if (S && S.phase === 'clue') {
+    api.send({ t: 'buzz' }); navigator.vibrate && navigator.vibrate([20, 40, 20]);
+    earlyFlash = Date.now() + 600; render(S); setTimeout(() => S && render(S), 650);
+  }
+});
+</script></body></html>

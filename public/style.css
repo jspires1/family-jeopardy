@@ -1,0 +1,15 @@
+:root { --blue:#0a1aa8; --blue2:#1226d4; --gold:#ffcc33; --green:#1fb355; --red:#d6362f; --ink:#fff; }
+* { box-sizing: border-box; }
+html, body { margin:0; height:100%; background:#050a5c; color:var(--ink); font-family:"Segoe UI", system-ui, sans-serif; }
+.board { display:grid; gap:6px; }
+.cat, .cell { display:flex; align-items:center; justify-content:center; text-align:center; background:var(--blue); border-radius:6px; }
+.cat { font-weight:800; text-transform:uppercase; padding:8px; letter-spacing:.5px; background:#0b1fc9; }
+.cell { color:var(--gold); font-weight:900; text-shadow:2px 2px 0 #000; background:linear-gradient(#1530e0,#0a1aa8); }
+.cell.used { visibility:hidden; }
+.score { background:#0a1aa8; border-radius:10px; padding:8px 16px; min-width:130px; text-align:center; border:3px solid transparent; }
+.score .n { font-weight:700; }
+.score .v { font-size:1.8em; font-weight:900; color:var(--gold); }
+.score.neg .v { color:#ff8a80; }
+.score.buzzed { border-color:var(--gold); background:#1530e0; }
+.score.locked { opacity:.45; }
+.score small { display:block; opacity:.7; font-size:.6em; }

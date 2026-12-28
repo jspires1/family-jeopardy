@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Jeopardy – Host</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/style.css">
+<style>
+  body { display:grid; grid-template-columns:1fr 440px; gap:14px; padding:14px; height:100vh; }
+  #left { display:flex; flex-direction:column; min-height:0; }
+  #board { flex:1; grid-template-rows:auto repeat(var(--rows),1fr); min-height:0; }
+  .cat { font-size:14px; } .cell { font-size:26px; cursor:pointer; position:relative; } .cell:hover { background:#2a44ff; }
+  .cell .ddtag { position:absolute; top:3px; right:5px; font-size:11px; background:var(--gold); color:#000; border-radius:4px; padding:0 4px; text-shadow:none; }
+  #right { display:flex; flex-direction:column; gap:12px; overflow:auto; }
+  .card { background:#0a1aa8; border-radius:10px; padding:12px; }
+  .card h3 { margin:0 0 8px; font-size:13px; text-transform:uppercase; opacity:.7; letter-spacing:1px; }
+  #ans { font-size:30px; font-weight:900; color:#7dffa8; margin:6px 0; min-height:38px; }
+  #clue { font-size:18px; } #meta { color:var(--gold); font-weight:700; }
+  #status { padding:8px; border-radius:8px; font-weight:800; text-align:center; background:#222a9e; margin:8px 0; }
+  #status.open { background:var(--green); } #status.buzz { background:var(--gold); color:#000; }
+  .btns { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  button, select, input { font:inherit; font-weight:700; padding:10px; border:0; border-radius:8px; }
+  button { cursor:pointer; } button:disabled { opacity:.3; cursor:default; }
+  .b-open { background:var(--green); color:#fff; grid-column:span 2; font-size:18px; } .b-ok { background:#37d67a; } .b-no { background:var(--red); color:#fff; }
+  .b-n { background:#3b4bd8; color:#fff; } .b-g { background:var(--gold); color:#000; }
+  kbd { background:rgba(0,0,0,.3); padding:1px 6px; border-radius:4px; font-size:12px; margin-left:4px; }
+  .row { display:flex; align-items:center; gap:6px; padding:4px 0; } .row .nm { flex:1; } .row .sv { font-weight:900; color:var(--gold); min-width:70px; text-align:right; }
+  .row button { padding:3px 8px; background:#3b4bd8; color:#fff; } .row.buzzed { background:rgba(255,204,51,.2); border-radius:6px; }
+  .row small { opacity:.6; } .off { opacity:.4; }
+  [hidden] { display:none !important; }
+  .panel { background:#5a3d00; border-radius:8px; padding:10px; margin-bottom:8px; }
+  .panel .t { font-weight:900; color:var(--gold); margin-bottom:6px; }
+  .fjrow { background:rgba(0,0,0,.25); border-radius:8px; padding:8px; margin-top:6px; }
+  .fjrow .a { font-size:18px; font-weight:800; margin:4px 0; }
+  .fjrow.ok { outline:2px solid #37d67a; } .fjrow.no { outline:2px solid var(--red); }
+  #err { background:var(--red); padding:8px; border-radius:8px; display:none; }
+  a { color:var(--gold); }
+</style></head><body>
+<div id="left"><div id="board" class="board"></div></div>
+<div id="right">
+  <div id="err"></div>
+  <div class="card" id="autoCard"><h3>🎙 Auto-host (so you can play too)</h3>
+    <div style="display:flex;gap:8px;align-items:center">
+      <button id="bAuto" style="flex:1"></button>
+      <input id="hostName" maxlength="30" placeholder="Host's name" style="width:150px">
+    </div>
+    <div style="display:flex;gap:8px;align-items:center;margin-top:8px"><span style="font-size:13px">Voice</span>
+      <select id="voice" style="flex:1;min-width:0"></select><button class="b-n" id="bTry">▶ Try</button></div>
+    <div id="autoInfo" style="font-size:13px;margin-top:8px;line-height:1.45"></div>
+    <div id="autoSay" style="font-size:14px;margin-top:6px;color:var(--gold)"></div>
+  </div>
+  <div id="sndWarn" hidden style="background:var(--gold);color:#000;padding:8px;border-radius:8px;font-weight:700">🔇 TV sound is off: click once inside the TV window to turn it on.</div>
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+      <b id="roundName" style="font-size:13px;opacity:.75;text-transform:uppercase;letter-spacing:1px"></b>
+      <button class="b-n" id="bUndo" style="padding:5px 10px;font-size:13px">↶ Undo <kbd>U</kbd></button>
+    </div>
+    <button class="b-g" id="bStart" hidden style="width:100%;font-size:18px;margin-bottom:8px">▶ Everyone's in: show the board on the TV</button>
+    <div id="meta">Pick a clue from the board</div>
+    <img id="cimg" hidden style="display:block;max-width:100%;max-height:180px;border-radius:8px;margin:6px 0;background:#fff">
+    <div id="clue"></div>
+    <div id="ans"></div>
+    <div id="status"></div>
+
+    <div class="panel" id="ddp" hidden>
+      <div class="t">DAILY DOUBLE: who's playing?</div>
+      <select id="ddWho" style="width:100%;margin-bottom:6px"></select>
+      <button class="b-g" id="ddAsk" style="width:100%">Ask their phone for a wager</button>
+      <div style="display:flex;gap:6px;margin-top:8px"><input id="ddAmt" type="number" min="0" step="100" placeholder="…or type the wager" style="flex:1">
+        <button class="b-n" id="ddGo">Use this</button></div>
+      <div id="ddHint" style="font-size:12px;opacity:.8;margin-top:4px"></div>
+    </div>
+
+    <div class="panel" id="fjp" hidden>
+      <div class="t" id="fjT">FINAL JEOPARDY</div>
+      <div id="fjInfo" style="font-size:14px"></div>
+      <div id="fjRows"></div>
+      <div class="btns" style="margin-top:8px">
+        <button class="b-g" id="fjClue" style="grid-column:span 2">Show the clue + start timer</button>
+        <button class="b-g" id="fjReveal" style="grid-column:span 2">Reveal answers</button>
+        <button class="b-g" id="fjFinish" style="grid-column:span 2">Finish game &amp; crown the winner</button>
+        <button class="b-n" id="fjCancel" style="grid-column:span 2">Cancel Final Jeopardy</button>
+      </div>
+    </div>
+
+    <div class="btns" id="mainBtns">
+      <button class="b-open" id="bOpen">Open buzzers <kbd>Space</kbd></button>
+      <button class="b-ok" id="bOk">Correct <kbd>C</kbd></button>
+      <button class="b-no" id="bNo">Wrong <kbd>X</kbd></button>
+      <button class="b-n" id="bToss" title="Someone buzzed by accident: no penalty, buzzers reopen">Throw out buzz <kbd>T</kbd></button>
+      <button class="b-n" id="bRev">Show answer / skip <kbd>R</kbd></button>
+      <button class="b-n" id="bBack">Back to board <kbd>B</kbd></button>
+    </div>
+    <button class="b-g" id="djStart" style="width:100%;margin-top:8px">Start Double Jeopardy</button>
+    <button class="b-g" id="fjStart" style="width:100%;margin-top:8px">Start Final Jeopardy</button>
+  </div>
+  <div class="card"><h3>Scores</h3><div id="scores"></div>
+    <div style="margin-top:8px"><button class="b-n" id="bReset">Reset scores</button></div></div>
+  <div class="card"><h3>Players</h3>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">
+      <select id="teamCount"><option value="2">2 teams</option><option value="3">3 teams</option><option value="4">4 teams</option><option value="5">5 teams</option><option value="6">6 teams</option></select>
+      <button class="b-g" id="bRandTeams">🎲 Random teams</button><button class="b-n" id="bSolo">Everyone solo</button></div>
+    <p style="font-size:13px;opacity:.8;margin:0 0 6px">Custom teams: type a team name next to a player (blank = solo) and press Enter.</p>
+    <datalist id="teamList"></datalist><div id="teams"></div><div id="players"></div>
+    <div style="margin-top:8px"><button class="b-no" id="bClear">Remove all players</button></div></div>
+  <div class="card"><h3>Game</h3>
+    <div style="display:flex;gap:8px"><select id="games" style="flex:1;min-width:0"></select><button class="b-n" id="bLoad">Load / restart</button></div>
+    <button class="b-g" id="bPlayed" style="width:100%;margin-top:8px"></button>
+    <button class="b-n" id="bUnplayed" style="width:100%;margin-top:8px">↩ Undo: put it back in the game list</button>
+    <p style="font-size:13px;opacity:.8;margin:8px 0 0">Edit the files in <b>games/</b>, then press Load to pick up changes.</p></div>
+  <div class="card"><h3>Players join at</h3><div id="url" style="font-weight:800"></div>
+    <button class="b-g" id="bJoin" style="width:100%;margin-top:8px"></button>
+    <p style="margin:8px 0 0;font-size:13px">TV page: <a href="/tv" target="_blank">/tv</a> (open it in its own window and share/cast that window — never this one).</p></div>
+</div>
+<script src="/common.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+let S = null, ddBuilt = false;
+const api = connect({ t: 'hello', role: 'host' }, s => { S = s; render(s); });
+const send = m => api.send(m);
+const show = (id, on) => { $(id).hidden = !on; };
+
+function render(s) {
+  const rows = Math.max(0, ...s.cats.map(c => c.cells.length));
+  const b = $('board'); b.style.setProperty('--rows', rows); b.style.gridTemplateColumns = `repeat(${s.cats.length},1fr)`;
+  b.innerHTML = s.cats.map(c => `<div class="cat">${esc(c.name)}</div>`).join('') +
+    Array.from({ length: rows }, (_, r) => s.cats.map((c, ci) => { const x = c.cells[r]; return x ? `<div class="cell ${x.used ? 'used' : ''}" data-c="${ci}" data-i="${r}">$${x.v}${s.host.ddCells.includes(ci + '-' + r) ? '<span class="ddtag">DD</span>' : ''}</div>` : '<div></div>'; }).join('')).join('');
+  b.querySelectorAll('.cell:not(.used)').forEach(el => el.onclick = () => send({ t: 'select', c: +el.dataset.c, i: +el.dataset.i }));
+
+  const inFinal = !!s.fj;
+  const st = $('status'), who = s.ents.find(e => e.key === s.buzz);
+
+  $('roundName').textContent = inFinal ? 'Final Jeopardy' : s.roundName;
+  $('bUndo').disabled = !s.host.undo;
+  $('bUndo').title = s.host.undo ? 'Undo: ' + s.host.undo : 'Nothing to undo';
+  $('bUndo').innerHTML = s.host.undo ? `↶ Undo ${esc(s.host.undo)} <kbd>U</kbd>` : '↶ Undo <kbd>U</kbd>';
+  show('sndWarn', !s.sound);
+  // ---- auto-host
+  const A = s.auto.on;
+  $('bAuto').className = A ? 'b-no' : 'b-g';
+  $('bAuto').textContent = A ? '⏹ Turn off auto-host (back to you hosting)' : '▶ Turn on auto-host';
+  if (document.activeElement !== $('hostName')) $('hostName').value = s.auto.host;
+  const vopts = Object.entries(s.auto.voices).map(([k, n]) => `<option value="${k}" ${k === s.auto.voice ? 'selected' : ''}>${esc(n)}</option>`).join('');
+  if (document.activeElement !== $('voice') && $('voice').dataset.h !== vopts) { $('voice').innerHTML = vopts; $('voice').dataset.h = vopts; }
+  $('voice').disabled = $('bTry').disabled = !s.auto.voiceOk;
+  $('autoInfo').innerHTML = (s.host.onBattery ? '<div style="color:#ffcc00;font-weight:800">🔌 Plug in the laptop: on battery the host talks and listens much slower.</div>' : '') + (A
+    ? `<b>${esc(s.auto.host)}</b> reads clues on the TV, phones pick clues and answer out loud, and other players can overrule a call.
+       Answers are hidden here so you can play. Your buttons below still work if you need to step in.<br>
+       Phones answer by voice at <b>${esc(s.host.secureUrl || '(https unavailable)')}</b> (the TV's QR code points there).
+       One-time setup to skip the "not private" warning: <b>${esc(s.host.setupUrl)}</b>`
+    : 'Turn this on when you want to play: a virtual host reads the clues aloud and judges answers that players say into their phones. Best turned on before people join.');
+  const last = s.auto.says[s.auto.says.length - 1];
+  $('autoSay').textContent = A && last ? `🔊 "${last.text}"` : '';
+  $('sndWarn').textContent = A ? '🔇 TV sound is off: click once inside the TV window so the auto-host can talk.' : '🔇 TV sound is off: click once inside the TV window to turn it on.';
+  let img = null;
+  if (inFinal) {
+    const f = s.host.final;
+    $('meta').textContent = `FINAL JEOPARDY · ${f.category}`;
+    $('clue').textContent = f.clue; $('ans').textContent = f.answer; img = f.image;
+  } else {
+    const ctl = s.ents.find(e => e.key === s.control);
+    $('meta').textContent = s.cur ? `${s.cur.cat} · $${s.cur.value}${s.dd ? ' · DAILY DOUBLE' : ''}`
+      : s.over ? 'Game over!' : s.doubleNext ? 'Board cleared! Start Double Jeopardy below.' : s.finalNext ? 'Board cleared! Start Final Jeopardy below.'
+      : ctl ? `🎯 ${ctl.name} picks the next clue` : 'Pick a clue from the board';
+    $('clue').textContent = s.host.clue || ''; $('ans').textContent = s.host.answer || ''; img = s.host.image;
+  }
+  show('cimg', !!img); if (img && $('cimg').getAttribute('src') !== img) $('cimg').src = img;
+
+  // ---- Daily Double panel (built once per Daily Double so typing isn't interrupted)
+  show('ddp', s.phase === 'dd' || s.phase === 'ddwager');
+  if ((s.phase === 'dd' || s.phase === 'ddwager') && !ddBuilt) {
+    ddBuilt = true;
+    $('ddWho').innerHTML = s.ents.map(e => `<option value="${esc(e.key)}" ${e.key === s.control ? 'selected' : ''}>${esc(e.name)} (${money(e.score)})</option>`).join('');
+    $('ddAmt').value = ''; updHint();
+  }
+  if (s.phase !== 'dd' && s.phase !== 'ddwager') ddBuilt = false;
+
+  // ---- Final Jeopardy panel
+  show('fjp', inFinal && s.phase !== 'final');
+  show('mainBtns', !inFinal);
+  show('djStart', s.host.hasDouble && !inFinal);
+  $('djStart').disabled = s.phase !== 'board';
+  $('djStart').className = s.doubleNext ? 'b-g' : 'b-n';
+  show('fjStart', s.host.hasFinal && !inFinal && !s.host.hasDouble); // Final comes after the last round
+  $('fjStart').disabled = s.phase !== 'board' || !s.ents.length;
+  if (inFinal) {
+    const all = s.host.fjAll;
+    show('fjClue', s.phase === 'fj-cat'); show('fjReveal', s.phase === 'fj-clue'); show('fjFinish', s.phase === 'fj-reveal');
+    if (s.phase === 'fj-cat') $('fjInfo').textContent = `Wagers in: ${all.filter(x => x.wager !== null).length} of ${all.length}. Anyone who doesn't wager plays for $0.`;
+    if (s.phase === 'fj-clue') $('fjInfo').textContent = `Answers in: ${all.filter(x => x.answer !== null).length} of ${all.length}. Timer is on the TV.`;
+    if (s.phase === 'fj-reveal') $('fjInfo').textContent = 'One player at a time, lowest score first: ① Show their answer on the TV, ② mark it ✓ or ✗ (this reveals their wager and new score).';
+    const rows = s.phase === 'fj-reveal' ? [...all].sort((a, b) => a.start - b.start) : all;
+    $('fjRows').innerHTML = rows.map(x => `<div class="fjrow ${x.judged === true ? 'ok' : x.judged === false ? 'no' : ''}" ${x.spot ? 'style="background:rgba(255,204,51,.18)"' : ''}>
+      <b>${esc(x.name)}</b> <small>(${money(s.phase === 'fj-reveal' ? x.start : x.score)} going in)</small> · wager <b>${x.wager === null ? '—' : money(x.wager)}</b>
+      ${s.phase !== 'fj-cat' ? `<div class="a">${x.answer === null ? '<i style="opacity:.6">no answer</i>' : '“' + esc(x.answer) + '”'}</div>` : ''}
+      ${s.phase === 'fj-reveal' ? `<div style="display:flex;gap:6px;flex-wrap:wrap">
+        <button class="b-g" data-show="${esc(x.key)}">${x.spot ? '● On TV now' : x.shown ? 'Show again' : '① Show answer on TV'}</button>
+        <button class="b-ok" data-k="${esc(x.key)}" data-ok="1" ${x.shown ? '' : 'disabled'}>② ✓ Correct</button>
+        <button class="b-no" data-k="${esc(x.key)}" data-ok="0" ${x.shown ? '' : 'disabled'}>② ✗ Wrong</button></div>` : ''}
+    </div>`).join('');
+    $('fjRows').querySelectorAll('button[data-k]').forEach(el => el.onclick = () => send({ t: 'fjJudge', key: el.dataset.k, correct: el.dataset.ok === '1' }));
+    $('fjRows').querySelectorAll('button[data-show]').forEach(el => el.onclick = () => send({ t: 'fjShow', key: el.dataset.show }));
+  }
+
+  // ---- status line
+  if (s.phase === 'dd') { st.className = 'buzz'; st.textContent = s.ents.length ? 'Daily Double! Pick who is playing below' : 'Daily Double! (no players have joined)'; }
+  else if (s.phase === 'ddwager') { st.className = 'buzz'; st.textContent = `Waiting for ${s.buzzName} to wager on their phone…`; }
+  else if (s.phase === 'answering' && s.wager !== null) { st.className = 'buzz'; st.textContent = `${s.buzzName} wagered ${money(s.wager)}. Read the clue. Correct or wrong?`; }
+  else if (s.phase === 'answering') { st.className = 'buzz'; st.textContent = `${s.buzzName}${who && who.team ? ' (' + who.name + ')' : ''} buzzed in!${A ? ' Listening on their phone…' : ''}`; }
+  else if (s.phase === 'judging' && s.auto.judging) { const j = s.auto.judging; st.className = 'buzz'; st.textContent = `Heard “${j.heard}”: ${j.verdict === 'yes' ? '✓ correct' : '✗ wrong'}${j.flipped === 'kept' ? ' (players kept it)' : j.flipped ? ' (overruled by players)' : j.challenge ? ` (${j.name} is challenging: ✓${j.votes} ✗${j.no})` : ''}. Correct/Wrong below overrides.`; }
+  else if (s.phase === 'open') { st.className = 'open'; st.textContent = 'Buzzers OPEN'; }
+  else if (s.phase === 'clue') { st.className = ''; st.textContent = 'Read the clue, then open buzzers'; }
+  else if (s.phase === 'fj-cat') { st.className = 'buzz'; st.textContent = 'Players are wagering on their phones'; }
+  else if (s.phase === 'fj-clue') { st.className = 'open'; st.textContent = 'Players are writing answers'; }
+  else if (s.phase === 'fj-reveal') { st.className = ''; st.textContent = 'Reveal each answer'; }
+  else if (s.phase === 'final') { const t = [...s.ents].sort((a, b) => b.score - a.score)[0]; st.className = 'buzz'; st.textContent = t ? `🏆 ${t.name} wins with ${money(t.score)}!` : 'Game over'; }
+  else { st.className = ''; st.textContent = s.phase === 'reveal' ? 'Answer shown on TV' : 'Buzzers closed'; }
+  $('bOpen').disabled = s.phase !== 'clue';
+  $('bOk').disabled = $('bNo').disabled = !['answering', 'judging'].includes(s.phase);
+  $('bToss').disabled = s.phase !== 'answering' || s.wager !== null;
+  $('bRev').disabled = !['dd', 'ddwager', 'clue', 'open', 'answering', 'judging'].includes(s.phase);
+  $('bBack').disabled = !s.cur;
+
+  // ---- scores
+  $('scores').innerHTML = s.ents.length ? s.ents.map(e => `<div class="row ${s.buzz === e.key ? 'buzzed' : ''}">
+    <button data-ctl="${esc(e.key)}" title="Make them pick next" style="${e.key === s.control ? 'background:#fff;color:#000' : 'opacity:.45'}">🎯</button>
+    <div class="nm">${esc(e.name)}${e.team ? `<br><small>${e.members.map(m => `<span class="${m.on ? '' : 'off'}">${esc(m.name)}</span>`).join(', ')}</small>` : (e.members[0].on ? '' : ' <small>(offline)</small>')}</div>
+    <div class="sv">${money(e.score)}</div>
+    <button data-k="${esc(e.key)}" data-d="-100">−</button><button data-k="${esc(e.key)}" data-d="100">+</button></div>`).join('')
+    : '<small>No one has joined yet.</small>';
+  $('scores').querySelectorAll('button[data-d]').forEach(el => el.onclick = () => send({ t: 'adjust', key: el.dataset.k, delta: +el.dataset.d }));
+  $('scores').querySelectorAll('button[data-ctl]').forEach(el => el.onclick = () => send({ t: 'setControl', key: el.dataset.ctl }));
+
+  // ---- players
+  $('teamList').innerHTML = s.teams.map(t => `<option value="${esc(t)}">`).join('');
+  const typing = document.activeElement && document.activeElement.classList.contains('tm');
+  if (!typing) $('players').innerHTML = s.host.players.length ? s.host.players.map(p => `<div class="row">
+    <div class="nm ${p.on ? '' : 'off'}">${esc(p.name)}${p.on ? '' : ' <small>offline</small>'}</div>
+    <input class="tm" list="teamList" data-id="${esc(p.id)}" value="${esc(p.team)}" placeholder="solo" maxlength="20" style="width:160px;padding:4px 6px;font-size:14px">
+    <button data-id="${esc(p.id)}" style="background:var(--red)">Remove</button></div>`).join('') : '<small>No one has joined yet.</small>';
+  $('teams').innerHTML = s.teams.map(t => { const n = s.host.players.filter(p => p.team === t).length; return `<div class="row"><div class="nm">👥 <b>${esc(t)}</b> <small>${n} player${n === 1 ? '' : 's'}</small></div><button data-team="${esc(t)}" style="background:var(--red)">Remove team</button></div>`; }).join('');
+  $('teams').querySelectorAll('button[data-team]').forEach(el => el.onclick = () => confirm(`Remove "${el.dataset.team}"? Its players go back to solo.`) && send({ t: 'removeTeam', team: el.dataset.team }));
+  $('bRandTeams').disabled = $('bSolo').disabled = !s.host.players.length;
+  if (!typing) $('players').querySelectorAll('input.tm').forEach(el => {
+    const set = () => { if (el.value.trim() !== (S.host.players.find(p => p.id === el.dataset.id) || {}).team) send({ t: 'setTeam', id: el.dataset.id, team: el.value }); };
+    el.onkeydown = e => { if (e.key === 'Enter') { set(); el.blur(); } e.stopPropagation(); };
+    el.onchange = set;
+  });
+  if (!typing) $('players').querySelectorAll('button').forEach(el => el.onclick = () => confirm('Remove this player? Their phone goes back to the join screen.') && send({ t: 'kick', id: el.dataset.id }));
+
+  // ---- game picker
+  const g = $('games'); if (document.activeElement !== g) {
+    const opt = f => `<option value="${esc(f.file)}" ${f.file === s.host.gameFile ? 'selected' : ''}>${esc(f.title)}</option>`;
+    const fam = s.host.games.filter(f => !f.adult && !f.test), adult = s.host.games.filter(f => f.adult), test = s.host.games.filter(f => f.test);
+    g.innerHTML = (test.length ? `<optgroup label="Practice">${test.map(opt).join('')}</optgroup>` : '') + `<optgroup label="Family games">${fam.map(opt).join('')}</optgroup>` + (adult.length ? `<optgroup label="🔞 Adults only (18+)">${adult.map(opt).join('')}</optgroup>` : '');
+  }
+  const pl = $('bPlayed'); show('bPlayed', !!s.host.gameFile && !s.host.isTest); // the practice game is never archived
+  pl.disabled = s.host.archived; show('bUnplayed', s.host.archived);
+  pl.textContent = s.host.archived ? `✅ "${s.host.gameTitle}" is marked as played (moved to games/archive)` : (s.phase === 'final' ? '🏁 Game over: mark ' : '✅ Mark ') + `"${s.host.gameTitle}" as played`;
+  pl.style.outline = s.phase === 'final' && !s.host.archived ? '4px solid #ffcc00' : '';
+  $('err').style.display = s.host.error ? 'block' : 'none'; $('err').textContent = s.host.error || '';
+  $('url').textContent = s.joinUrl;
+  $('bJoin').innerHTML = (s.showJoin ? 'Hide' : 'Show') + ' the big QR code on the TV <kbd>Q</kbd>';
+  // before the game: one big button to dismiss the join screen and reveal the board + categories
+  show('bStart', s.showJoin && !inFinal);
+  $('bStart').disabled = !s.ents.length;
+  $('bStart').innerHTML = s.ents.length ? `▶ Everyone's in: show the board on the TV <kbd>Q</kbd>` : 'Waiting for players to join…';
+  if (s.showJoin && !s.cur && !inFinal) $('meta').textContent = s.ents.length ? `${s.ents.length} joined. When everyone's in, show the board.` : 'Players: scan the QR code on the TV to join.';
+}
+$('bStart').onclick = () => send({ t: 'toggleJoin' });
+$('bAuto').onclick = () => {
+  const on = !S.auto.on;
+  if (on && !confirm('Turn on auto-host?\n\nThe answers disappear from this screen so you can play, a virtual host reads everything aloud on the TV, and phones pick clues and answer out loud.')) return;
+  send({ t: 'autoHost', on, name: $('hostName').value });
+};
+$('voice').onchange = () => send({ t: 'autoHost', on: S.auto.on, name: $('hostName').value, voice: $('voice').value });
+let tryAudio = null;
+$('bTry').onclick = () => {
+  if (tryAudio) tryAudio.pause();
+  $('bTry').textContent = '…'; tryAudio = new Audio('/tts-sample?v=' + $('voice').value);
+  tryAudio.oncanplay = () => { $('bTry').textContent = '▶ Try'; }; tryAudio.onerror = () => { $('bTry').textContent = '▶ Try'; alert('That voice is not available right now.'); };
+  tryAudio.play().catch(() => {});
+};
+$('hostName').addEventListener('change', () => send({ t: 'autoHost', on: S.auto.on, name: $('hostName').value }));
+$('hostName').addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Enter') $('hostName').blur(); });
+$('bJoin').onclick = () => send({ t: 'toggleJoin' });
+
+// Daily Double
+const ddMaxFor = () => { const e = S && S.ents.find(x => x.key === $('ddWho').value); return Math.max(e ? e.score : 0, S ? S.host.maxWager : 1000); };
+function updHint() { $('ddHint').textContent = `Allowed wager: $0 to ${money(ddMaxFor())} (their score, or the board's top value if that's higher).`; }
+$('ddWho').onchange = () => { updHint(); if (S.phase === 'ddwager') send({ t: 'ddAsk', key: $('ddWho').value }); };
+$('ddAsk').onclick = () => $('ddWho').value && send({ t: 'ddAsk', key: $('ddWho').value });
+const ddGo = () => { if ($('ddWho').value && $('ddAmt').value !== '') send({ t: 'ddStart', key: $('ddWho').value, wager: +$('ddAmt').value }); };
+$('ddGo').onclick = ddGo;
+$('ddAmt').addEventListener('keydown', e => { if (e.key === 'Enter') ddGo(); });
+
+// Final Jeopardy
+$('fjStart').onclick = () => confirm('Start Final Jeopardy now?') && send({ t: 'fjStart' });
+$('djStart').onclick = () => (S.doubleNext || confirm('Some clues are still on the board. Skip to Double Jeopardy anyway?')) && send({ t: 'nextRound' });
+$('bUndo').onclick = () => send({ t: 'undo' });
+$('fjClue').onclick = () => send({ t: 'fjClue' });
+$('fjReveal').onclick = () => send({ t: 'fjReveal' });
+$('fjFinish').onclick = () => send({ t: 'fjFinish' });
+$('fjCancel').onclick = () => confirm('Cancel Final Jeopardy and go back to the board? Wagers and answers are discarded.') && send({ t: 'fjCancel' });
+
+$('bRandTeams').onclick = () => confirm(`Shuffle everyone into ${$('teamCount').value} random teams? This resets all scores.`) && send({ t: 'randomTeams', count: +$('teamCount').value });
+$('bSolo').onclick = () => confirm('Take everyone off their teams so they play solo?') && send({ t: 'allSolo' });
+$('bClear').onclick = () => confirm('Remove ALL players and clear scores? Everyone will need to join again.') && send({ t: 'clearPlayers' });
+$('bOpen').onclick = () => send({ t: 'open' });
+$('bOk').onclick = () => send({ t: 'correct' });
+$('bNo').onclick = () => send({ t: 'wrong' });
+$('bToss').onclick = () => send({ t: 'clearBuzz' });
+$('bRev').onclick = () => send({ t: 'reveal' });
+$('bBack').onclick = () => send({ t: 'back' });
+$('bReset').onclick = () => confirm('Reset all scores to $0?') && send({ t: 'resetScores' });
+$('bPlayed').onclick = () => confirm(`Mark "${S.host.gameTitle}" as played?\n\nIt moves to games/archive/ and leaves the game list, so you won't play it again and new games won't reuse its answers. The board stays up until you load another game.`) && send({ t: 'archive' });
+$('bUnplayed').onclick = () => send({ t: 'unarchive' });
+$('bLoad').onclick = () => {
+  const f = S && S.host.games.find(x => x.file === $('games').value);
+  if (f && f.adult && !confirm('🔞 This is an ADULTS-ONLY game. Make sure no kids are watching the TV. Load it?')) return;
+  confirm('Load this game? This clears the board and all scores (players stay).') && send({ t: 'load', file: $('games').value });
+};
+addEventListener('keydown', e => {
+  if (['SELECT', 'INPUT'].includes(document.activeElement.tagName)) return;
+  const k = { ' ': 'open', c: 'correct', x: 'wrong', t: 'clearBuzz', r: 'reveal', b: 'back', q: 'toggleJoin', u: 'undo' }[e.key.toLowerCase()];
+  if (k) { e.preventDefault(); send({ t: k }); }
+});
+</script></body></html>
