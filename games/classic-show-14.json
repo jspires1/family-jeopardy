@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 14",
+  "categories": [
+    {
+      "name": "ALSO A SNAKE",
+      "clues": [
+        { "value": 200,   "clue": "A fluffy feathered scarf", "answer": "Boa" },
+        { "value": 400,   "clue": "A popular computer programming language", "answer": "Python" },
+        { "value": 600,   "clue": "A high-powered Dodge sports car", "answer": "Viper" },
+        { "value": 800,   "clue": "Civil War slang for an anti-war Northern Democrat", "answer": "Copperhead" },
+        { "value": 1000,  "clue": "A contestant in a footrace", "answer": "Racer" }
+      ]
+    },
+    {
+      "name": "WORLD MYTHOLOGY",
+      "clues": [
+        { "value": 200,   "clue": "This shape-shifting Norse trickster god", "answer": "Loki" },
+        { "value": 400,   "clue": "The jackal-headed Egyptian god of the dead", "answer": "Anubis" },
+        { "value": 600,   "clue": "The Norse gods' home, connected to Earth by a rainbow bridge", "answer": "Asgard" },
+        { "value": 800,   "clue": "This elephant-headed Hindu god removes obstacles", "answer": "Ganesha" },
+        { "value": 1000,  "clue": "The feathered serpent god of the Aztecs", "answer": "Quetzalcoatl" }
+      ]
+    },
+    {
+      "name": "COMPUTERS",
+      "clues": [
+        { "value": 200,   "clue": "Unwanted junk email", "answer": "Spam" },
+        { "value": 400,   "clue": "A tiny clickable picture on your screen", "answer": "An icon" },
+        { "value": 600,   "clue": "In a computer, CPU stands for this", "answer": "Central processing unit" },
+        { "value": 800,   "clue": "Alan Turing proposed this test of whether a machine can pass as human", "answer": "The Turing test" },
+        { "value": 1000,  "clue": "This \"law\" predicted chips would double their transistors about every two years", "answer": "Moore's law" }
+      ]
+    },
+    {
+      "name": "BEST PICTURE WINNERS",
+      "clues": [
+        { "value": 200,   "clue": "Frances McDormand lives out of a van in this 2020 winner", "answer": "Nomadland" },
+        { "value": 400,   "clue": "A hearing girl in a deaf family wants to sing in this 2021 winner", "answer": "CODA" },
+        { "value": 600,   "clue": "Michelle Yeoh jumps across the multiverse in this 2022 winner", "answer": "Everything Everywhere All at Once" },
+        { "value": 800,   "clue": "This 2008 winner is about a Mumbai teen on a game show", "answer": "Slumdog Millionaire" },
+        { "value": 1000,  "clue": "The final \"Lord of the Rings\" movie won 11 Oscars", "answer": "The Return of the King" }
+      ]
+    },
+    {
+      "name": "\"G\" IN GEOGRAPHY",
+      "clues": [
+        { "value": 200,   "clue": "Africa's smallest mainland country, it's a thin strip along a river of the same name", "answer": "The Gambia" },
+        { "value": 400,   "clue": "Scotland's largest city", "answer": "Glasgow" },
+        { "value": 600,   "clue": "This U.S. Pacific territory is \"where America's day begins\"", "answer": "Guam" },
+        { "value": 800,   "clue": "These Ecuadorian islands helped inspire Darwin", "answer": "The Galapagos Islands" },
+        { "value": 1000,  "clue": "The Mayan ruins of Tikal are in this Central American country", "answer": "Guatemala" }
+      ]
+    },
+    {
+      "name": "THE 1920s",
+      "clues": [
+        { "value": 200,   "clue": "The national ban on alcohol began in 1920", "answer": "Prohibition" },
+        { "value": 400,   "clue": "In 1927 he flew solo nonstop from New York to Paris", "answer": "Charles Lindbergh" },
+        { "value": 600,   "clue": "Mickey Mouse whistled in this 1928 cartoon", "answer": "Steamboat Willie" },
+        { "value": 800,   "clue": "These young women of the '20s wore bobbed hair and short skirts", "answer": "Flappers" },
+        { "value": 1000,  "clue": "A Tennessee teacher went on trial in 1925 for teaching evolution in this case", "answer": "The Scopes Trial" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "ARCHITECTS",
+        "clues": [
+          { "value": 400,   "clue": "He engineered the giant dome of Florence's cathedral in the 1400s", "answer": "Filippo Brunelleschi" },
+          { "value": 800,   "clue": "He designed the glass pyramid at the Louvre", "answer": "I.M. Pei" },
+          { "value": 1200,  "clue": "This Iraqi-British woman was the first female architect to win the Pritzker Prize", "answer": "Zaha Hadid" },
+          { "value": 1600,  "clue": "He designed the curvy, titanium-covered Guggenheim Museum in Bilbao", "answer": "Frank Gehry" },
+          { "value": 2000,  "clue": "After London's Great Fire, he designed St. Paul's Cathedral", "answer": "Christopher Wren" }
+        ]
+      },
+      {
+        "name": "SKYSCRAPERS",
+        "clues": [
+          { "value": 400,   "clue": "King Kong climbed this New York tower", "answer": "The Empire State Building" },
+          { "value": 800,   "clue": "The world's tallest building, in Dubai", "answer": "The Burj Khalifa" },
+          { "value": 1200,  "clue": "Chicago's Sears Tower was renamed this in 2009", "answer": "The Willis Tower" },
+          { "value": 1600,  "clue": "These twin towers are in Kuala Lumpur", "answer": "The Petronas Towers" },
+          { "value": 2000,  "clue": "This Taiwan skyscraper is named for its number of floors", "answer": "Taipei 101" }
+        ]
+      },
+      {
+        "name": "PORTMANTEAUS",
+        "clues": [
+          { "value": 400,   "clue": "Breakfast + lunch", "answer": "Brunch" },
+          { "value": 800,   "clue": "Smoke + fog", "answer": "Smog" },
+          { "value": 1200,  "clue": "Spoon + fork", "answer": "Spork" },
+          { "value": 1600,  "clue": "Camera + recorder", "answer": "Camcorder" },
+          { "value": 2000,  "clue": "Lewis Carroll mixed \"chuckle\" and \"snort\" into this word", "answer": "Chortle" }
+        ]
+      },
+      {
+        "name": "ANCIENT ROME",
+        "clues": [
+          { "value": 400,   "clue": "Octavian took this name as Rome's first emperor", "answer": "Augustus" },
+          { "value": 800,   "clue": "Caesar crossed this river in 49 B.C., starting a civil war", "answer": "The Rubicon" },
+          { "value": 1200,  "clue": "This emperor supposedly fiddled while Rome burned", "answer": "Nero" },
+          { "value": 1600,  "clue": "This Carthaginian general crossed the Alps with elephants", "answer": "Hannibal" },
+          { "value": 2000,  "clue": "This emperor built a 73-mile wall across northern Britain", "answer": "Hadrian" }
+        ]
+      },
+      {
+        "name": "MEASUREMENTS",
+        "clues": [
+          { "value": 400,   "clue": "Food energy is measured in these", "answer": "Calories" },
+          { "value": 800,   "clue": "Diamonds are weighed in these", "answer": "Carats" },
+          { "value": 1200,  "clue": "A ship's speed is measured in these", "answer": "Knots" },
+          { "value": 1600,  "clue": "Sailors measure water depth in these 6-foot units", "answer": "Fathoms" },
+          { "value": 2000,  "clue": "The number of feet in a mile", "answer": "5,280" }
+        ]
+      },
+      {
+        "name": "FAMOUS SPEECHES",
+        "clues": [
+          { "value": 400,   "clue": "Martin Luther King Jr. gave his most famous speech on the steps of this", "answer": "The Lincoln Memorial" },
+          { "value": 800,   "clue": "\"We shall fight on the beaches,\" he told Parliament in 1940", "answer": "Winston Churchill" },
+          { "value": 1200,  "clue": "FDR said \"the only thing we have to fear is\" this", "answer": "Fear itself" },
+          { "value": 1600,  "clue": "JFK said \"ask not what your country can do for you\" in this kind of speech", "answer": "His inaugural address" },
+          { "value": 2000,  "clue": "A dying Yankee legend called himself \"the luckiest man on the face of the earth\" at this ballpark in 1939", "answer": "Yankee Stadium" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "LANGUAGES",
+    "clue": "L.L. Zamenhof created it in 1887 as an easy universal second language",
+    "answer": "Esperanto",
+    "seconds": 30
+  }
+}

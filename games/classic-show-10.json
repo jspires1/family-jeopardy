@@ -1,0 +1,135 @@
+{
+  "title": "Classic Show Format 10",
+  "categories": [
+    {
+      "name": "ALSO A DANCE",
+      "clues": [
+        { "value": 200,   "clue": "To breeze through easily, as in \"___ through the exam\"", "answer": "Waltz" },
+        { "value": 400,   "clue": "A seat hung from ropes or chains on a playground", "answer": "Swing" },
+        { "value": 600,   "clue": "To mix up a deck of cards", "answer": "Shuffle" },
+        { "value": 800,   "clue": "The spool that holds fishing line", "answer": "Reel" },
+        { "value": 1000,  "clue": "This South Carolina port city", "answer": "Charleston" }
+      ]
+    },
+    {
+      "name": "LATIN AMERICAN LIT",
+      "clues": [
+        { "value": 200,   "clue": "This Colombian wrote \"One Hundred Years of Solitude\"", "answer": "Gabriel Garcia Marquez" },
+        { "value": 400,   "clue": "This Chilean poet won the 1971 Nobel Prize", "answer": "Pablo Neruda" },
+        { "value": 600,   "clue": "This Brazilian wrote \"The Alchemist\"", "answer": "Paulo Coelho" },
+        { "value": 800,   "clue": "This Chilean novelist wrote \"The House of the Spirits\"", "answer": "Isabel Allende" },
+        { "value": 1000,  "clue": "This blind Argentine was famous for short stories full of labyrinths and mirrors", "answer": "Jorge Luis Borges" }
+      ]
+    },
+    {
+      "name": "ASTRONOMY",
+      "clues": [
+        { "value": 200,   "clue": "The nearest big spiral galaxy to ours", "answer": "Andromeda" },
+        { "value": 400,   "clue": "Halley's is the best known of these icy visitors with glowing tails", "answer": "A comet" },
+        { "value": 600,   "clue": "This constellation, the Hunter, has three stars in a row as his belt", "answer": "Orion" },
+        { "value": 800,   "clue": "The distance light travels in 365 days", "answer": "A light-year" },
+        { "value": 1000,  "clue": "The brightest star in the night sky, nicknamed the \"Dog Star\"", "answer": "Sirius" }
+      ]
+    },
+    {
+      "name": "'80s MOVIES",
+      "clues": [
+        { "value": 200,   "clue": "Tom Hanks wakes up as a grown-up in this 1988 comedy", "answer": "Big" },
+        { "value": 400,   "clue": "Whatever you do, don't feed them after midnight in this 1984 film", "answer": "Gremlins" },
+        { "value": 600,   "clue": "Mr. Miyagi trains Daniel in this 1984 film", "answer": "The Karate Kid" },
+        { "value": 800,   "clue": "Matthew Broderick skips school in Chicago in this 1986 film", "answer": "Ferris Bueller's Day Off" },
+        { "value": 1000,  "clue": "Five teens spend a Saturday in detention in this 1985 John Hughes film", "answer": "The Breakfast Club" }
+      ]
+    },
+    {
+      "name": "\"N\" IN GEOGRAPHY",
+      "clues": [
+        { "value": 200,   "clue": "Oslo is its capital", "answer": "Norway" },
+        { "value": 400,   "clue": "Pizza was born in this southern Italian city", "answer": "Naples" },
+        { "value": 600,   "clue": "These falls sit on the U.S.-Canada border", "answer": "Niagara Falls" },
+        { "value": 800,   "clue": "Its foggy Atlantic shoreline is called the Skeleton Coast", "answer": "Namibia" },
+        { "value": 1000,  "clue": "The largest country in Central America", "answer": "Nicaragua" }
+      ]
+    },
+    {
+      "name": "THE CIVIL WAR",
+      "clues": [
+        { "value": 200,   "clue": "This Confederate general surrendered at Appomattox in 1865", "answer": "Robert E. Lee" },
+        { "value": 400,   "clue": "The war's first shots were fired at this fort in Charleston Harbor", "answer": "Fort Sumter" },
+        { "value": 600,   "clue": "This 1863 Pennsylvania battle was the war's bloodiest", "answer": "Gettysburg" },
+        { "value": 800,   "clue": "This Confederate general got his rock-solid nickname for standing firm in 1861", "answer": "Stonewall Jackson" },
+        { "value": 1000,  "clue": "He was the only president of the Confederacy", "answer": "Jefferson Davis" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "SCULPTURE",
+        "clues": [
+          { "value": 400,   "clue": "Michelangelo's marble of Mary holding Jesus sits in St. Peter's Basilica", "answer": "The Pieta" },
+          { "value": 800,   "clue": "Rodin's famous figure sits with his chin on his hand", "answer": "The Thinker" },
+          { "value": 1200,  "clue": "This armless statue of a Greek goddess was found on an Aegean island in 1820", "answer": "Venus de Milo" },
+          { "value": 1600,  "clue": "Chicago's mirrored \"Bean\" is officially called this", "answer": "Cloud Gate" },
+          { "value": 2000,  "clue": "He was the sculptor of Mount Rushmore", "answer": "Gutzon Borglum" }
+        ]
+      },
+      {
+        "name": "WATERFALLS",
+        "clues": [
+          { "value": 400,   "clue": "The world's tallest waterfall, in Venezuela", "answer": "Angel Falls" },
+          { "value": 800,   "clue": "Oregon's tallest waterfall plunges 620 feet in the Columbia River Gorge", "answer": "Multnomah Falls" },
+          { "value": 1200,  "clue": "These falls with about 275 drops sit on the Argentina-Brazil border", "answer": "Iguazu Falls" },
+          { "value": 1600,  "clue": "The tallest waterfall in a California national park shares that park's name", "answer": "Yosemite Falls" },
+          { "value": 2000,  "clue": "The name of this Icelandic waterfall means \"golden falls\"", "answer": "Gullfoss" }
+        ]
+      },
+      {
+        "name": "BABY ANIMALS",
+        "clues": [
+          { "value": 400,   "clue": "A baby goat", "answer": "A kid" },
+          { "value": 800,   "clue": "A baby fox", "answer": "A kit" },
+          { "value": 1200,  "clue": "A baby owl", "answer": "An owlet" },
+          { "value": 1600,  "clue": "A baby swan", "answer": "A cygnet" },
+          { "value": 2000,  "clue": "A baby hare", "answer": "A leveret" }
+        ]
+      },
+      {
+        "name": "THE 14TH CENTURY",
+        "clues": [
+          { "value": 400,   "clue": "This plague killed about a third of Europe in the 1340s", "answer": "The Black Death" },
+          { "value": 800,   "clue": "This conflict between England and France actually lasted 116 years", "answer": "The Hundred Years' War" },
+          { "value": 1200,  "clue": "Geoffrey Chaucer's pilgrims tell stories on their way to a cathedral in this work", "answer": "The Canterbury Tales" },
+          { "value": 1600,  "clue": "This Mongol-founded Chinese dynasty fell to the Ming in 1368", "answer": "The Yuan dynasty" },
+          { "value": 2000,  "clue": "This Moroccan traveler journeyed about 75,000 miles across the Muslim world", "answer": "Ibn Battuta" }
+        ]
+      },
+      {
+        "name": "DOUBLE \"O\"",
+        "clues": [
+          { "value": 400,   "clue": "North America's largest deer", "answer": "Moose" },
+          { "value": 800,   "clue": "An Arctic snow house", "answer": "Igloo" },
+          { "value": 1200,  "clue": "Giant pandas eat almost nothing but this", "answer": "Bamboo" },
+          { "value": 1600,  "clue": "A Wild West bar with swinging doors", "answer": "Saloon" },
+          { "value": 2000,  "clue": "This marsupial can hop about 30 miles per hour", "answer": "Kangaroo" }
+        ]
+      },
+      {
+        "name": "INVENTIVE WOMEN",
+        "clues": [
+          { "value": 400,   "clue": "Ruth Wakefield created this cookie at her Toll House Inn", "answer": "The chocolate chip cookie" },
+          { "value": 800,   "clue": "Josephine Cochrane invented this kitchen machine in 1886 to stop servants chipping her china", "answer": "The dishwasher" },
+          { "value": 1200,  "clue": "Margaret Knight built a machine to make these flat-bottomed grocery holders", "answer": "Paper bags" },
+          { "value": 1600,  "clue": "Stephanie Kwolek invented this super-strong fiber used in bulletproof vests", "answer": "Kevlar" },
+          { "value": 2000,  "clue": "In 1966 nurse Marie Van Brittan Brown invented the first one of these for houses, with a camera at the door", "answer": "A home security system" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "CAPITAL CITIES",
+    "clue": "It's the only national capital in the world that borders two other countries",
+    "answer": "Bratislava",
+    "seconds": 30
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "title": "Late Night Edition 1",
+  "categories": [
+    {
+      "name": "Movie Plots, Badly Explained",
+      "clues": [
+        { "value": 200,   "clue": "Grandpa opens a petting zoo with no fences, and the guests become snacks", "answer": "Jurassic Park" },
+        { "value": 400,   "clue": "Kids play a board game and it turns their house into a zoo", "answer": "Jumanji" },
+        { "value": 600,   "clue": "A guy finds out his whole town is a TV set and his wife keeps doing product placement", "answer": "The Truman Show" },
+        { "value": 800,   "clue": "A rich guy hires a woman for the week, then takes her shopping on Rodeo Drive", "answer": "Pretty Woman" },
+        { "value": 1000,  "clue": "A kid sees dead people, and one of them is his therapist", "answer": "The Sixth Sense" }
+      ]
+    },
+    {
+      "name": "IKEA Furniture or Metal Band?",
+      "clues": [
+        { "value": 200,   "clue": "Kallax", "answer": "IKEA (a shelf)" },
+        { "value": 400,   "clue": "Meshuggah", "answer": "Metal band" },
+        { "value": 600,   "clue": "Ektorp", "answer": "IKEA (a sofa)" },
+        { "value": 800,   "clue": "Opeth", "answer": "Metal band" },
+        { "value": 1000,  "clue": "Hemnes", "answer": "IKEA (a dresser)" }
+      ]
+    },
+    {
+      "name": "Real Warning Labels",
+      "clues": [
+        { "value": 200,   "clue": "On a Superman costume: \"Wearing this does not enable you to ___\"", "answer": "Fly" },
+        { "value": 400,   "clue": "On an iron: \"Never iron clothes while they are being ___\"", "answer": "Worn" },
+        { "value": 600,   "clue": "On a hair dryer: \"Do not use while ___\"", "answer": "Sleeping" },
+        { "value": 800,   "clue": "On a sleeping pill: \"Warning: may cause ___\"", "answer": "Drowsiness" },
+        { "value": 1000,  "clue": "On a toilet brush: \"Do not use for personal ___\"", "answer": "Hygiene" }
+      ]
+    },
+    {
+      "name": "Late Night Legends",
+      "clues": [
+        { "value": 200,   "clue": "This \"Late Late Show\" host became famous for singing in his car with celebrities", "answer": "James Corden" },
+        { "value": 400,   "clue": "This gap-toothed Indiana native gave us the nightly Top Ten List", "answer": "David Letterman" },
+        { "value": 600,   "clue": "This host, famous for his car collection and denim shirts, took over \"The Tonight Show\" in 1992", "answer": "Jay Leno" },
+        { "value": 800,   "clue": "This tall redhead went from writing for a famous cartoon family to hosting \"Late Night\" in 1993", "answer": "Conan O'Brien" },
+        { "value": 1000,  "clue": "Before \"The Late Show,\" he played a blowhard conservative pundit on Comedy Central", "answer": "Stephen Colbert" }
+      ]
+    },
+    {
+      "name": "Things Your Dad Yells",
+      "clues": [
+        { "value": 200,   "clue": "\"Put that back! We're not ___ of money!\"", "answer": "Made" },
+        { "value": 400,   "clue": "\"Turn off the lights! You think ___ is free?\"", "answer": "Electricity" },
+        { "value": 600,   "clue": "\"Don't make me turn this ___ around!\"", "answer": "Car" },
+        { "value": 800,   "clue": "\"I don't know, go ask your ___\"", "answer": "Mother" },
+        { "value": 1000,  "clue": "\"I'm not sleeping, I'm just resting my ___\"", "answer": "Eyes" }
+      ]
+    },
+    {
+      "name": "Dumb Laws (Reportedly)",
+      "clues": [
+        { "value": 200,   "clue": "In Alabama, it's supposedly illegal to wear a fake one of these in church to make people laugh", "answer": "Mustache" },
+        { "value": 400,   "clue": "In Gainesville, Georgia, fried chicken must be eaten with your hands, not this", "answer": "A fork" },
+        { "value": 600,   "clue": "Vermont supposedly once required a husband's written permission for his wife to wear these", "answer": "False teeth" },
+        { "value": 800,   "clue": "In Kentucky, it's supposedly illegal to carry this frozen treat in your back pocket", "answer": "An ice cream cone" },
+        { "value": 1000,  "clue": "In Arizona, donkeys supposedly aren't allowed to do this in a bathtub", "answer": "Sleep" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Prescription Drug or Transformer?",
+        "clues": [
+          { "value": 400,   "clue": "Lipitor", "answer": "Drug" },
+          { "value": 800,   "clue": "Grimlock", "answer": "Transformer" },
+          { "value": 1200,  "clue": "Zyrtec", "answer": "Drug" },
+          { "value": 1600,  "clue": "Ironhide", "answer": "Transformer" },
+          { "value": 2000,  "clue": "Lexapro", "answer": "Drug" }
+        ]
+      },
+      {
+        "name": "Translate the Corporate Speak",
+        "clues": [
+          { "value": 400,   "clue": "\"Let's circle back on that\" really means this", "answer": "We're never talking about this again" },
+          { "value": 800,   "clue": "\"Per my last email\" really means this", "answer": "Can you read?" },
+          { "value": 1200,  "clue": "\"We're like a family here\" really means this", "answer": "We won't pay you enough" },
+          { "value": 1600,  "clue": "\"Unlimited vacation\" really means this", "answer": "You'll never take a day off" },
+          { "value": 2000,  "clue": "\"Let's take this offline\" really means this", "answer": "Stop talking in this meeting" }
+        ]
+      },
+      {
+        "name": "Florida, Of Course",
+        "clues": [
+          { "value": 400,   "clue": "Florida's state beverage, squeezed from its most famous crop", "answer": "Orange juice" },
+          { "value": 800,   "clue": "Florida's nickname: the ___ State", "answer": "Sunshine" },
+          { "value": 1200,  "clue": "Fed up with spring break chaos, this Florida city told college kids \"just don't come\" in 2024", "answer": "Miami Beach" },
+          { "value": 1600,  "clue": "These huge lizards live alongside crocodiles in South Florida, the only place on Earth where both do", "answer": "Alligators" },
+          { "value": 2000,  "clue": "Spanish settlers founded this city in 1565, making it the oldest in the continental U.S.", "answer": "St. Augustine" }
+        ]
+      },
+      {
+        "name": "Overheard at Thanksgiving",
+        "clues": [
+          { "value": 400,   "clue": "\"Pass the ___ sauce,\" the jellied kind still shaped like the can", "answer": "Cranberry" },
+          { "value": 800,   "clue": "\"So when are you two getting ___?\"", "answer": "Married" },
+          { "value": 1200,  "clue": "\"No ___ at the table!\" (the P-word that starts every family fight)", "answer": "Politics" },
+          { "value": 1600,  "clue": "\"It's the turkey making you sleepy\": blame this chemical", "answer": "Tryptophan" },
+          { "value": 2000,  "clue": "\"The game's on!\" This NFL team has hosted a Thanksgiving game almost every year since 1934", "answer": "Detroit Lions" }
+        ]
+      },
+      {
+        "name": "Ways to Say Drunk",
+        "clues": [
+          { "value": 400,   "clue": "\"Three ___ to the wind\"", "answer": "Sheets" },
+          { "value": 800,   "clue": "\"Drunk as a ___\"", "answer": "Skunk" },
+          { "value": 1200,  "clue": "\"Feeling no ___\"", "answer": "Pain" },
+          { "value": 1600,  "clue": "\"She drank him under the ___\"", "answer": "Table" },
+          { "value": 2000,  "clue": "Drunk, or a cucumber soaked in brine", "answer": "Pickled" }
+        ]
+      },
+      {
+        "name": "Excuses for Being Late",
+        "clues": [
+          { "value": 400,   "clue": "\"Sorry, my ___ died\" (it's at 80%)", "answer": "Phone" },
+          { "value": 800,   "clue": "\"There was so much ___ on the highway\"", "answer": "Traffic" },
+          { "value": 1200,  "clue": "\"My alarm didn't go ___\"", "answer": "Off" },
+          { "value": 1600,  "clue": "\"I got stuck behind a school ___\"", "answer": "Bus" },
+          { "value": 2000,  "clue": "\"Sorry, my phone was on ___ mode\" (three words)", "answer": "Do Not Disturb" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Late Night TV",
+    "clue": "In 1954 this comedian became the very first host of \"The Tonight Show\"",
+    "answer": "Steve Allen",
+    "seconds": 30
+  }
+}

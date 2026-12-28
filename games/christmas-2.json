@@ -1,0 +1,135 @@
+{
+  "title": "Christmas Jeopardy 2: Holiday Hodgepodge",
+  "categories": [
+    {
+      "name": "Christmas Songs",
+      "clues": [
+        { "value": 200,  "clue": "In \"The Year Without a Santa Claus,\" this hot-headed brother feuds with Snow Miser", "answer": "Heat Miser" },
+        { "value": 400,  "clue": "In a 1940s novelty song, all he wanted for Christmas was his two front ones", "answer": "Teeth" },
+        { "value": 600,  "clue": "This Wham! singer later had solo hits like \"Faith\"", "answer": "George Michael" },
+        { "value": 800,  "clue": "She recorded \"Rockin' Around the Christmas Tree\" when she was just 13", "answer": "Brenda Lee" },
+        { "value": 1000, "clue": "This Puerto Rican singer wrote and recorded \"Feliz Navidad\"", "answer": "José Feliciano" }
+      ]
+    },
+    {
+      "name": "Holiday Movies",
+      "clues": [
+        { "value": 200,  "clue": "Tom Hanks voices this train worker in \"The Polar Express\"", "answer": "The Conductor" },
+        { "value": 400,  "clue": "In \"Christmas Vacation,\" Clark Griswold covers his house in 25,000 of these", "answer": "Lights" },
+        { "value": 600,  "clue": "In \"The Santa Clause,\" Tim Allen becomes Santa after doing this", "answer": "Putting on Santa's suit" },
+        { "value": 800,  "clue": "Jack Skellington is the Pumpkin King of this town", "answer": "Halloween Town" },
+        { "value": 1000, "clue": "The director of \"Elf,\" he went on to launch the Marvel movies with \"Iron Man\"", "answer": "Jon Favreau" }
+      ]
+    },
+    {
+      "name": "Winter Wonderland",
+      "clues": [
+        { "value": 200,  "clue": "Each one of these frozen crystals has six sides", "answer": "A snowflake" },
+        { "value": 400,  "clue": "These balls of ice fall during thunderstorms, sometimes as big as golf balls", "answer": "Hail" },
+        { "value": 600,  "clue": "A snowstorm with strong winds and almost no visibility for 3+ hours is officially this", "answer": "A blizzard" },
+        { "value": 800,  "clue": "Around December 21st, the Northern Hemisphere has this shortest day of the year", "answer": "The winter solstice" },
+        { "value": 1000, "clue": "It's when blowing snow makes the ground and sky blend into one white blur", "answer": "A whiteout" }
+      ]
+    },
+    {
+      "name": "Christmas Before & After",
+      "clues": [
+        { "value": 200,  "clue": "A decorated evergreen + a kid's hideout up in the branches", "answer": "Christmas tree house" },
+        { "value": 400,  "clue": "A carol from 1818 + a Ben Stiller movie where the exhibits come to life", "answer": "Silent Night at the Museum" },
+        { "value": 600,  "clue": "A red-and-white striped treat + a poisonous Australian amphibian", "answer": "Candy cane toad" },
+        { "value": 800,  "clue": "A Bobby Helms holiday hit + a Cleveland museum honoring music legends", "answer": "Jingle Bell Rock and Roll Hall of Fame" },
+        { "value": 1000, "clue": "A cookie that runs away + a Broadway musical about Don Quixote", "answer": "Gingerbread Man of La Mancha" }
+      ]
+    },
+    {
+      "name": "Characters",
+      "clues": [
+        { "value": 200,  "clue": "A magic old silk hat brings this snowman to life", "answer": "Frosty the Snowman" },
+        { "value": 400,  "clue": "Scrooge's late business partner, he appears in chains", "answer": "Jacob Marley" },
+        { "value": 600,  "clue": "Frosty the Snowman came to life when kids put this on his head", "answer": "An old silk hat" },
+        { "value": 800,  "clue": "Tiny Tim's father, he works for Scrooge", "answer": "Bob Cratchit" },
+        { "value": 1000, "clue": "In Tchaikovsky's 1892 holiday ballet, Clara's toy soldier leads his troops against this rodent villain", "answer": "The Mouse King" }
+      ]
+    },
+    {
+      "name": "Holidays & New Year's",
+      "clues": [
+        { "value": 200,  "clue": "On New Year's Eve, a giant ball drops in this New York City square", "answer": "Times Square" },
+        { "value": 400,  "clue": "This Jewish Festival of Lights lasts eight nights", "answer": "Hanukkah" },
+        { "value": 600,  "clue": "Sung at midnight on New Year's, this song comes from a Robert Burns poem", "answer": "\"Auld Lang Syne\"" },
+        { "value": 800,  "clue": "Kwanzaa, which starts December 26th, lasts this many days", "answer": "7" },
+        { "value": 1000, "clue": "In the UK and Canada, December 26th is this holiday", "answer": "Boxing Day" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Christmas by the Numbers",
+        "clues": [
+          { "value": 400,  "clue": "Not counting Marley, this many spirits visit Scrooge", "answer": "3" },
+          { "value": 800,  "clue": "Counting Rudolph, Santa's team has this many reindeer", "answer": "9" },
+          { "value": 1200, "clue": "In \"The Twelve Days of Christmas,\" this many lords are a-leaping", "answer": "10" },
+          { "value": 1600, "clue": "\"A Christmas Carol\" was first published in this year, give or take 2", "answer": "1843" },
+          { "value": 2000, "clue": "Add up every gift in all 12 verses of \"The Twelve Days of Christmas\" and you get this many", "answer": "364" }
+        ]
+      },
+      {
+        "name": "Toys & Gifts",
+        "clues": [
+          { "value": 400,  "clue": "Stores nearly had riots over these adoptable dolls in 1983", "answer": "Cabbage Patch Kids" },
+          { "value": 800,  "clue": "Tickle Me this was the must-have toy of 1996", "answer": "Elmo" },
+          { "value": 1200, "clue": "The 1998 holiday craze, this furry toy \"spoke\" its own language", "answer": "Furby" },
+          { "value": 1600, "clue": "This company's name comes from Danish words meaning \"play well\"", "answer": "LEGO" },
+          { "value": 2000, "clue": "Invented by a naval engineer, this toy can \"walk\" down stairs", "answer": "Slinky" }
+        ]
+      },
+      {
+        "name": "Holiday Rhyme Time",
+        "clues": [
+          { "value": 400,  "clue": "Logs to burn during the holiday season", "answer": "Yule fuel" },
+          { "value": 800,  "clue": "A complaint from a Christmas tree", "answer": "Pine whine" },
+          { "value": 1200, "clue": "A cheerful red holly fruit", "answer": "Merry berry" },
+          { "value": 1600, "clue": "Santa taking a short break", "answer": "Claus pause" },
+          { "value": 2000, "clue": "Sneaking quietly under the kissing plant", "answer": "Mistletoe tiptoe" }
+        ]
+      },
+      {
+        "name": "Christmas Trees",
+        "clues": [
+          { "value": 400,  "clue": "The Christmas tree tradition is usually traced to this country", "answer": "Germany" },
+          { "value": 800,  "clue": "Every year, a giant tree goes up over the ice rink at this New York City center", "answer": "Rockefeller Center" },
+          { "value": 1200, "clue": "\"O Tannenbaum\" is better known in English as this song", "answer": "\"O Christmas Tree\"" },
+          { "value": 1600, "clue": "Douglas, Fraser and noble are all popular types of this tree", "answer": "Fir" },
+          { "value": 2000, "clue": "Before electric lights, Christmas trees were lit with these, a real fire hazard", "answer": "Candles" }
+        ]
+      },
+      {
+        "name": "Christmas Music Stars",
+        "clues": [
+          { "value": 400,  "clue": "Crowned the \"Queen of Christmas,\" this singer's 1994 holiday hit returns to No. 1 every December", "answer": "Mariah Carey" },
+          { "value": 800,  "clue": "She purred her way through \"Santa Baby\" in 1953", "answer": "Eartha Kitt" },
+          { "value": 1200, "clue": "Street vendors sell these nuts hot-roasted at Christmastime, and Nat King Cole sang about them", "answer": "Chestnuts" },
+          { "value": 1600, "clue": "This Canadian singer released the 2011 Christmas album \"Under the Mistletoe\"", "answer": "Justin Bieber" },
+          { "value": 2000, "clue": "Run-DMC's 1987 holiday rap is \"Christmas in\" this Queens neighborhood", "answer": "Hollis" }
+        ]
+      },
+      {
+        "name": "Christmas Eats",
+        "clues": [
+          { "value": 400,  "clue": "This Christmas cookie is often shaped like a man with icing buttons", "answer": "Gingerbread" },
+          { "value": 800,  "clue": "In Britain, Christmas pudding is often set on fire with this liquor", "answer": "Brandy" },
+          { "value": 1200, "clue": "These small British Christmas pies used to be filled with real meat", "answer": "Mince pies" },
+          { "value": 1600, "clue": "This tall, sweet bread from Milan is an Italian Christmas staple", "answer": "Panettone" },
+          { "value": 2000, "clue": "This Scandinavian Christmas fish is soaked in lye before cooking", "answer": "Lutefisk" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Christmas Stories",
+    "clue": "In O. Henry's \"The Gift of the Magi,\" Jim sells this to buy combs for Della's hair",
+    "answer": "His (gold) watch",
+    "seconds": 30
+  }
+}

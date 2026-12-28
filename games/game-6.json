@@ -1,0 +1,135 @@
+{
+  "title": "Jeopardy! Game 6",
+  "categories": [
+    {
+      "name": "Put Them Together",
+      "clues": [
+        { "value": 200,  "clue": "A sweet bee product + Earth's satellite", "answer": "Honeymoon" },
+        { "value": 400,  "clue": "Something you spread on toast + a buzzing pest", "answer": "Butterfly" },
+        { "value": 600,  "clue": "A coffee mug + a plank of wood", "answer": "Cupboard" },
+        { "value": 800,  "clue": "An automobile + a dog or cat", "answer": "Carpet" },
+        { "value": 1000, "clue": "The time after dusk + a female horse", "answer": "Nightmare" }
+      ]
+    },
+    {
+      "name": "Planet Earth",
+      "clues": [
+        { "value": 200,  "clue": "It's the largest continent", "answer": "Asia" },
+        { "value": 400,  "clue": "The Earth's layers are the crust, the mantle and this, at the center", "answer": "The core" },
+        { "value": 600,  "clue": "This imaginary line divides the Northern and Southern Hemispheres", "answer": "The equator" },
+        { "value": 800,  "clue": "It's the largest hot desert in the world", "answer": "The Sahara" },
+        { "value": 1000, "clue": "This supercontinent began breaking apart about 200 million years ago", "answer": "Pangaea" }
+      ]
+    },
+    {
+      "name": "Mammals",
+      "clues": [
+        { "value": 200,  "clue": "It's the only mammal that can truly fly", "answer": "The bat" },
+        { "value": 400,  "clue": "A baby kangaroo is called this", "answer": "A joey" },
+        { "value": 600,  "clue": "It's the tallest mammal", "answer": "The giraffe" },
+        { "value": 800,  "clue": "This gentle \"sea cow\" swims in Florida's waters", "answer": "The manatee" },
+        { "value": 1000, "clue": "The platypus and the echidna are this rare kind of egg-laying mammal", "answer": "Monotremes" }
+      ]
+    },
+    {
+      "name": "Princesses",
+      "clues": [
+        { "value": 200,  "clue": "This princess has 70 feet of magic hair", "answer": "Rapunzel" },
+        { "value": 400,  "clue": "She left a glass slipper behind at the ball", "answer": "Cinderella" },
+        { "value": 600,  "clue": "Mulan disguises herself to fight in this country's army", "answer": "China" },
+        { "value": 800,  "clue": "Known as \"the People's Princess,\" she died in 1997", "answer": "Princess Diana" },
+        { "value": 1000, "clue": "This Hollywood star of \"Rear Window\" became Princess of Monaco", "answer": "Grace Kelly" }
+      ]
+    },
+    {
+      "name": "The Olympics",
+      "clues": [
+        { "value": 200,  "clue": "The Olympic flag has this many rings", "answer": "5" },
+        { "value": 400,  "clue": "This swimmer has won a record 23 Olympic gold medals", "answer": "Michael Phelps" },
+        { "value": 600,  "clue": "Milan shared the 2026 Winter Olympics with this Italian ski town", "answer": "Cortina d'Ampezzo" },
+        { "value": 800,  "clue": "The first modern Olympics were held here in 1896", "answer": "Athens" },
+        { "value": 1000, "clue": "Jesse Owens won 4 gold medals at the 1936 Olympics in this city", "answer": "Berlin" }
+      ]
+    },
+    {
+      "name": "Famous Faces",
+      "clues": [
+        { "value": 200,  "clue": "This British queen reigned for 70 years", "answer": "Queen Elizabeth II" },
+        { "value": 400,  "clue": "He co-founded Microsoft with Paul Allen", "answer": "Bill Gates" },
+        { "value": 600,  "clue": "This TV chef is famous for yelling on \"Hell's Kitchen\"", "answer": "Gordon Ramsay" },
+        { "value": 800,  "clue": "He runs Tesla and SpaceX", "answer": "Elon Musk" },
+        { "value": 1000, "clue": "This physicist wrote \"A Brief History of Time\"", "answer": "Stephen Hawking" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Famous Explorers",
+        "clues": [
+          { "value": 400,  "clue": "In 1492, he sailed the ocean blue", "answer": "Christopher Columbus" },
+          { "value": 800,  "clue": "He led the first expedition to sail around the world, though he died on the way", "answer": "Ferdinand Magellan" },
+          { "value": 1200, "clue": "In 1911, this Norwegian was the first to reach the South Pole", "answer": "Roald Amundsen" },
+          { "value": 1600, "clue": "This merchant from Venice traveled to the court of Kublai Khan", "answer": "Marco Polo" },
+          { "value": 2000, "clue": "He reached the top of Mount Everest with Edmund Hillary in 1953", "answer": "Tenzing Norgay" }
+        ]
+      },
+      {
+        "name": "Languages",
+        "clues": [
+          { "value": 400,  "clue": "It's the main language of Brazil", "answer": "Portuguese" },
+          { "value": 800,  "clue": "\"Danke\" means \"thank you\" in this language", "answer": "German" },
+          { "value": 1200, "clue": "Switzerland has this many official languages", "answer": "4" },
+          { "value": 1600, "clue": "More people speak this as their first language than any other", "answer": "Mandarin Chinese" },
+          { "value": 2000, "clue": "Spoken in parts of Spain and France, it isn't related to any other known language", "answer": "Basque" }
+        ]
+      },
+      {
+        "name": "Trees & Plants",
+        "clues": [
+          { "value": 400,  "clue": "Acorns grow on this tree", "answer": "The oak" },
+          { "value": 800,  "clue": "The world's tallest trees are this kind, in California", "answer": "Redwoods" },
+          { "value": 1200, "clue": "Plants use sunlight to make food through this process", "answer": "Photosynthesis" },
+          { "value": 1600, "clue": "\"Leaves of three, let it be\" warns you about this plant", "answer": "Poison ivy" },
+          { "value": 2000, "clue": "The Venus flytrap grows in the wild only in these two U.S. states", "answer": "North and South Carolina" }
+        ]
+      },
+      {
+        "name": "Sitcoms",
+        "clues": [
+          { "value": 400,  "clue": "Sheldon Cooper is a physicist on this show", "answer": "The Big Bang Theory" },
+          { "value": 800,  "clue": "Jerry, George, Elaine and Kramer star in this \"show about nothing\"", "answer": "Seinfeld" },
+          { "value": 1200, "clue": "This show is set in the Parks Department of Pawnee, Indiana", "answer": "Parks and Recreation" },
+          { "value": 1600, "clue": "The Dunphys and the Pritchetts are the families on this show", "answer": "Modern Family" },
+          { "value": 2000, "clue": "In this \"Cheers\" spinoff, Kelsey Grammer plays a radio psychiatrist", "answer": "Frasier" }
+        ]
+      },
+      {
+        "name": "Before & After",
+        "clues": [
+          { "value": 400,  "clue": "A fluffy carnival treat + a Halloween candy", "answer": "Cotton candy corn" },
+          { "value": 800,  "clue": "A classic American dessert + a circle graph", "answer": "Apple pie chart" },
+          { "value": 1200, "clue": "A 1987 Patrick Swayze film + an ABBA hit", "answer": "Dirty Dancing Queen" },
+          { "value": 1600, "clue": "A Disney movie about a lion cub + a giant ape", "answer": "The Lion King Kong" },
+          { "value": 2000, "clue": "A Renaissance genius + a Dan Brown thriller", "answer": "Leonardo da Vinci Code" }
+        ]
+      },
+      {
+        "name": "Racing",
+        "clues": [
+          { "value": 400,  "clue": "The Indianapolis 500 is this many miles long", "answer": "500" },
+          { "value": 800,  "clue": "Dale Earnhardt was a legend of this stock-car racing series", "answer": "NASCAR" },
+          { "value": 1200, "clue": "This famous French endurance race lasts 24 hours", "answer": "The 24 Hours of Le Mans" },
+          { "value": 1600, "clue": "The Kentucky Derby winner gets a blanket of these flowers", "answer": "Roses" },
+          { "value": 2000, "clue": "The overall leader of the Tour de France wears a jersey in this color", "answer": "Yellow" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "American Documents",
+    "clue": "This founding father wrote the first draft of the Declaration of Independence and died on its 50th anniversary",
+    "answer": "Thomas Jefferson",
+    "seconds": 30
+  }
+}

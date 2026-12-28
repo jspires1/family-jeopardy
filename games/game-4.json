@@ -1,0 +1,135 @@
+{
+  "title": "Jeopardy! Game 4",
+  "categories": [
+    {
+      "name": "Nicknames",
+      "clues": [
+        { "value": 200,  "clue": "Sin City", "answer": "Las Vegas" },
+        { "value": 400,  "clue": "The Windy City", "answer": "Chicago" },
+        { "value": 600,  "clue": "The Emerald Isle", "answer": "Ireland" },
+        { "value": 800,  "clue": "The Mile High City", "answer": "Denver" },
+        { "value": 1000, "clue": "The Eternal City", "answer": "Rome" }
+      ]
+    },
+    {
+      "name": "Sounds Alike",
+      "clues": [
+        { "value": 200,  "clue": "A body of water & to look", "answer": "Sea / See" },
+        { "value": 400,  "clue": "A flower & what you did with a canoe", "answer": "Rose / Rowed" },
+        { "value": 600,  "clue": "Gobbled up & the number after seven", "answer": "Ate / Eight" },
+        { "value": 800,  "clue": "A chess piece & the time after dusk", "answer": "Knight / Night" },
+        { "value": 1000, "clue": "A female sheep, an evergreen tree & the person I'm talking to", "answer": "Ewe / Yew / You" }
+      ]
+    },
+    {
+      "name": "Space Exploration",
+      "clues": [
+        { "value": 200,  "clue": "He was the first person to walk on the Moon", "answer": "Neil Armstrong" },
+        { "value": 400,  "clue": "This space telescope was launched in 1990", "answer": "The Hubble Space Telescope" },
+        { "value": 600,  "clue": "In 1983, she became the first American woman in space", "answer": "Sally Ride" },
+        { "value": 800,  "clue": "Launched by the Soviets in 1957, it was the first satellite in orbit", "answer": "Sputnik" },
+        { "value": 1000, "clue": "This NASA rover landed on Mars in 2021 carrying a small helicopter", "answer": "Perseverance" }
+      ]
+    },
+    {
+      "name": "Birds",
+      "clues": [
+        { "value": 200,  "clue": "It's the national bird of the United States", "answer": "The bald eagle" },
+        { "value": 400,  "clue": "This is the only bird that can fly backward", "answer": "The hummingbird" },
+        { "value": 600,  "clue": "Diving at over 200 mph, this falcon is the fastest animal on Earth", "answer": "The peregrine falcon" },
+        { "value": 800,  "clue": "This big flightless bird appears on Australia's coat of arms", "answer": "The emu" },
+        { "value": 1000, "clue": "New Zealanders are nicknamed after this flightless bird", "answer": "The kiwi" }
+      ]
+    },
+    {
+      "name": "Movies & TV",
+      "clues": [
+        { "value": 200,  "clue": "\"May the Force be with you\" comes from this saga", "answer": "Star Wars" },
+        { "value": 400,  "clue": "Ted Lasso coaches this sport in England", "answer": "Soccer (football)" },
+        { "value": 600,  "clue": "He said \"I'll be back\" in \"The Terminator\"", "answer": "Arnold Schwarzenegger" },
+        { "value": 800,  "clue": "In this Netflix show, a monster world is called the Upside Down", "answer": "Stranger Things" },
+        { "value": 1000, "clue": "Harrison Ford hunts androids called \"replicants\" in this 1982 film", "answer": "Blade Runner" }
+      ]
+    },
+    {
+      "name": "Basketball",
+      "clues": [
+        { "value": 200,  "clue": "Michael Jordan won 6 titles with this team", "answer": "The Chicago Bulls" },
+        { "value": 400,  "clue": "This NBA superstar's full name is LeBron Raymone this", "answer": "James" },
+        { "value": 600,  "clue": "This Lakers legend died in a helicopter crash in 2020", "answer": "Kobe Bryant" },
+        { "value": 800,  "clue": "This Boston team has won the most NBA championships", "answer": "The Celtics" },
+        { "value": 1000, "clue": "In 1891, this man invented basketball using peach baskets", "answer": "James Naismith" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "Name That Flag",
+        "clues": [
+          { "value": 400,  "image": "flag-canada.png", "clue": "Name the country that flies this flag", "answer": "Canada" },
+          { "value": 800,  "image": "flag-japan.png", "clue": "Name the country that flies this flag", "answer": "Japan" },
+          { "value": 1200, "image": "flag-mexico.png", "clue": "Name the country that flies this flag", "answer": "Mexico" },
+          { "value": 1600, "image": "flag-brazil.png", "clue": "Name the country that flies this flag", "answer": "Brazil" },
+          { "value": 2000, "image": "flag-denmark.png", "clue": "Name the country that flies this flag (it's the oldest national flag still in use)", "answer": "Denmark" }
+        ]
+      },
+      {
+        "name": "The 1900s",
+        "clues": [
+          { "value": 400,  "clue": "This 1929 event kicked off the Great Depression", "answer": "The stock market crash" },
+          { "value": 800,  "clue": "This war was fought from 1950 to 1953", "answer": "The Korean War" },
+          { "value": 1200, "clue": "This president said \"Ask not what your country can do for you\"", "answer": "John F. Kennedy" },
+          { "value": 1600, "clue": "This 1962 standoff almost led to nuclear war", "answer": "The Cuban Missile Crisis" },
+          { "value": 2000, "clue": "This 1919 treaty officially ended World War I", "answer": "The Treaty of Versailles" }
+        ]
+      },
+      {
+        "name": "Common Bonds",
+        "clues": [
+          { "value": 400,  "clue": "Pinto, kidney, lima", "answer": "Types of beans" },
+          { "value": 800,  "clue": "Sock, hand, finger", "answer": "Kinds of puppets" },
+          { "value": 1200, "clue": "Sleeping, tote, gift", "answer": "Kinds of bags" },
+          { "value": 1600, "clue": "Pupil, iris, cornea", "answer": "Parts of the eye" },
+          { "value": 2000, "clue": "Corgi, Saluki, Basenji", "answer": "Dog breeds" }
+        ]
+      },
+      {
+        "name": "Health & Medicine",
+        "clues": [
+          { "value": 400,  "clue": "Doctors listen to your heart with this instrument", "answer": "A stethoscope" },
+          { "value": 800,  "clue": "In 1928, Alexander Fleming discovered this antibiotic", "answer": "Penicillin" },
+          { "value": 1200, "clue": "Your skin makes this vitamin when it's in the sun", "answer": "Vitamin D" },
+          { "value": 1600, "clue": "Edward Jenner created the first vaccine, against this disease", "answer": "Smallpox" },
+          { "value": 2000, "clue": "Hypertension is the medical name for this", "answer": "High blood pressure" }
+        ]
+      },
+      {
+        "name": "Superheroes",
+        "clues": [
+          { "value": 400,  "clue": "Peter Parker's secret identity", "answer": "Spider-Man" },
+          { "value": 800,  "clue": "This hero is the king of Wakanda", "answer": "Black Panther" },
+          { "value": 1200, "clue": "When Bruce Banner gets angry, he becomes this", "answer": "The Hulk" },
+          { "value": 1600, "clue": "Superman was born on this planet", "answer": "Krypton" },
+          { "value": 2000, "clue": "Wonder Woman comes from this hidden island of Amazons", "answer": "Themyscira" }
+        ]
+      },
+      {
+        "name": "Board Games",
+        "clues": [
+          { "value": 400,  "clue": "Park Place and Boardwalk are on this game's board", "answer": "Monopoly" },
+          { "value": 800,  "clue": "Colonel Mustard did it in the library with the candlestick in this game", "answer": "Clue" },
+          { "value": 1200, "clue": "In this game, you trade sheep, wheat and brick to build settlements", "answer": "Catan" },
+          { "value": 1600, "clue": "It's the only chess piece that can jump over other pieces", "answer": "The knight" },
+          { "value": 2000, "clue": "In English Scrabble, the Q and Z tiles are each worth this many points", "answer": "10" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "Insect Science",
+    "clue": "Honeybees tell each other where to find flowers by doing this dance",
+    "answer": "The waggle dance",
+    "seconds": 30
+  }
+}

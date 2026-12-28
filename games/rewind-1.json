@@ -1,0 +1,135 @@
+{
+  "title": "Rewind: '80s & '90s Science + Pop Culture",
+  "categories": [
+    {
+      "name": "TOYS & FADS",
+      "clues": [
+        { "value": 200,   "clue": "These metal-lined fabric bands curled around your wrist with a whack", "answer": "Slap bracelets" },
+        { "value": 400,   "clue": "This rubbery ball made of hundreds of floppy strands was easy to catch", "answer": "Koosh ball" },
+        { "value": 600,   "clue": "This Velcro-flapped school binder held all your folders", "answer": "Trapper Keeper" },
+        { "value": 800,   "clue": "Kids flipped these cardboard milk caps with a heavy \"slammer\"", "answer": "Pogs" },
+        { "value": 1000,  "clue": "This 1985 animatronic bear read stories aloud from cassette tapes", "answer": "Teddy Ruxpin" }
+      ]
+    },
+    {
+      "name": "SPACE",
+      "clues": [
+        { "value": 200,   "clue": "In 1992 she became the first Black woman in space", "answer": "Mae Jemison" },
+        { "value": 400,   "clue": "Built to replace a lost shuttle, this orbiter first flew in 1992", "answer": "Endeavour" },
+        { "value": 600,   "clue": "This Soviet space station launched in 1986 and fell into the Pacific in 2001", "answer": "Mir" },
+        { "value": 800,   "clue": "In 1989 this probe became the first and only one to fly past Neptune", "answer": "Voyager 2" },
+        { "value": 1000,  "clue": "Mars Pathfinder dropped off this little 6-wheeled rover in 1997", "answer": "Sojourner" }
+      ]
+    },
+    {
+      "name": "'90s MOVIES",
+      "clues": [
+        { "value": 200,   "clue": "Whoopi Goldberg hides out in a convent and takes over the choir in this 1992 film", "answer": "Sister Act" },
+        { "value": 400,   "clue": "Bette Midler leads three witch sisters back from the dead on Halloween in this 1993 film", "answer": "Hocus Pocus" },
+        { "value": 600,   "clue": "Cher Horowitz rates her Beverly Hills classmates in this 1995 take on Jane Austen's \"Emma\"", "answer": "Clueless" },
+        { "value": 800,   "clue": "Will Smith punches an alien on the Fourth of July in this 1996 blockbuster", "answer": "Independence Day" },
+        { "value": 1000,  "clue": "Michael Jordan teams up with Bugs Bunny and the Looney Tunes in this 1996 film", "answer": "Space Jam" }
+      ]
+    },
+    {
+      "name": "GADGETS",
+      "clues": [
+        { "value": 200,   "clue": "Sony's portable cassette player", "answer": "The Walkman" },
+        { "value": 400,   "clue": "The \"save\" icon still shows one of these", "answer": "A floppy disk" },
+        { "value": 600,   "clue": "Before cell phones, people clipped these to their belts and called back the number", "answer": "A pager (beeper)" },
+        { "value": 800,   "clue": "\"You've got mail!\" was this internet company's famous greeting", "answer": "AOL (America Online)" },
+        { "value": 1000,  "clue": "A famous 1984 Super Bowl ad introduced this computer", "answer": "The Macintosh" }
+      ]
+    },
+    {
+      "name": "MTV",
+      "clues": [
+        { "value": 200,   "clue": "MTV's 1992 show put seven strangers in one house", "answer": "The Real World" },
+        { "value": 400,   "clue": "Nirvana played a famous acoustic set on this MTV series in 1993", "answer": "MTV Unplugged" },
+        { "value": 600,   "clue": "Two dim-witted teens on a couch mocked music videos on this cartoon", "answer": "Beavis and Butt-Head" },
+        { "value": 800,   "clue": "Carson Daly counted down videos from Times Square on this show", "answer": "TRL (Total Request Live)" },
+        { "value": 1000,  "clue": "MTV launched in 1981 with \"Video Killed the Radio Star\" by this British duo", "answer": "The Buggles" }
+      ]
+    },
+    {
+      "name": "SCIENCE HEADLINES",
+      "clues": [
+        { "value": 200,   "clue": "This 1986 nuclear disaster happened in Soviet Ukraine", "answer": "Chernobyl" },
+        { "value": 400,   "clue": "The 1987 Montreal Protocol aimed to fix a hole over Antarctica in this", "answer": "The ozone layer" },
+        { "value": 600,   "clue": "This tanker spilled millions of gallons of oil in Alaska in 1989", "answer": "The Exxon Valdez" },
+        { "value": 800,   "clue": "This project started in 1990 to map all human DNA", "answer": "The Human Genome Project" },
+        { "value": 1000,  "clue": "In 1994 this comet broke into pieces that slammed into Jupiter", "answer": "Shoemaker-Levy 9" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "VIDEO GAMES",
+        "clues": [
+          { "value": 400,   "clue": "Sega's speedy blue mascot", "answer": "Sonic the Hedgehog" },
+          { "value": 800,   "clue": "Ryu, Ken and Chun-Li fight it out in this 1991 arcade game", "answer": "Street Fighter II" },
+          { "value": 1200,  "clue": "\"You have died of dysentery\" in this classroom computer game", "answer": "The Oregon Trail" },
+          { "value": 1600,  "clue": "This 1993 shooter had a space marine battling demons on a moon of Mars", "answer": "Doom" },
+          { "value": 2000,  "clue": "This 1997 James Bond shooter ruled sleepovers on the Nintendo 64", "answer": "GoldenEye 007" }
+        ]
+      },
+      {
+        "name": "AFTER-SCHOOL TV",
+        "clues": [
+          { "value": 400,   "clue": "Bow-tied Bill taught science with explosions on this show", "answer": "Bill Nye the Science Guy" },
+          { "value": 800,   "clue": "Tommy Pickles led a gang of babies on this Nickelodeon cartoon", "answer": "Rugrats" },
+          { "value": 1200,  "clue": "Four pizza-loving brothers were named for Renaissance artists on this show", "answer": "Teenage Mutant Ninja Turtles" },
+          { "value": 1600,  "clue": "Five teens with magic rings summoned this eco-hero to fight pollution", "answer": "Captain Planet" },
+          { "value": 2000,  "clue": "LeVar Burton got kids into books on this PBS show", "answer": "Reading Rainbow" }
+        ]
+      },
+      {
+        "name": "FITNESS & FOOD FADS",
+        "clues": [
+          { "value": 400,   "clue": "The USDA's 1992 chart put bread and grains at its base", "answer": "The Food Pyramid" },
+          { "value": 800,   "clue": "He led \"Sweatin' to the Oldies\" in short shorts", "answer": "Richard Simmons" },
+          { "value": 1200,  "clue": "Suzanne Somers squeezed this between her knees in TV ads", "answer": "The ThighMaster" },
+          { "value": 1600,  "clue": "Billy Blanks mixed boxing and martial arts into this 1990s workout", "answer": "Tae Bo" },
+          { "value": 2000,  "clue": "This fat substitute in 1990s \"WOW\" chips had some unfortunate side effects", "answer": "Olestra" }
+        ]
+      },
+      {
+        "name": "CATCHPHRASES",
+        "clues": [
+          { "value": 400,   "clue": "A 1984 Wendy's ad had an old lady asking this question", "answer": "Where's the beef?" },
+          { "value": 800,   "clue": "\"Don't have a cow, man\" was his catchphrase", "answer": "Bart Simpson" },
+          { "value": 1200,  "clue": "Valley girls said \"gag me with\" this utensil", "answer": "A spoon" },
+          { "value": 1600,  "clue": "\"Party on, Garth!\" comes from this 1992 movie", "answer": "Wayne's World" },
+          { "value": 2000,  "clue": "\"Did I do that?\" was the catchphrase of this \"Family Matters\" nerd", "answer": "Steve Urkel" }
+        ]
+      },
+      {
+        "name": "DOT-COM DAYS",
+        "clues": [
+          { "value": 400,   "clue": "Microsoft launched this operating system in August 1995", "answer": "Windows 95" },
+          { "value": 800,   "clue": "In 1997 IBM's computer beat world chess champion Garry Kasparov", "answer": "Deep Blue" },
+          { "value": 1200,  "clue": "This \"millennium bug\" had people worried their computers would fail on Jan. 1, 2000", "answer": "Y2K" },
+          { "value": 1600,  "clue": "This 1999 file-sharing service let people swap songs for free", "answer": "Napster" },
+          { "value": 2000,  "clue": "In the late '90s this web browser battled Internet Explorer and lost", "answer": "Netscape Navigator" }
+        ]
+      },
+      {
+        "name": "SCIENCE AT THE MOVIES",
+        "clues": [
+          { "value": 400,   "clue": "Rick Moranis zaps his kids to tiny size in this 1989 film", "answer": "Honey, I Shrunk the Kids" },
+          { "value": 800,   "clue": "Bruce Willis leads oil drillers to blow up an asteroid in this 1998 film", "answer": "Armageddon" },
+          { "value": 1200,  "clue": "\"Houston, we have a problem\" became famous from this 1995 film", "answer": "Apollo 13" },
+          { "value": 1600,  "clue": "Jodie Foster hears a radio signal from space in this 1997 film", "answer": "Contact" },
+          { "value": 2000,  "clue": "Lightning brings a military robot named Johnny 5 to life in this 1986 film", "answer": "Short Circuit" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "SPACE",
+    "clue": "In 1990, at Carl Sagan's urging, Voyager 1 photographed Earth from about 4 billion miles away; Sagan gave the photo this name",
+    "answer": "Pale Blue Dot",
+    "seconds": 30
+  }
+}

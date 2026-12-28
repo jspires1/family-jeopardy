@@ -1,0 +1,39 @@
+{
+  "title": "🧪 Test game (practice, never archived)",
+  "test": true,
+  "categories": [
+    { "name": "Colors", "clues": [
+      { "clue": "The color of the sky on a clear day", "answer": "Blue" },
+      { "clue": "Mix red and yellow paint to get this color", "answer": "Orange" },
+      { "clue": "The color of a stop sign", "answer": "Red" }
+    ]},
+    { "name": "Animals", "clues": [
+      { "clue": "This farm animal says moo", "answer": "Cow" },
+      { "clue": "It's called man's best friend", "answer": "Dog" },
+      { "clue": "Known as the king of the jungle", "answer": "Lion" }
+    ]},
+    { "name": "Easy Numbers", "clues": [
+      { "clue": "The number of days in a week", "answer": "Seven (7)" },
+      { "clue": "The number of legs on a spider", "answer": "Eight (8)" },
+      { "clue": "The number of minutes in an hour", "answer": "Sixty (60)" }
+    ]}
+  ],
+  "double": { "categories": [
+    { "name": "Last Names OK", "clues": [
+      { "clue": "The first president of the United States (try saying just his last name)", "answer": "George Washington" },
+      { "clue": "He painted the Mona Lisa", "answer": "Leonardo da Vinci" },
+      { "clue": "The scientist famous for E equals m c squared", "answer": "Albert Einstein" }
+    ]},
+    { "name": "Be More Specific", "clues": [
+      { "clue": "The famous clock tower in London (try saying just \"Ben\" first)", "answer": "Big Ben" },
+      { "clue": "This giant copper lady stands in New York Harbor (try just \"Statue\" first)", "answer": "Statue of Liberty" },
+      { "clue": "The mountain with four presidents' faces carved in it", "answer": "Mount Rushmore" }
+    ]},
+    { "name": "Snacks", "clues": [
+      { "clue": "Monkeys love this curved yellow fruit", "answer": "Banana" },
+      { "clue": "This movie snack pops when you heat it", "answer": "Popcorn" },
+      { "clue": "Round Italian dish often topped with pepperoni", "answer": "Pizza" }
+    ]}
+  ]},
+  "final": { "category": "Our Planet", "clue": "The planet we all live on", "answer": "Earth", "seconds": 20 }
+}
