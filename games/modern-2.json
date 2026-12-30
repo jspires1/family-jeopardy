@@ -1,0 +1,135 @@
+{
+  "title": "Fun Night: Good Vibes Only",
+  "categories": [
+    {
+      "name": "TV, EXPLAINED BADLY",
+      "clues": [
+        { "value": 200, "clue": "Strangers go hungry on a beach and vote each other out", "answer": "Survivor" },
+        { "value": 400, "clue": "A man wakes up from a coma and everyone wants to bite him", "answer": "The Walking Dead" },
+        { "value": 600, "clue": "A mom and daughter talk extremely fast and drink too much coffee", "answer": "Gilmore Girls" },
+        { "value": 800, "clue": "Very polite people cry in a tent about sponge cake", "answer": "The Great British Bake Off (The Great British Baking Show)" },
+        { "value": 1000, "clue": "A rude doctor with a cane is mean to everyone, and it's never lupus", "answer": "House" }
+      ]
+    },
+    {
+      "name": "DISNEY & PIXAR",
+      "clues": [
+        { "value": 200, "clue": "A bunny cop teams up with a sly fox", "answer": "Zootopia" },
+        { "value": 400, "clue": "A Hawaiian girl adopts a \"dog\" that's really a blue alien experiment", "answer": "Lilo & Stitch" },
+        { "value": 600, "clue": "Fashion designer Edna Mode has one rule: \"No capes!\"", "answer": "The Incredibles" },
+        { "value": 800, "clue": "Sulley and Mike collect screams to power their city", "answer": "Monsters, Inc." },
+        { "value": 1000, "clue": "A Toronto teen becomes a big fluffy animal whenever she gets too emotional", "answer": "Turning Red" }
+      ]
+    },
+    {
+      "name": "MARVEL",
+      "clues": [
+        { "value": 200, "clue": "Paul Rudd plays this hero, who can shrink to the size of a bug", "answer": "Ant-Man" },
+        { "value": 400, "clue": "This tree says only three words, over and over", "answer": "Groot" },
+        { "value": 600, "clue": "He wiped out half of all life with a snap of his fingers", "answer": "Thanos" },
+        { "value": 800, "clue": "This wisecracking hero in red talks right to the audience and heals from anything", "answer": "Deadpool" },
+        { "value": 1000, "clue": "This rare metal is in Captain America's shield", "answer": "Vibranium" }
+      ]
+    },
+    {
+      "name": "GAME NIGHT",
+      "clues": [
+        { "value": 200, "clue": "Forget to shout this game's name with one card left and you draw two", "answer": "Uno" },
+        { "value": 400, "clue": "Pull out a wooden block and pray the tower doesn't fall", "answer": "Jenga" },
+        { "value": 600, "clue": "In this card game, draw the wrong cat and you blow up", "answer": "Exploding Kittens" },
+        { "value": 800, "clue": "This fill-in-the-blank card game calls itself \"a party game for horrible people\"", "answer": "Cards Against Humanity" },
+        { "value": 1000, "clue": "Players claim train routes across the map in this board game", "answer": "Ticket to Ride" }
+      ]
+    },
+    {
+      "name": "COFFEE ORDER",
+      "clues": [
+        { "value": 200, "clue": "This blended, icy coffeehouse drink is basically a milkshake", "answer": "Frappuccino" },
+        { "value": 400, "clue": "It isn't just iced coffee: the grounds steep overnight without heat", "answer": "Cold brew" },
+        { "value": 600, "clue": "It's espresso with hot water added, and it's named for a nationality", "answer": "Americano" },
+        { "value": 800, "clue": "Its Italian name means \"stained,\" because the espresso is marked with a little milk", "answer": "Macchiato" },
+        { "value": 1000, "clue": "Its Italian name means \"drowned\": hot espresso poured over ice cream", "answer": "Affogato" }
+      ]
+    },
+    {
+      "name": "MODERN BEFORE & AFTER",
+      "clues": [
+        { "value": 200, "clue": "The social network your aunt uses, meeting monthly to discuss a novel", "answer": "Facebook club" },
+        { "value": 400, "clue": "Sesame Street's blue cookie fan that crushes cars in an arena", "answer": "Cookie Monster truck" },
+        { "value": 600, "clue": "Strumming nothing at all in a video game with a plastic instrument", "answer": "Air Guitar Hero" },
+        { "value": 800, "clue": "Steve Rogers's shield-throwing hero on a TV variety contest", "answer": "Captain America's Got Talent" },
+        { "value": 1000, "clue": "A streaming date-night euphemism you swallow to calm down", "answer": "Netflix and chill pill" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "2000s COMEDIES",
+        "clues": [
+          { "value": 400, "clue": "A new assistant fetches coffee for terrifying magazine boss Miranda Priestly", "answer": "The Devil Wears Prada" },
+          { "value": 800, "clue": "Jack Black fakes being a substitute teacher and starts a band with the class", "answer": "School of Rock" },
+          { "value": 1200, "clue": "Will Ferrell and John C. Reilly are grown men forced to share a bedroom", "answer": "Step Brothers" },
+          { "value": 1600, "clue": "A gangly Idaho teen dances to get Pedro elected", "answer": "Napoleon Dynamite" },
+          { "value": 2000, "clue": "Ron Burgundy reads whatever is on the teleprompter", "answer": "Anchorman" }
+        ]
+      },
+      {
+        "name": "BIG SCIENCE",
+        "clues": [
+          { "value": 400, "clue": "In 2019 scientists released the first picture of one of these, and it looked like a glowing donut", "answer": "A black hole" },
+          { "value": 800, "clue": "The first COVID vaccines used this \"messenger\" molecule", "answer": "mRNA (messenger RNA)" },
+          { "value": 1200, "clue": "Found in 2012, it's nicknamed the \"God particle\"", "answer": "The Higgs boson" },
+          { "value": 1600, "clue": "This gene-editing tool sounds like a drawer in your fridge", "answer": "CRISPR" },
+          { "value": 2000, "clue": "This super-strong material is a single layer of carbon atoms", "answer": "Graphene" }
+        ]
+      },
+      {
+        "name": "THE INTERNET'S FAVORITE ANIMALS",
+        "clues": [
+          { "value": 400, "clue": "This super slow tree-hanger only climbs down about once a week to poop", "answer": "The sloth" },
+          { "value": 800, "clue": "Queen Elizabeth loved this stubby-legged Welsh dog", "answer": "The corgi" },
+          { "value": 1200, "clue": "The world's largest rodent, it gets along with almost everybody", "answer": "The capybara" },
+          { "value": 1600, "clue": "This smiling Mexican salamander can regrow its legs", "answer": "The axolotl" },
+          { "value": 2000, "clue": "This small Australian marsupial looks like it's grinning in every selfie", "answer": "The quokka" }
+        ]
+      },
+      {
+        "name": "REALITY TV",
+        "clues": [
+          { "value": 400, "clue": "Kelly Clarkson was this singing contest's first winner", "answer": "American Idol" },
+          { "value": 800, "clue": "Entrepreneurs beg Mark Cuban and Mr. Wonderful for money", "answer": "Shark Tank" },
+          { "value": 1200, "clue": "Will you accept this rose?", "answer": "The Bachelor" },
+          { "value": 1600, "clue": "Celebrities sing in giant costumes until they lose and get revealed", "answer": "The Masked Singer" },
+          { "value": 2000, "clue": "Alan Cumming hosts this game of backstabbing in a Scottish castle", "answer": "The Traitors" }
+        ]
+      },
+      {
+        "name": "TRAVEL GOALS",
+        "clues": [
+          { "value": 400, "clue": "Llamas photobomb you at this Inca city high in the Andes", "answer": "Machu Picchu" },
+          { "value": 800, "clue": "White houses with blue domes cover the cliffs of this Greek island", "answer": "Santorini" },
+          { "value": 1200, "clue": "\"Eat, Pray, Love\" ended on this Indonesian island", "answer": "Bali" },
+          { "value": 1600, "clue": "Turquoise Lake Louise is in this national park in the Canadian Rockies", "answer": "Banff" },
+          { "value": 2000, "clue": "Positano is one of the cliffside towns on this Italian stretch of shore", "answer": "The Amalfi Coast" }
+        ]
+      },
+      {
+        "name": "STYLE NAMES",
+        "clues": [
+          { "value": 400, "clue": "Skateboarders love this brand's checkerboard slip-ons", "answer": "Vans" },
+          { "value": 800, "clue": "Chuck Taylor's name is on this brand's high-tops", "answer": "Converse" },
+          { "value": 1200, "clue": "This three-stripe brand is named after its founder, Adi Dassler", "answer": "Adidas" },
+          { "value": 1600, "clue": "Dads and college students love this German brand's cork sandals", "answer": "Birkenstock" },
+          { "value": 2000, "clue": "This luxury brand sold a leather pouch for about $1,800 that looked like a trash bag", "answer": "Balenciaga" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "SOCIAL MEDIA",
+    "clue": "In January 2019 a plain photo of this beat a celebrity's record to become the most-liked post on Instagram",
+    "answer": "An egg",
+    "seconds": 30
+  }
+}

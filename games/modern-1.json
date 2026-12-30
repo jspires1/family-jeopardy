@@ -1,0 +1,135 @@
+{
+  "title": "Right Now: The 2020s Game",
+  "categories": [
+    {
+      "name": "2020s MOVIES",
+      "clues": [
+        { "value": 200, "clue": "The magical Madrigal family doesn't talk about Bruno in this Disney film", "answer": "Encanto" },
+        { "value": 400, "clue": "A singing trio called Huntrix protects the world in this 2025 Netflix hit", "answer": "KPop Demon Hunters" },
+        { "value": 600, "clue": "A brother and sister on a horse ranch spot something hungry hiding in the clouds in this Jordan Peele film", "answer": "Nope" },
+        { "value": 800, "clue": "Michael B. Jordan plays twins who battle vampires in 1930s Mississippi", "answer": "Sinners" },
+        { "value": 1000, "clue": "Detective Benoit Blanc visits a tech billionaire's Greek island in this 2022 mystery", "answer": "Glass Onion" }
+      ]
+    },
+    {
+      "name": "STREAM IT",
+      "clues": [
+        { "value": 200, "clue": "Joe Exotic and Carole Baskin feuded over big cats in this lockdown hit", "answer": "Tiger King" },
+        { "value": 400, "clue": "Singles date in pods and get engaged before they ever see each other", "answer": "Love Is Blind" },
+        { "value": 600, "clue": "Three neighbors in a New York apartment house start a true-crime podcast", "answer": "Only Murders in the Building" },
+        { "value": 800, "clue": "Quinta Brunson created this comedy about teachers at a Philadelphia public school", "answer": "Abbott Elementary" },
+        { "value": 1000, "clue": "Office workers have their work and home memories surgically split in this streaming thriller", "answer": "Severance" }
+      ]
+    },
+    {
+      "name": "FOOD TRENDS",
+      "clues": [
+        { "value": 200, "clue": "This countertop machine crisps up fries with hot wind instead of oil", "answer": "An air fryer" },
+        { "value": 400, "clue": "This French word for cured meats now means a fancy board of snacks", "answer": "Charcuterie" },
+        { "value": 600, "clue": "This dairy-free coffee add-in is made from a breakfast grain", "answer": "Oat milk" },
+        { "value": 800, "clue": "This fizzy fermented tea is brewed with a blob called a SCOBY", "answer": "Kombucha" },
+        { "value": 1000, "clue": "This Mexican stew became famous as tacos you dip in broth", "answer": "Birria" }
+      ]
+    },
+    {
+      "name": "NEW WORDS",
+      "clues": [
+        { "value": 200, "clue": "It's the \"#\" in front of a word on social media", "answer": "A hashtag" },
+        { "value": 400, "clue": "This word for a downloadable show blends a music player and \"broadcast\"", "answer": "Podcast" },
+        { "value": 600, "clue": "It means endlessly reading bad news on your phone", "answer": "Doomscrolling" },
+        { "value": 800, "clue": "This word for making someone doubt their own sanity comes from an old Ingrid Bergman thriller", "answer": "Gaslighting" },
+        { "value": 1000, "clue": "Oxford's 2024 Word of the Year describes what too much junk content does to your mind", "answer": "Brain rot" }
+      ]
+    },
+    {
+      "name": "FAMOUS EXES & COUPLES",
+      "clues": [
+        { "value": 200, "clue": "This Kansas City tight end got engaged to a pop superstar in 2025", "answer": "Travis Kelce" },
+        { "value": 400, "clue": "Blake Lively's husband, he also co-owns a Welsh soccer team", "answer": "Ryan Reynolds" },
+        { "value": 600, "clue": "He married Jennifer Lopez in 2022, about 20 years after their first engagement", "answer": "Ben Affleck" },
+        { "value": 800, "clue": "This blond, tattooed rapper proposed to Megan Fox in 2022", "answer": "Machine Gun Kelly" },
+        { "value": 1000, "clue": "Tom Brady and this Brazilian supermodel divorced in 2022", "answer": "Gisele Bündchen" }
+      ]
+    },
+    {
+      "name": "GADGETS",
+      "clues": [
+        { "value": 200, "clue": "This round robot vacuum bumps around your living room", "answer": "Roomba" },
+        { "value": 400, "clue": "Say this name and Amazon's speaker starts listening", "answer": "Alexa" },
+        { "value": 600, "clue": "This company's exercise bike comes with a screen and a shouting instructor", "answer": "Peloton" },
+        { "value": 800, "clue": "Stick this little disc in your luggage and track it on your phone", "answer": "An AirTag" },
+        { "value": 1000, "clue": "Surfers and skydivers strap on this brand of tiny action camera", "answer": "GoPro" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "WORLD NEWS",
+        "clues": [
+          { "value": 400, "clue": "This wartime president of Ukraine used to be a TV comedian", "answer": "Volodymyr Zelenskyy" },
+          { "value": 800, "clue": "In 2025 he became the first pope from the United States", "answer": "Pope Leo XIV" },
+          { "value": 1200, "clue": "In 2023 a U.S. fighter jet popped this Chinese object off South Carolina", "answer": "A spy balloon" },
+          { "value": 1600, "clue": "This one-word nickname describes the U.K. leaving the European Union in 2020", "answer": "Brexit" },
+          { "value": 2000, "clue": "This Greek letter was the name of a COVID variant that spread in late 2021", "answer": "Omicron" }
+        ]
+      },
+      {
+        "name": "SPORTS NOW",
+        "clues": [
+          { "value": 400, "clue": "This paddle sport with a holey plastic ball took over America's tennis courts", "answer": "Pickleball" },
+          { "value": 800, "clue": "This Golden State guard holds the NBA record for career three-pointers", "answer": "Stephen Curry" },
+          { "value": 1200, "clue": "This dance sport made its Olympic debut in Paris in 2024", "answer": "Breaking (breakdancing)" },
+          { "value": 1600, "clue": "This Dutch driver won 4 straight Formula 1 titles from 2021 to 2024", "answer": "Max Verstappen" },
+          { "value": 2000, "clue": "In 2024 this golfer was arrested in the morning, then played a round at the PGA Championship", "answer": "Scottie Scheffler" }
+        ]
+      },
+      {
+        "name": "TECH TALK",
+        "clues": [
+          { "value": 400, "clue": "Point your phone's camera at this square to see a restaurant's menu", "answer": "A QR code" },
+          { "value": 800, "clue": "This kind of digital collectible has a 3-letter name, and one sold for $69 million in 2021", "answer": "An NFT" },
+          { "value": 1200, "clue": "It's a fake AI video that makes a real person appear to say anything", "answer": "A deepfake" },
+          { "value": 1600, "clue": "This company's cars drive passengers around with nobody behind the wheel", "answer": "Waymo" },
+          { "value": 2000, "clue": "AI made this graphics chip company one of the most valuable in the world", "answer": "Nvidia" }
+        ]
+      },
+      {
+        "name": "CHART TOPPERS",
+        "clues": [
+          { "value": 400, "clue": "This redheaded Englishman sang \"Shape of You\" and \"Perfect\"", "answer": "Ed Sheeran" },
+          { "value": 800, "clue": "He dropped a letter from his stage name and sang \"Blinding Lights\"", "answer": "The Weeknd" },
+          { "value": 1200, "clue": "His \"Not Like Us\" won Grammys, then he headlined the 2025 Super Bowl halftime", "answer": "Kendrick Lamar" },
+          { "value": 1600, "clue": "\"Levitating\" and \"Don't Start Now\" are hits for this British-Albanian singer", "answer": "Dua Lipa" },
+          { "value": 2000, "clue": "His 2024 smash \"A Bar Song (Tipsy)\" mixed country and hip-hop", "answer": "Shaboozey" }
+        ]
+      },
+      {
+        "name": "WHERE WE SHOP",
+        "clues": [
+          { "value": 400, "clue": "This warehouse store has kept its hot dog and soda combo at $1.50 since the 1980s", "answer": "Costco" },
+          { "value": 800, "clue": "A cartoon beaver is the face of these gigantic Texas gas stations", "answer": "Buc-ee's" },
+          { "value": 1200, "clue": "This grocery chain's crew wears Hawaiian shirts and sells \"Two-Buck Chuck\"", "answer": "Trader Joe's" },
+          { "value": 1600, "clue": "Its founders started by renting out mattresses on their apartment floor", "answer": "Airbnb" },
+          { "value": 2000, "clue": "This bargain app's Super Bowl ads told you to \"shop like a billionaire\"", "answer": "Temu" }
+        ]
+      },
+      {
+        "name": "TECH RHYME TIME",
+        "clues": [
+          { "value": 400, "clue": "A short snooze set up by a program on your phone", "answer": "App nap" },
+          { "value": 800, "clue": "An exact copy of your mobile", "answer": "Phone clone" },
+          { "value": 1200, "clue": "A puppy who posts video diaries", "answer": "Vlog dog" },
+          { "value": 1600, "clue": "A squad that makes funny internet pictures", "answer": "Meme team" },
+          { "value": 2000, "clue": "Excitement about flicking right on a dating profile", "answer": "Swipe hype" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "AT THE MOVIES",
+    "clue": "On July 21, 2023, two wildly different blockbusters opened, and fans mashed their titles into this one-word nickname",
+    "answer": "Barbenheimer",
+    "seconds": 30
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "title": "Gen Z vs. Gen X 2",
+  "categories": [
+    {
+      "name": "GEN X: SATURDAY MORNING",
+      "clues": [
+        { "value": 200, "clue": "These little blue people live in mushroom houses and hide from Gargamel", "answer": "The Smurfs" },
+        { "value": 400, "clue": "Scrooge McDuck goes swimming in his money bin on this cartoon", "answer": "DuckTales" },
+        { "value": 600, "clue": "This bumbling robot detective gets saved by his niece Penny and her dog Brain", "answer": "Inspector Gadget" },
+        { "value": 800, "clue": "Each episode ended by telling kids that \"knowing is half the battle\"", "answer": "G.I. Joe" },
+        { "value": 1000, "clue": "Lion-O leads this team of feline heroes with the Sword of Omens", "answer": "ThunderCats" }
+      ]
+    },
+    {
+      "name": "GEN Z: TEXT ABBREVIATIONS",
+      "clues": [
+        { "value": 200, "clue": "TBH", "answer": "To be honest" },
+        { "value": 400, "clue": "POV", "answer": "Point of view" },
+        { "value": 600, "clue": "NGL", "answer": "Not gonna lie" },
+        { "value": 800, "clue": "OOTD", "answer": "Outfit of the day" },
+        { "value": 1000, "clue": "ISTG", "answer": "I swear to God" }
+      ]
+    },
+    {
+      "name": "GEN X: '80s MIXTAPE",
+      "clues": [
+        { "value": 200, "clue": "\"Livin' on a Prayer\" made this New Jersey band huge", "answer": "Bon Jovi" },
+        { "value": 400, "clue": "She sang \"Girls Just Want to Have Fun\" and \"Time After Time\"", "answer": "Cyndi Lauper" },
+        { "value": 600, "clue": "They had hits with \"Hungry Like the Wolf\" and \"Rio\"", "answer": "Duran Duran" },
+        { "value": 800, "clue": "This all-female band sang \"Walk Like an Egyptian\" and \"Manic Monday\"", "answer": "The Bangles" },
+        { "value": 1000, "clue": "A pencil-sketch video helped this Scandinavian trio hit No. 1 with \"Take On Me\"", "answer": "A-ha (Aha)" }
+      ]
+    },
+    {
+      "name": "GEN Z: SNACK RUN",
+      "clues": [
+        { "value": 200, "clue": "These chewy tapioca balls sit at the bottom of milk tea", "answer": "Boba" },
+        { "value": 400, "clue": "These rolled-up spicy chips come in a flavor called Fuego", "answer": "Takis" },
+        { "value": 600, "clue": "At this burrito-bowl chain, you know the guac is extra", "answer": "Chipotle" },
+        { "value": 800, "clue": "This cookie chain sells a changing weekly menu in long pink boxes", "answer": "Crumbl" },
+        { "value": 1000, "clue": "This canned water looks like a tallboy and tells you to \"murder your thirst\"", "answer": "Liquid Death" }
+      ]
+    },
+    {
+      "name": "GEN X: BACK TO SCHOOL",
+      "clues": [
+        { "value": 200, "clue": "Before search engines, you copied your report from this A-to-Z set of books", "answer": "An encyclopedia" },
+        { "value": 400, "clue": "Teachers wrote on clear sheets to shine their notes on the wall with this machine", "answer": "An overhead projector" },
+        { "value": 600, "clue": "You filled in this company's test bubbles with a No. 2 pencil", "answer": "Scantron" },
+        { "value": 800, "clue": "Library books are shelved by number using this system", "answer": "The Dewey Decimal System" },
+        { "value": 1000, "clue": "Kids dreaded this gym class ordeal with its shuttle run, sit-and-reach and pull-ups", "answer": "The Presidential Fitness Test" }
+      ]
+    },
+    {
+      "name": "GEN Z: THE INTERNET DID THAT",
+      "clues": [
+        { "value": 200, "clue": "This freezing 2014 stunt raised more than $100 million for ALS", "answer": "The Ice Bucket Challenge" },
+        { "value": 400, "clue": "This baby pygmy hippo from a Thai zoo became a superstar in 2024", "answer": "Moo Deng" },
+        { "value": 600, "clue": "Singing heads pop out of a bathroom fixture in this bizarre animated YouTube series", "answer": "Skibidi Toilet" },
+        { "value": 800, "clue": "Everyone froze in place while the camera moved in this 2016 craze", "answer": "The Mannequin Challenge" },
+        { "value": 1000, "clue": "TikTokers sipped this purple McDonald's birthday drink, then played dead", "answer": "The Grimace Shake" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "GEN X: ARCADE",
+        "clues": [
+          { "value": 400, "clue": "Get a little green hopper across a busy road and a river", "answer": "Frogger" },
+          { "value": 800, "clue": "Rows of aliens march down the screen, faster and faster, in this 1978 shooter", "answer": "Space Invaders" },
+          { "value": 1200, "clue": "A giant ape hurls barrels down at a jumping carpenter in this 1981 game", "answer": "Donkey Kong" },
+          { "value": 1600, "clue": "A tiny triangular ship blasts floating space rocks in this 1979 Atari game", "answer": "Asteroids" },
+          { "value": 2000, "clue": "An orange creature with a tube nose hops down a pyramid of cubes and curses in symbols", "answer": "Q*bert (Cubert)" }
+        ]
+      },
+      {
+        "name": "GEN Z: AT THE MOVIES",
+        "clues": [
+          { "value": 400, "clue": "Basketball star Troy and brainy Gabriella try out for the show in this 2006 Disney hit", "answer": "High School Musical" },
+          { "value": 800, "clue": "Teens Hazel and Gus fall in love after meeting at a cancer support group", "answer": "The Fault in Our Stars" },
+          { "value": 1200, "clue": "This Brooklyn teen puts on the mask in \"Into the Spider-Verse\"", "answer": "Miles Morales" },
+          { "value": 1600, "clue": "Lara Jean's secret love letters get mailed to every crush in this 2018 film", "answer": "To All the Boys I've Loved Before" },
+          { "value": 2000, "clue": "A student spends a very strange summer at a classmate's estate in this 2023 film with a famous bathtub scene", "answer": "Saltburn" }
+        ]
+      },
+      {
+        "name": "GEN X: FASHION CRIMES",
+        "clues": [
+          { "value": 400, "clue": "This haircut is business in the front, party in the back", "answer": "The mullet" },
+          { "value": 800, "clue": "\"Flashdance\" made these knit tubes popular with people who never danced", "answer": "Leg warmers" },
+          { "value": 1200, "clue": "Sewn into '80s blazers, these made women look like linebackers", "answer": "Shoulder pads" },
+          { "value": 1600, "clue": "Splotchy bleached denim went by this two-word name", "answer": "Acid wash" },
+          { "value": 2000, "clue": "This jacket brand with shoulder straps had an exclusive-sounding name on its chest tag", "answer": "Members Only" }
+        ]
+      },
+      {
+        "name": "GEN Z: ON MY PHONE",
+        "clues": [
+          { "value": 400, "clue": "These little white wireless earbuds are very easy to lose", "answer": "AirPods" },
+          { "value": 800, "clue": "A green owl guilt-trips you for skipping your language lesson in this app", "answer": "Duolingo" },
+          { "value": 1200, "clue": "You pay a friend back for dinner on this app and add a silly note", "answer": "Venmo" },
+          { "value": 1600, "clue": "Parents use this app to see exactly where the whole family is", "answer": "Life360" },
+          { "value": 2000, "clue": "Film fans log, rate and review everything they watch on this app", "answer": "Letterboxd" }
+        ]
+      },
+      {
+        "name": "GEN X: BREAKING NEWS",
+        "clues": [
+          { "value": 400, "clue": "Millions watched police slowly follow his white Ford Bronco in 1994", "answer": "O.J. Simpson" },
+          { "value": 800, "clue": "Her ex-husband plotted the 1994 attack on fellow figure skater Nancy Kerrigan", "answer": "Tonya Harding" },
+          { "value": 1200, "clue": "It lit up the sky in 1986 and won't be back until 2061", "answer": "Halley's Comet" },
+          { "value": 1600, "clue": "In 1992 this politician told a student to add an \"e\" to \"potato\"", "answer": "Dan Quayle" },
+          { "value": 2000, "clue": "This 1985 charity concert happened in London and Philadelphia on the same day", "answer": "Live Aid" }
+        ]
+      },
+      {
+        "name": "GEN Z: ATHLETES",
+        "clues": [
+          { "value": 400, "clue": "This Iowa sharpshooter brought huge crowds to the WNBA as a rookie in 2024", "answer": "Caitlin Clark" },
+          { "value": 800, "clue": "This Los Angeles baseball star is an elite hitter and an elite pitcher", "answer": "Shohei Ohtani" },
+          { "value": 1200, "clue": "She won tennis's U.S. Open in 2023 at age 19", "answer": "Coco Gauff" },
+          { "value": 1600, "clue": "This French NBA star stands well over 7 feet and joined the Spurs in 2023", "answer": "Victor Wembanyama" },
+          { "value": 2000, "clue": "She won Olympic halfpipe gold at age 17 in 2018", "answer": "Chloe Kim" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "INTERNET HISTORY",
+    "clue": "The first video ever uploaded to YouTube, in 2005, is a 19-second clip of a co-founder visiting this kind of place",
+    "answer": "A zoo",
+    "seconds": 30
+  }
+}

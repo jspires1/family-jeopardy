@@ -1,0 +1,135 @@
+{
+  "title": "Fun Night 2: The Modern Mix",
+  "categories": [
+    {
+      "name": "2010s POP",
+      "clues": [
+        { "value": 200, "clue": "\"Roar\" and \"Firework\" are two of her biggest hits", "answer": "Katy Perry" },
+        { "value": 400, "clue": "She wore a dress made of raw meat to the 2010 VMAs", "answer": "Lady Gaga" },
+        { "value": 600, "clue": "This Canadian gave out her number in \"Call Me Maybe\"", "answer": "Carly Rae Jepsen" },
+        { "value": 800, "clue": "This New Zealand teenager topped the chart with \"Royals\"", "answer": "Lorde" },
+        { "value": 1000, "clue": "\"Radioactive,\" \"Believer\" and \"Thunder\" are this band's stomping hits", "answer": "Imagine Dragons" }
+      ]
+    },
+    {
+      "name": "PRESS START",
+      "clues": [
+        { "value": 200, "clue": "You slingshot grumpy flying animals at green pigs", "answer": "Angry Birds" },
+        { "value": 400, "clue": "Your aunt is on level 4,000 of this sweet match-three game", "answer": "Candy Crush" },
+        { "value": 600, "clue": "Players throw banana peels and dreaded blue shells in this racing game", "answer": "Mario Kart" },
+        { "value": 800, "clue": "You build a house, start a family, then delete the pool ladder in this game", "answer": "The Sims" },
+        { "value": 1000, "clue": "Joel and Ellie cross an America ruined by a fungus in this game and HBO show", "answer": "The Last of Us" }
+      ]
+    },
+    {
+      "name": "WEBSITES",
+      "clues": [
+        { "value": 200, "clue": "Teachers told you not to cite this free encyclopedia anyone can edit", "answer": "Wikipedia" },
+        { "value": 400, "clue": "It's where people announce they're \"thrilled to share\" a new job", "answer": "LinkedIn" },
+        { "value": 600, "clue": "This site is the place to buy handmade crafts from strangers", "answer": "Etsy" },
+        { "value": 800, "clue": "Its mascot is an alien named Snoo, and its forums start with \"r/\"", "answer": "Reddit" },
+        { "value": 1000, "clue": "This Swedish music service tells you every December what you really listened to", "answer": "Spotify" }
+      ]
+    },
+    {
+      "name": "SELF-CARE",
+      "clues": [
+        { "value": 200, "clue": "People take gummies of this natural hormone to fall asleep", "answer": "Melatonin" },
+        { "value": 400, "clue": "In this yoga pose, your body makes an upside-down V and your rear is in the air", "answer": "Downward dog" },
+        { "value": 600, "clue": "This diabetes drug became famous for weight loss", "answer": "Ozempic" },
+        { "value": 800, "clue": "This iron weight looks like a cannonball with a handle", "answer": "A kettlebell" },
+        { "value": 1000, "clue": "This gym craze calls its locations \"boxes\" and its daily workout the \"WOD\"", "answer": "CrossFit" }
+      ]
+    },
+    {
+      "name": "MASHED-UP WORDS",
+      "clues": [
+        { "value": 200, "clue": "You need a snack because you're cranky: you're this", "answer": "Hangry" },
+        { "value": 400, "clue": "A vacation where you never leave town", "answer": "A staycation" },
+        { "value": 600, "clue": "Camping, but with a real bed and nice towels", "answer": "Glamping" },
+        { "value": 800, "clue": "Someone you act nice to but secretly can't stand", "answer": "A frenemy" },
+        { "value": 1000, "clue": "Gym clothes you wear everywhere except the gym", "answer": "Athleisure" }
+      ]
+    },
+    {
+      "name": "ANIMATED TV",
+      "clues": [
+        { "value": 200, "clue": "Parents cry harder than the kids at this show about an Australian puppy family", "answer": "Bluey" },
+        { "value": 400, "clue": "Cartman, Kyle, Stan and Kenny live in this Colorado town", "answer": "South Park" },
+        { "value": 600, "clue": "Peter Griffin's baby plots world domination and his dog drinks martinis", "answer": "Family Guy" },
+        { "value": 800, "clue": "The Belchers run a struggling restaurant next to a funeral home", "answer": "Bob's Burgers" },
+        { "value": 1000, "clue": "A washed-up sitcom star who happens to be a horse mopes around Los Angeles", "answer": "BoJack Horseman" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "THE 2000s & 2010s",
+        "clues": [
+          { "value": 400, "clue": "This 2005 storm broke through Louisiana's levees", "answer": "Hurricane Katrina" },
+          { "value": 800, "clue": "33 people with this job were rescued in 2010 after 69 days trapped underground", "answer": "Miners" },
+          { "value": 1200, "clue": "In 2009 this pilot safely landed a jet on the Hudson River", "answer": "Sully Sullenberger (Sully)" },
+          { "value": 1600, "clue": "This contractor leaked secrets about NSA spying in 2013 and ended up in Russia", "answer": "Edward Snowden" },
+          { "value": 2000, "clue": "He went to prison in 2009 for the biggest Ponzi scheme in history", "answer": "Bernie Madoff" }
+        ]
+      },
+      {
+        "name": "SCI-FI & FANTASY",
+        "clues": [
+          { "value": 400, "clue": "A Jedi's glowing weapon", "answer": "A lightsaber" },
+          { "value": 800, "clue": "In the wizarding world, it's a person with no magic", "answer": "A Muggle" },
+          { "value": 1200, "clue": "The blue Na'vi live on this lush moon", "answer": "Pandora" },
+          { "value": 1600, "clue": "Geralt of Rivia hunts monsters for coins in this series", "answer": "The Witcher" },
+          { "value": 2000, "clue": "A teen hunts for Easter eggs in a giant virtual world in this 2018 Spielberg film", "answer": "Ready Player One" }
+        ]
+      },
+      {
+        "name": "MUSICALS NOW",
+        "clues": [
+          { "value": 400, "clue": "A bride invites three possible dads to her wedding, with songs by ABBA", "answer": "Mamma Mia!" },
+          { "value": 800, "clue": "P.T. Barnum builds his circus in song in this 2017 film", "answer": "The Greatest Showman" },
+          { "value": 1200, "clue": "The creators of a rude cartoon sent two missionaries to Uganda in this Broadway hit", "answer": "The Book of Mormon" },
+          { "value": 1600, "clue": "A lonely teen in an arm cast gets caught up in a lie in this Tony winner", "answer": "Dear Evan Hansen" },
+          { "value": 2000, "clue": "This Tony winner turns the myth of Orpheus and Eurydice into a folk-jazz show", "answer": "Hadestown" }
+        ]
+      },
+      {
+        "name": "FOOD CELEBRITIES",
+        "clues": [
+          { "value": 400, "clue": "This spiky-haired host drives a red convertible to Flavortown", "answer": "Guy Fieri" },
+          { "value": 800, "clue": "She made 30-minute meals and said \"EVOO\" on TV", "answer": "Rachael Ray" },
+          { "value": 1200, "clue": "This chef wrote \"Kitchen Confidential\" and traveled the world in \"Parts Unknown\"", "answer": "Anthony Bourdain" },
+          { "value": 1600, "clue": "This \"Barefoot Contessa\" says store-bought is fine", "answer": "Ina Garten" },
+          { "value": 2000, "clue": "This Spanish-born chef founded World Central Kitchen to feed people after disasters", "answer": "José Andrés" }
+        ]
+      },
+      {
+        "name": "POWERFUL WOMEN",
+        "clues": [
+          { "value": 400, "clue": "\"You get a car!\" she told her whole studio audience", "answer": "Oprah Winfrey" },
+          { "value": 800, "clue": "This singer became a billionaire with Fenty Beauty", "answer": "Rihanna" },
+          { "value": 1200, "clue": "Fans called this Supreme Court justice \"Notorious\"", "answer": "Ruth Bader Ginsburg" },
+          { "value": 1600, "clue": "She led Germany for 16 years, until 2021", "answer": "Angela Merkel" },
+          { "value": 2000, "clue": "She cut the feet off her pantyhose and built Spanx", "answer": "Sara Blakely" }
+        ]
+      },
+      {
+        "name": "BY THE NUMBERS",
+        "clues": [
+          { "value": 400, "clue": "Jake Peralta solves crimes in this precinct comedy", "answer": "Brooklyn Nine-Nine" },
+          { "value": 800, "clue": "Heath Ledger sings from the bleachers in this 1999 teen take on Shakespeare", "answer": "10 Things I Hate About You" },
+          { "value": 1200, "clue": "Jennifer Garner plays a middle schooler who wakes up as a grown woman", "answer": "13 Going on 30 (Thirteen Going on Thirty)" },
+          { "value": 1600, "clue": "Danny's crew robs three casinos in one night", "answer": "Ocean's Eleven" },
+          { "value": 2000, "clue": "Tina Fey plays the head writer of a chaotic sketch show", "answer": "30 Rock (Thirty Rock)" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "TV COMEDIES",
+    "clue": "A rich family loses everything and moves to a town they bought as a joke, in this comedy that swept the 2020 Emmys",
+    "answer": "Schitt's Creek",
+    "seconds": 30
+  }
+}

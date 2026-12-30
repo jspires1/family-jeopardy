@@ -1,0 +1,135 @@
+{
+  "title": "Gen Z vs. Gen X 1",
+  "categories": [
+    {
+      "name": "GEN X: TOY BOX",
+      "clues": [
+        { "value": 200, "clue": "These pastel bears each had a picture on the belly showing their special power", "answer": "Care Bears" },
+        { "value": 400, "clue": "You had to repeat its pattern of four flashing colored buttons", "answer": "Simon" },
+        { "value": 600, "clue": "Kids poked colored pegs into this toy's black screen to make glowing pictures", "answer": "Lite-Brite" },
+        { "value": 800, "clue": "He raised his sword at Castle Grayskull and became the most powerful man in the universe", "answer": "He-Man" },
+        { "value": 1000, "clue": "This talking red Texas Instruments toy helped E.T. phone home", "answer": "Speak & Spell" }
+      ]
+    },
+    {
+      "name": "GEN Z: TRANSLATE THIS, GEN X",
+      "clues": [
+        { "value": 200, "clue": "If Grandma's mac and cheese is \"bussin',\" it tastes this way", "answer": "Delicious" },
+        { "value": 400, "clue": "\"I'm finna dip\" means you're about to do this", "answer": "Leave" },
+        { "value": 600, "clue": "If your friend is \"salty\" about losing, they feel this way", "answer": "Upset / Angry / Bitter" },
+        { "value": 800, "clue": "To \"glaze\" somebody is to give them way too much of this", "answer": "Praise / Compliments" },
+        { "value": 1000, "clue": "You didn't study at all? \"I'm cooked\" means you're in big this", "answer": "Trouble" }
+      ]
+    },
+    {
+      "name": "GEN X: VHS NIGHT",
+      "clues": [
+        { "value": 200, "clue": "A boy hides a lost alien at home and wins him over with Reese's Pieces", "answer": "E.T. (ET, the Extra-Terrestrial)" },
+        { "value": 400, "clue": "A gang of kids hunts for One-Eyed Willy's pirate treasure", "answer": "The Goonies" },
+        { "value": 600, "clue": "A farm boy answers \"As you wish\" to everything Buttercup asks", "answer": "The Princess Bride" },
+        { "value": 800, "clue": "Lloyd Dobler holds a boom box over his head outside a girl's window", "answer": "Say Anything" },
+        { "value": 1000, "clue": "Winona Ryder joins a deadly high school clique of girls who all share one name", "answer": "Heathers" }
+      ]
+    },
+    {
+      "name": "GEN Z: BINGE LIST",
+      "clues": [
+        { "value": 200, "clue": "Lady Whistledown spills the gossip of London high society in this romance series", "answer": "Bridgerton" },
+        { "value": 400, "clue": "Teens called the Pogues hunt for treasure on the North Carolina coast", "answer": "Outer Banks" },
+        { "value": 600, "clue": "A teen named Rue struggles with addiction in this glittery HBO drama", "answer": "Euphoria" },
+        { "value": 800, "clue": "Belly has to choose between brothers Conrad and Jeremiah", "answer": "The Summer I Turned Pretty" },
+        { "value": 1000, "clue": "British schoolboys Nick and Charlie fall for each other in this Netflix series", "answer": "Heartstopper" }
+      ]
+    },
+    {
+      "name": "GEN X: '90s ALTERNATIVE",
+      "clues": [
+        { "value": 200, "clue": "Grunge fans wore plaid shirts made of this soft, warm fabric", "answer": "Flannel" },
+        { "value": 400, "clue": "\"Basket Case\" is on this trio's 1994 album \"Dookie\"", "answer": "Green Day" },
+        { "value": 600, "clue": "Her angry 1995 album \"Jagged Little Pill\" sold more than 30 million copies", "answer": "Alanis Morissette" },
+        { "value": 800, "clue": "Flea plays bass, often shirtless, in this Los Angeles band", "answer": "Red Hot Chili Peppers" },
+        { "value": 1000, "clue": "Billy Corgan sang \"Today\" and \"1979\" with this Chicago band", "answer": "The Smashing Pumpkins" }
+      ]
+    },
+    {
+      "name": "GEN Z: ON REPEAT",
+      "clues": [
+        { "value": 200, "clue": "He left a boy band and hit it big solo with \"As It Was\" and \"Watermelon Sugar\"", "answer": "Harry Styles" },
+        { "value": 400, "clue": "This 7-member K-pop group had U.S. No. 1 hits with \"Dynamite\" and \"Butter\"", "answer": "BTS" },
+        { "value": 600, "clue": "She sings \"Pink Pony Club\" and \"Good Luck, Babe!\"", "answer": "Chappell Roan" },
+        { "value": 800, "clue": "Her album \"SOS\" includes the hits \"Kill Bill\" and \"Snooze\"", "answer": "SZA (Sizza)" },
+        { "value": 1000, "clue": "This Vermont singer-songwriter broke out with \"Stick Season\"", "answer": "Noah Kahan" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "GEN X: BEFORE SMARTPHONES",
+        "clues": [
+          { "value": 400, "clue": "To dial this kind of phone, you put a finger in a hole and spun", "answer": "A rotary phone" },
+          { "value": 800, "clue": "You heard this repeated beeping if someone was already on the line", "answer": "A busy signal" },
+          { "value": 1200, "clue": "You could watch your photo develop in your hand with this brand of instant camera", "answer": "Polaroid" },
+          { "value": 1600, "clue": "This Sony video format lost the living room war to VHS", "answer": "Betamax" },
+          { "value": 2000, "clue": "This 1982 home computer was named for its kilobytes of memory", "answer": "Commodore 64" }
+        ]
+      },
+      {
+        "name": "GEN Z: CREATORS",
+        "clues": [
+          { "value": 400, "clue": "He and fellow YouTuber KSI launched the drink brand Prime", "answer": "Logan Paul" },
+          { "value": 800, "clue": "In 2020 this Connecticut dancer became the first person with 100 million TikTok followers", "answer": "Charli D'Amelio" },
+          { "value": 1200, "clue": "He got famous without a word, just shrugging at overcomplicated life hacks", "answer": "Khaby Lame" },
+          { "value": 1600, "clue": "This TikTok dancer became a pop singer with \"Diet Pepsi\"", "answer": "Addison Rae" },
+          { "value": 2000, "clue": "This YouTuber has her own coffee company and interviews stars on the Met Gala carpet", "answer": "Emma Chamberlain" }
+        ]
+      },
+      {
+        "name": "GEN X: LATCHKEY KITCHEN",
+        "clues": [
+          { "value": 400, "clue": "You stabbed a tiny straw into this silver juice pouch, sometimes right through the back", "answer": "Capri Sun" },
+          { "value": 800, "clue": "These microwaved turnovers in a crisping sleeve were frozen in the middle and lava at the edges", "answer": "Hot Pockets" },
+          { "value": 1200, "clue": "This powdered orange drink got famous by flying with NASA astronauts", "answer": "Tang" },
+          { "value": 1600, "clue": "This '90s snack pack had little cookies to dip in frosting", "answer": "Dunkaroos" },
+          { "value": 2000, "clue": "This canned ravioli brand is named after a real Italian-born cook", "answer": "Chef Boyardee" }
+        ]
+      },
+      {
+        "name": "GEN Z: GAMING",
+        "clues": [
+          { "value": 400, "clue": "On this blocky platform, kids play games other users made and beg for Robux", "answer": "Roblox" },
+          { "value": 800, "clue": "Tom Nook sells you an island home, then hands you the bill", "answer": "Animal Crossing" },
+          { "value": 1200, "clue": "Wobbly, bean-shaped players crash through a game-show obstacle course", "answer": "Fall Guys" },
+          { "value": 1600, "clue": "You leave a desk job to fix up your grandfather's old farm in this cozy game", "answer": "Stardew Valley" },
+          { "value": 2000, "clue": "George R.R. Martin helped write the world of this very hard 2022 Game of the Year", "answer": "Elden Ring" }
+        ]
+      },
+      {
+        "name": "GEN X: '80s PRIME TIME",
+        "clues": [
+          { "value": 400, "clue": "David Hasselhoff's partner was a talking car named KITT", "answer": "Knight Rider" },
+          { "value": 800, "clue": "A furry alien from Melmac moves in with a family and keeps eyeing their cat", "answer": "ALF" },
+          { "value": 1200, "clue": "This hero could escape anything with a paper clip and chewing gum", "answer": "MacGyver" },
+          { "value": 1600, "clue": "Detectives Crockett and Tubbs wore pastel suits and drove fast boats", "answer": "Miami Vice" },
+          { "value": 2000, "clue": "Michael J. Fox played Alex P. Keaton, a young Republican with hippie parents", "answer": "Family Ties" }
+        ]
+      },
+      {
+        "name": "GEN Z: GET THE LOOK",
+        "clues": [
+          { "value": 400, "clue": "Gen Z brought back this puffy fabric hair tie from Mom's bathroom drawer", "answer": "A scrunchie" },
+          { "value": 800, "clue": "Gen Z's word for shopping at secondhand stores", "answer": "Thrifting" },
+          { "value": 1200, "clue": "VSCO girls covered this brand's metal water bottles in stickers", "answer": "Hydro Flask" },
+          { "value": 1600, "clue": "This toothy plastic hair grabber from the '90s is back", "answer": "A claw clip" },
+          { "value": 2000, "clue": "This yoga-pants company's little belt bag was everywhere", "answer": "Lululemon" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "GENERATIONS",
+    "clue": "A 1991 novel by Canadian author Douglas Coupland helped give this group its name",
+    "answer": "Generation X (Gen X)",
+    "seconds": 30
+  }
+}

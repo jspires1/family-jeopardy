@@ -1,0 +1,135 @@
+{
+  "title": "Gen Z vs. Gen X 3",
+  "categories": [
+    {
+      "name": "GEN X: '90s TV",
+      "clues": [
+        { "value": 200, "clue": "Sarah Michelle Gellar played this teen who hunted the undead in Sunnydale", "answer": "Buffy the Vampire Slayer" },
+        { "value": 400, "clue": "Twins Brandon and Brenda moved from the Midwest to this famous ZIP code", "answer": "Beverly Hills, 90210" },
+        { "value": 600, "clue": "The Wayans family's sketch show helped launch Jim Carrey", "answer": "In Living Color" },
+        { "value": 800, "clue": "Claire Danes played moody teen Angela Chase on this one-season wonder", "answer": "My So-Called Life" },
+        { "value": 1000, "clue": "A New York doctor gets stuck working in the tiny town of Cicely, Alaska", "answer": "Northern Exposure" }
+      ]
+    },
+    {
+      "name": "GEN Z: FINISH THE PHRASE",
+      "clues": [
+        { "value": 200, "clue": "No need to explain, I'm already in: \"Say ___\"", "answer": "Less" },
+        { "value": 400, "clue": "Someone who acts like the star of the movie has \"main ___ energy\"", "answer": "Character" },
+        { "value": 600, "clue": "Leave him alone, he's onto something: \"Let him ___\"", "answer": "Cook" },
+        { "value": 800, "clue": "Megan Thee Stallion made 2019 a \"Hot Girl ___\"", "answer": "Summer" },
+        { "value": 1000, "clue": "Did everything perfectly? You \"understood the ___\"", "answer": "Assignment" }
+      ]
+    },
+    {
+      "name": "GEN X: HORROR NIGHT",
+      "clues": [
+        { "value": 200, "clue": "He has a striped sweater, a glove of knives, and he gets you in your dreams", "answer": "Freddy Krueger" },
+        { "value": 400, "clue": "This red-haired \"Good Guy\" doll is possessed by a serial killer", "answer": "Chucky" },
+        { "value": 600, "clue": "Camp Crystal Lake's killer wears this name and a hockey mask", "answer": "Jason Voorhees" },
+        { "value": 800, "clue": "Student filmmakers get lost in the Maryland woods in this shaky 1999 hit", "answer": "The Blair Witch Project" },
+        { "value": 1000, "clue": "A little girl hears voices in the TV static in this 1982 haunted-house film", "answer": "Poltergeist" }
+      ]
+    },
+    {
+      "name": "GEN Z: ON THE BOOKSHELF",
+      "clues": [
+        { "value": 200, "clue": "Middle schooler Greg Heffley draws his bad luck in this series", "answer": "Diary of a Wimpy Kid" },
+        { "value": 400, "clue": "This boy finds out his dad is a Greek god and heads to Camp Half-Blood", "answer": "Percy Jackson" },
+        { "value": 600, "clue": "BookTok made \"It Ends with Us\" by this author a monster hit", "answer": "Colleen Hoover" },
+        { "value": 800, "clue": "Tris must choose one of five factions in this dystopian novel", "answer": "Divergent" },
+        { "value": 1000, "clue": "Rebecca Yarros sends her heroine to a deadly college for dragon riders in this 2023 book", "answer": "Fourth Wing" }
+      ]
+    },
+    {
+      "name": "GEN X: ONE-HIT WONDERS",
+      "clues": [
+        { "value": 200, "clue": "This rapper rode a borrowed Queen bass line to No. 1 in 1990", "answer": "Vanilla Ice" },
+        { "value": 400, "clue": "Devo wore red flowerpot hats in the video for this 1980 song", "answer": "Whip It" },
+        { "value": 600, "clue": "Dexys Midnight Runners wore overalls for this 1982 sing-along", "answer": "Come On Eileen" },
+        { "value": 800, "clue": "Nena's hit about toy balloons starting a war was sung in German", "answer": "99 Luftballons (accept 99 Red Balloons)" },
+        { "value": 1000, "clue": "Soft Cell's 1981 synth version of this Gloria Jones song took over the radio", "answer": "Tainted Love" }
+      ]
+    },
+    {
+      "name": "GEN Z: KIDS' TV",
+      "clues": [
+        { "value": 200, "clue": "She travels with a talking Backpack and tells Swiper, \"No swiping!\"", "answer": "Dora the Explorer" },
+        { "value": 400, "clue": "Miranda Cosgrove hosts a web show from her apartment on this Nickelodeon series", "answer": "iCarly" },
+        { "value": 600, "clue": "Two stepbrothers build giant projects all summer while their pet leads a double life as a spy", "answer": "Phineas and Ferb" },
+        { "value": 800, "clue": "Finn the Human and Jake the Dog explore the Land of Ooo", "answer": "Adventure Time" },
+        { "value": 1000, "clue": "Selena Gomez played a teen in a magical New York family on this Disney Channel show", "answer": "Wizards of Waverly Place" }
+      ]
+    }
+  ],
+  "double": {
+    "categories": [
+      {
+        "name": "GEN X: MALL RATS",
+        "clues": [
+          { "value": 400, "clue": "You wanted batteries, but this store also wanted your phone number", "answer": "RadioShack" },
+          { "value": 800, "clue": "This food court stand sells a frothy citrus drink", "answer": "Orange Julius" },
+          { "value": 1200, "clue": "Big hair, a feather boa and soft focus: you got your portrait done here", "answer": "Glamour Shots" },
+          { "value": 1600, "clue": "Kmart once owned this bookstore chain named for a pond in Massachusetts", "answer": "Waldenbooks" },
+          { "value": 2000, "clue": "This menswear chain shared its name with a game piece you can't lose", "answer": "Chess King" }
+        ]
+      },
+      {
+        "name": "GEN Z: THEIR NEWS",
+        "clues": [
+          { "value": 400, "clue": "In lockdown, everyone named their starter and baked this tangy bread", "answer": "Sourdough" },
+          { "value": 800, "clue": "\"You're on mute\" became a catchphrase because of this video-call app", "answer": "Zoom" },
+          { "value": 1200, "clue": "This Swedish teenager started skipping school to protest climate change", "answer": "Greta Thunberg" },
+          { "value": 1600, "clue": "In 2014 this Pakistani activist became the youngest Nobel Peace Prize winner", "answer": "Malala Yousafzai" },
+          { "value": 2000, "clue": "This giant cargo ship got wedged across an Egyptian canal for 6 days in 2021", "answer": "The Ever Given" }
+        ]
+      },
+      {
+        "name": "GEN X: HIP-HOP",
+        "clues": [
+          { "value": 400, "clue": "His shiny, baggy pants and sideways footwork were all over MTV in 1990", "answer": "MC Hammer" },
+          { "value": 800, "clue": "This female group's hits include \"Push It\" and \"Shoop\"", "answer": "Salt-N-Pepa (Salt and Pepper)" },
+          { "value": 1200, "clue": "Their 1986 album \"Licensed to Ill\" was the first rap album to hit No. 1", "answer": "The Beastie Boys" },
+          { "value": 1600, "clue": "RZA, GZA and Method Man are members of this Staten Island group", "answer": "Wu-Tang Clan" },
+          { "value": 2000, "clue": "Chuck D raps and Flavor Flav wears a giant clock in this group", "answer": "Public Enemy" }
+        ]
+      },
+      {
+        "name": "GEN Z: MOVIE STARS",
+        "clues": [
+          { "value": 400, "clue": "This former Disney Channel star is caught between two tennis players in \"Challengers\"", "answer": "Zendaya" },
+          { "value": 800, "clue": "This English actor became Peter Parker for Marvel in 2016", "answer": "Tom Holland" },
+          { "value": 1200, "clue": "She plays the Addams family's gloomy, braided daughter on Netflix", "answer": "Jenna Ortega" },
+          { "value": 1600, "clue": "He played a young Willy Wonka in 2023", "answer": "Timothée Chalamet" },
+          { "value": 2000, "clue": "She starred in the rom-com \"Anyone but You\" and a much-argued-over 2025 jeans ad", "answer": "Sydney Sweeney" }
+        ]
+      },
+      {
+        "name": "GEN X: SPORTS HEROES",
+        "clues": [
+          { "value": 400, "clue": "This mustached wrestler ripped off his yellow shirt and called everyone \"brother\"", "answer": "Hulk Hogan" },
+          { "value": 800, "clue": "This tennis rebel had wild hair, denim shorts and an \"Image is everything\" camera ad", "answer": "Andre Agassi" },
+          { "value": 1200, "clue": "In 1999 this skateboarder landed the first 900 in competition", "answer": "Tony Hawk" },
+          { "value": 1600, "clue": "He was an All-Star in both baseball and football, and his ads said he \"knows\" everything", "answer": "Bo Jackson" },
+          { "value": 2000, "clue": "This American gymnast won the all-around gold at the 1984 Olympics", "answer": "Mary Lou Retton" }
+        ]
+      },
+      {
+        "name": "GEN Z: RECESS FADS",
+        "clues": [
+          { "value": 400, "clue": "Teachers banned this three-armed whirling toy in 2017", "answer": "A fidget spinner" },
+          { "value": 800, "clue": "Kids mixed glue and borax to make this stretchy goo", "answer": "Slime" },
+          { "value": 1200, "clue": "These stretchy bracelets snapped back into the shapes of animals and letters", "answer": "Silly Bandz" },
+          { "value": 1600, "clue": "Each of these stuffed animals came with a code to unlock an online pet", "answer": "Webkinz" },
+          { "value": 2000, "clue": "Kids wove tiny rubber bands into bracelets on this plastic kit", "answer": "Rainbow Loom" }
+        ]
+      }
+    ]
+  },
+  "final": {
+    "category": "'90s MOVIES",
+    "clue": "Winona Ryder, Ethan Hawke and Ben Stiller starred in this 1994 film about broke college grads, often called the ultimate Gen X movie",
+    "answer": "Reality Bites",
+    "seconds": 30
+  }
+}
