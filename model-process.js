@@ -7,7 +7,7 @@ const { fork } = require('child_process');
 
 const OFF = process.env.VOICE === 'off';
 
-function modelProcess(script, { readyMsg, failMsg }) {
+function modelProcess(script, { readyMsg, failMsg, retryMs = 3000 }) {
   let child = null, ready = false, loading = null, failed = OFF ? 'turned off (VOICE=off)' : null, seq = 0;
   const waiting = new Map(); // job id -> { resolve, reject }
 
@@ -26,16 +26,22 @@ function modelProcess(script, { readyMsg, failMsg }) {
   const ask = job => (OFF ? Promise.reject(new Error(failed))
     : new Promise((resolve, reject) => { const id = ++seq; waiting.set(id, { resolve, reject }); worker().send({ ...job, id }); }));
 
+  // Right after a model's first download, Windows can keep the file locked for a moment: wait and try again.
+  // Only the first time, so a computer that can't run the model doesn't wait again on every clue.
+  const tryLoad = async tries => {
+    try { return await ask({ load: true }); }
+    catch (e) { if (tries <= 1) throw e; await new Promise(r => setTimeout(r, retryMs)); return tryLoad(tries - 1); }
+  };
   function load() {
     if (OFF) return Promise.reject(new Error(failed));
     if (ready) return Promise.resolve();
     if (!loading) {
       const t = Date.now();
-      loading = ask({ load: true }).then(() => { ready = true; failed = null; console.log(`  ${readyMsg} (${((Date.now() - t) / 1000).toFixed(1)} s)`); })
+      loading = tryLoad(failed ? 1 : 3).then(() => { ready = true; failed = null; console.log(`  ${readyMsg} (${((Date.now() - t) / 1000).toFixed(1)} s)`); })
         .catch(e => { failed = e.message; loading = null; console.error(failMsg + ':', e.message); throw e; });
     }
     return loading;
   }
-  return { ask, load, get ready() { return ready; }, get failed() { return failed; } };
+  return { ask, load, stop() { if (child) child.disconnect(); }, get ready() { return ready; }, get failed() { return failed; } };
 }
 module.exports = { modelProcess };

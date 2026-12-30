@@ -1,18 +1,119 @@
 # Family Jeopardy
 
-## Run it
+A Jeopardy-style party game for your living room. The TV shows the board, phones are the buzzers, and one
+computer (Windows or Mac) runs it all.
 
-```bash
-npm install      # first time only
+**Setting up:** [Windows](#set-up-a-new-windows-laptop-once) · [Mac](#set-up-a-mac-once) · [Something went wrong](#setup-problems)
+
+## Set up a new Windows laptop (once)
+
+You need Windows 10 or 11, Chrome or Edge, about 2 GB of free space, and internet for the first run.
+
+**Use Command Prompt, not PowerShell.** Press Start, type `cmd`, press Enter. (PowerShell blocks `npm` on a new laptop.)
+
+**1. Install what the game needs.** Paste these one at a time and click Yes if Windows asks:
+
+```bat
+winget install -e --id OpenJS.NodeJS.LTS
+winget install -e --id Git.Git
+winget install -e --id Microsoft.VCRedist.2015+.x64
+```
+
+The last one is a Microsoft add-on that the host's voice and the spoken answers need. No `winget`? Install them by hand:
+[Node.js LTS](https://nodejs.org), [Git](https://git-scm.com/download/win),
+[Visual C++ Redistributable (x64)](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+
+**2. Close Command Prompt and open a new one,** or it won't find what you just installed.
+
+**3. Download the game.**
+
+```bat
+cd %USERPROFILE%
+git clone https://github.com/jspires1/family-jeopardy.git
+cd family-jeopardy
+npm install
+```
+
+`npm install` may mention "vulnerabilities" at the end. That
+doesn't stop the game. Don't run `npm audit fix --force`, which can break it.
+
+**4. Start it.**
+
+```bat
 npm start
 ```
 
-- **Host (your computer, has answers):** <http://localhost:3000/host> (only works on this computer)
-- **TV board (no answers):** <http://localhost:3000/tv>. Open it in its own window, **click it once to turn on sound**, then cast/share *that* window.
-- **Phones:** scan the QR on the TV (or type the URL printed in the terminal). Phones must be on the same Wi‑Fi.
+- If Windows Firewall asks about Node.js, tick **Private networks** and click **Allow**. Otherwise phones can't connect.
+- The first start downloads about 400 MB for the voice and the listening. Before using auto-host, wait until you see
+  **Host voice ready** and **Answer listening ready**.
 
-First run: allow Node through Windows Firewall or phones can't connect.
-If the printed phone URL is wrong, run with `JOIN_IP=192.168.x.x npm start`.
+## Set up a Mac (once)
+
+You need a recent version of macOS, about 2 GB of free space, and internet for the first run.
+
+**1. Install Node.js.** Go to [nodejs.org](https://nodejs.org), download the **LTS** installer for macOS, open it, and
+click through it.
+
+**2. Get the game.** On [the GitHub page](https://github.com/jspires1/family-jeopardy), click **Code > Download ZIP**.
+Double-click the ZIP if it didn't unzip by itself, then move the folder to your home folder or Desktop.
+
+**3. Open Terminal in that folder.** Press Command+Space, type `Terminal`, and press Return. Type `cd` and a space, drag
+the game folder onto the Terminal window, and press Return.
+
+**4. Install and start it.**
+
+```bash
+npm install
+caffeinate -i npm start
+```
+
+- `caffeinate -i` keeps the Mac from falling asleep during the game. Keep the lid open and the charger plugged in.
+- If the Mac asks whether to let **node** accept incoming connections, click **Allow**. Otherwise phones can't connect.
+- `npm install` may mention "vulnerabilities". That doesn't stop the game. Don't run `npm audit fix --force`.
+- The first start downloads about 400 MB for the voice and the listening. Before using auto-host, wait until you see
+  **Host voice ready** and **Answer listening ready**.
+
+## Start it on game night
+
+Plug the computer in first.
+
+**Windows:** open Command Prompt and run:
+
+```bat
+cd %USERPROFILE%\family-jeopardy
+npm start
+```
+
+**Mac:** open Terminal, type `cd` and a space, drag the game folder onto the window, and press Return. Then run:
+
+```bash
+caffeinate -i npm start
+```
+
+Leave that window open. Closing it (or pressing Control+C) stops the game and clears the scores. Then open:
+
+- **Host (has the answers):** <http://localhost:3000/host>. Only works on the computer running the game.
+- **TV board (no answers):** <http://localhost:3000/tv>. Open it in its own window, **click it once to turn on sound**, then cast/share *that* window.
+- **Phones:** scan the QR code on the TV, or type the address shown in that window. Phones must be on the same Wi‑Fi.
+
+**To get the newest games and fixes:** on Windows, run `git pull` and then `npm install` before you start. If you used a
+ZIP, download a new one, run `npm install` in the new folder, and move the old `models` folder into it to skip the big download.
+
+## Setup problems
+
+| What you see | What to do |
+|---|---|
+| `npm.ps1 cannot be loaded because running scripts is disabled` | You're in PowerShell. Use Command Prompt. |
+| `'npm' is not recognized` or `'git' is not recognized` | Close Command Prompt and open a new one. If it still happens, repeat step 1 of the Windows setup. |
+| Mac: `command not found: npm` | Install Node.js (step 1 of the Mac setup), then close Terminal and open a new one. |
+| `Could not read package.json` | You're in the wrong folder. `cd` into the one that contains `server.js`. |
+| `Cannot find module` | Run `npm install` in the game folder. Don't copy `node_modules` from another computer. |
+| Windows: `The specified module could not be found`, or the voice or listening won't load | Install the Visual C++ Redistributable from step 1 of the Windows setup, then restart the game. |
+| **Host voice** or **Answer listening** says "unavailable" | Close the game and run `npm start` again. If that doesn't help, check the internet, delete the `models` folder, and run `npm start` again. |
+| `EADDRINUSE` | The game is already running in another window. Close that one first. |
+| The laptop works but phones can't connect | Use the same Wi‑Fi (not a guest network). **Mac:** in System Settings > Network > Firewall > Options, set **node** to allow incoming connections. **Windows:** search for "Allow an app through Windows Firewall" and tick **Private** for Node.js. Then set your Wi‑Fi network to **Private** in Settings > Network & internet. |
+| The phone address is wrong (common with a VPN) | Turn off the VPN, or set the computer's real address and start again. Windows: `set JOIN_IP=192.168.x.x`, then `npm start`. Mac: `JOIN_IP=192.168.x.x npm start`. |
+| Phones show a security warning again | Each computer makes its own certificate. Open **/setup** on the phone again, or continue past the warning. |
 
 ## Playing
 
